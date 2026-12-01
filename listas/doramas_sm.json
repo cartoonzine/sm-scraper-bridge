@@ -1,96 +1,5 @@
 [
   {
-    "title": "Diva à Deriva",
-    "year": 2023,
-    "tmdbId": 216310,
-    "tmdbTipo": "tv",
-    "imdbId": "tt28348835",
-    "thumb": "https://image.tmdb.org/t/p/w500/hoIxD4v4OC0Aq0VjhalapvuK2Ec.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/6b5AgwBJ9RQKzXh0B7kG0wWq5P9.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/tG0R60kiC8Uq7DbpYD0FYDLgs6B.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/zFLWWEF9WBLShqxozYkCxqTvqpV.png",
-    "desc": "Um drama que retrata o desafio de diva de Seo Mok-ha, uma aspirante a cantora que foi resgatada de uma ilha deserta após 15 anos.",
-    "genre": [
-      "Comédia",
-      "Drama"
-    ],
-    "age": "14",
-    "runtime": 75,
-    "rating": 8,
-    "popularity": 6.5,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Comédia",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/216310/1/12.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Entre os Nossos Passos",
     "year": 2026,
     "tmdbId": 307106,
@@ -3317,45 +3226,6 @@
     ]
   },
   {
-    "title": "Missão Silenciosa",
-    "year": 2024,
-    "tmdbId": 244814,
-    "tmdbTipo": "tv",
-    "imdbId": "tt31100088",
-    "thumb": "https://image.tmdb.org/t/p/w500/bBxjzEntINLwRQ3bhzfHNZ7PRv8.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/Aj2xk03XSszpaKykfVcpxhrVbZy.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/5MkVj6ssnd95r7H6tfkD3KqJx9E.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/jydc9XT75ooZUQ4DyEizS7aBIr9.png",
-    "desc": "Um submarino MSDF colide com um submarino nuclear dos EUA, esmagando todas as 76 pessoas a bordo, incluindo o seu comandante, Shiro Kaieda. No entanto, a tripulação sobrevive. O acidente é uma desculpa para levar a tripulação do submarino MSDF a bordo do Seabat, um submarino nuclear construído secretamente pelos governos japonês e norte-americano. No entanto, Kaieda carrega o Seabat com mísseis nucleares e de repente se amotina e foge.",
-    "genre": [
-      "Drama",
-      "War & Politics"
-    ],
-    "rating": 6.4,
-    "popularity": 3.7,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/244814/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/244814/1/8.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "O Isqueiro e o vestido da Princesa",
     "year": 2022,
     "tmdbId": 134331,
@@ -4279,91 +4149,6 @@
     ]
   },
   {
-    "title": "Meu Querido Nêmesis",
-    "year": 2025,
-    "tmdbId": 259015,
-    "tmdbTipo": "tv",
-    "imdbId": "tt33320428",
-    "thumb": "https://image.tmdb.org/t/p/w500/yo2Cdnk2kgzWsGeZ08bohx8FrrH.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/4Xer0oaXautbLRfJQOrlmPSCfN1.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/enOPHtxsfxe834ALWehLrm0XjmR.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/tLqY0vG5jbEAmeCMRc71hgTEOZM.png",
-    "desc": "No último ano do ensino médio, Su Jeong (Mun Ka Young) começou a jogar um jogo on-line onde conheceu outro jogador apelidado de “Black Dragon”. Eles se aproximaram sem querer, tiveram um crush um pelo outro e acabaram planejando um encontro na vida real. Porém, esse evento terminou em humilhação e desastre quando “Black Dragon” acabou revelando ser um mero aluno estranho do ensino fundamental em vez do cara jovem que fingia ser no jogo. Dezesseis anos depois, Su Jeong virou uma planejadora habilidosa na loja de departamentos Yongseong, mas seu trabalho está prestes a sofrer uma reviravolta com a chegada de Ban Ju Yeon (Choi Hyun Wook), o ambicioso novo chefe de planejamento estratégico e herdeiro da empresa. Só há um problema: Ban Ju Yeon é, na verdade, “Black Dragon”, e Su Jeong ainda guarda rancor. Agora, eles terão que resolver os mal-entendidos ou serão assombrados por eles.",
-    "genre": [
-      "Comédia",
-      "Drama"
-    ],
-    "runtime": 60,
-    "rating": 8.2,
-    "popularity": 6.2,
-    "audios": [
-      "legendado"
-    ],
-    "group": "Doramas | Comédia",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/1.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/2.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/3.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/4.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/5.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/6.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/7.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/8.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/9.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/10.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/259015/1/11.mp4?lang=leg"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Grupo de Estudos",
     "year": 2025,
     "tmdbId": 233347,
@@ -4524,70 +4309,6 @@
             "season": 1,
             "episode": 12,
             "url": "https://nixplay.lat/series/saimo-vods/221097/233100/1/12.mp4?lang=leg"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "A Vingança do Casamento Perfeito",
-    "year": 2023,
-    "tmdbId": 230524,
-    "tmdbTipo": "tv",
-    "imdbId": "tt29657033",
-    "thumb": "https://image.tmdb.org/t/p/w500/8elOm55rDlR4Pv2cmItSw2nnV9.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9ijZyKSdaRR6zUUe7hhEzNE0Yxm.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/u8NXqLbrVMVN3Ap20w0aSfOdh9K.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/sxQaXr8ISBDMTTwgSgjXgGIv8XM.png",
-    "desc": "Como filha mais velha de uma família rica, Han Yi-joo deveria ter crescido sem lhe faltar nada. Infelizmente para Yi-joo, esse simplesmente não foi o caso. Criada sabendo que nunca foi amada pelos pais ou pela irmã mais nova, Han Yoo-ra, Yi-joo passou seus anos de formação isolada da família.\n\nAgora adulta, Yi-joo encontra alegria em seu trabalho como pintora, mas em todos os outros aspectos, sua vida é praticamente a mesma de sempre. Casada com um homem que não a ama, Yi-joo simplesmente mudou de uma casa sem amor para outra. Mesmo assim, ela fica arrasada ao saber que seu marido está desesperadamente apaixonado por sua irmã mais nova. Disposta a fazer qualquer coisa para mudar seu destino, Yi-joo poderia ter agido, mas um trágico acidente corta todas as suas esperanças de um futuro melhor. Ou não?",
-    "genre": [
-      "Drama"
-    ],
-    "runtime": 64,
-    "rating": 8.1,
-    "popularity": 5.9,
-    "audios": [
-      "legendado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/230524/1/5.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/230524/1/6.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/230524/1/7.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/230524/1/8.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/230524/1/9.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/230524/1/10.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/230524/1/11.mp4?lang=leg"
           }
         ]
       }
@@ -5259,118 +4980,6 @@
             "season": 1,
             "episode": 16,
             "url": "https://nixplay.lat/series/saimo-vods/221097/67915/1/16.mp4?lang=leg"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Bate Coração",
-    "year": 2023,
-    "tmdbId": 218099,
-    "tmdbTipo": "tv",
-    "imdbId": "tt26085372",
-    "thumb": "https://image.tmdb.org/t/p/w500/q6wMVG6dYAI9nORmRKsUYLQ8Lyq.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/lGYw3DiXzOS9bUMaHa9DfuMNoxC.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/vhH8RzCwd6414jeJF7UEDspXGzX.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/8qys71O1pHDrSMOaC2sMyGrFODu.png",
-    "desc": "Uma história de amor entre o meio-humano e meio-vampiro Seon Woo Hyul, que não conseguiu se tornar humano devido à diferença de um dia em mais de 100 anos, e Joo In Hae, uma mulher que não tem lado humano e encontra o verdadeiro calor.",
-    "genre": [
-      "Drama",
-      "Comédia",
-      "Mistério",
-      "Sci-Fi & Fantasy"
-    ],
-    "runtime": 60,
-    "rating": 7.3,
-    "popularity": 5.2,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/12.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/13.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/14.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/15.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218099/1/16.mp4"
           }
         ]
       }
@@ -6776,64 +6385,6 @@
     ]
   },
   {
-    "title": "Kenzo Kitakata: SUIKODEN",
-    "year": 2026,
-    "tmdbId": 289356,
-    "tmdbTipo": "tv",
-    "imdbId": "tt39369179",
-    "thumb": "https://image.tmdb.org/t/p/w500/v4bjh9L5zY7CvMp366E3MiTowNo.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/wLdtgSlGMKdhZ7bML1VRTlhVvqJ.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/sfRYVONenpJaTjrUxTFUXr1bki2.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/5JAsn7ufYZ8LgwrHAb69p5KD4um.png",
-    "desc": "Em meio à corrupção e ao sofrimento, um funcionário e um monge recrutam um grupo de guerreiros para tentar derrubar o imperador e salvar seu povo.",
-    "genre": [
-      "Drama"
-    ],
-    "rating": 5.5,
-    "popularity": 4.7,
-    "audios": [
-      "legendado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/289356/1/1.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/289356/1/2.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/289356/1/3.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/289356/1/4.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/289356/1/5.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/289356/1/6.mp4?lang=leg"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Tempero do Amor",
     "year": 2026,
     "tmdbId": 310326,
@@ -7647,229 +7198,6 @@
             "season": 1,
             "episode": 12,
             "url": "https://nixplay.lat/series/saimo-vods/221097/298610/1/12.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Operação Tyrant",
-    "year": 2024,
-    "tmdbId": 246748,
-    "tmdbTipo": "tv",
-    "imdbId": "tt26009468",
-    "thumb": "https://image.tmdb.org/t/p/w500/nsnHc9nQ9W1Iy9QvmGThmgYRNo.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/47fLewzHRpL4vbcaHqQUZhOVF5C.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/A0VcA80YupTVei5a05UGfBXVrUT.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/xBrlBHfAN5kuE5xSXXedl5vP18R.png",
-    "desc": "Um projeto secreto da Coreia do Sul é revelado para os EUA. O projeto é cancelado, e a amostra seria entregue, mas ocorre um acidente na entrega. O diretor Choe tenta escondê-la, Paul tenta encontrá-la, mas ambos acabam no mesmo lugar que a Jagyeong e o Lim Sang. Quem ficará com a amostra no final?",
-    "genre": [
-      "Action & Adventure",
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "runtime": 170,
-    "rating": 7.2,
-    "popularity": 5.5,
-    "audios": [
-      "dublado",
-      "legendado"
-    ],
-    "group": "Doramas | Action & Adventure",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/246748/1/1.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/246748/1/1.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/246748/1/2.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/246748/1/2.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/246748/1/3.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/246748/1/3.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/246748/1/4.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/246748/1/4.mp4?lang=leg"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Pandora: Além do Paraíso",
-    "year": 2023,
-    "tmdbId": 203344,
-    "tmdbTipo": "tv",
-    "imdbId": "tt26314750",
-    "thumb": "https://image.tmdb.org/t/p/w500/qs4fDvCmqMOl12OmObUSQkNUDYL.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/eZoI8DdE9PsWXjovkyFNOIR6mnQ.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/t78wd3mJJ7dp0dcOqAfe0soxY5c.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/5lLJoaxw8sUBf6bSOTpuIsrCJil.png",
-    "desc": "Hong Taera fica presa em um destino semelhante ao de Pandora da mitologia grega. Com um marido perfeito e uma filha adorável, Taera leva uma vida invejada por todos. Porém, suas memórias reprimidas ressurgem. Ela decide se vingar e proteger sua amada família.",
-    "genre": [
-      "Drama",
-      "Action & Adventure"
-    ],
-    "runtime": 60,
-    "rating": 5.2,
-    "popularity": 5.2,
-    "audios": [
-      "dublado",
-      "legendado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/1.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/1.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/2.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/2.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/3.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/3.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/4.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/4.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/5.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/5.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/6.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/6.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/7.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/7.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/8.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/8.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/9.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/9.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/10.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/10.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/11.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/11.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/12.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/12.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/13.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/13.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/14.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/14.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/15.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/15.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/203344/1/16.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/203344/1/16.mp4?lang=leg"
-            ]
           }
         ]
       }
@@ -8735,6 +8063,26 @@
             "season": 1,
             "episode": 3,
             "url": "https://nixplay.lat/series/saimo-vods/221097/323569/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/323569/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/323569/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/323569/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/323569/1/7.mp4?lang=leg"
           }
         ]
       }
@@ -8813,6 +8161,16 @@
             "season": 1,
             "episode": 10,
             "url": "https://nixplay.lat/series/saimo-vods/221097/316540/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/316540/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/316540/1/12.mp4?lang=leg"
           }
         ]
       }
@@ -8928,12 +8286,18 @@
           {
             "season": 1,
             "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/300954/1/11.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/300954/1/11.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/300954/1/11.mp4?lang=leg"
+            ]
           },
           {
             "season": 1,
             "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/300954/1/12.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/300954/1/12.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/300954/1/12.mp4?lang=leg"
+            ]
           }
         ]
       }
@@ -8972,6 +8336,16 @@
             "season": 1,
             "episode": 2,
             "url": "https://nixplay.lat/series/saimo-vods/221097/325828/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/325828/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/325828/1/4.mp4?lang=leg"
           }
         ]
       }
@@ -9182,8 +8556,8 @@
     "rating": 6.8,
     "popularity": 6.2,
     "audios": [
-      "legendado",
-      "dublado"
+      "dublado",
+      "legendado"
     ],
     "group": "Doramas | Drama",
     "seasons": [
@@ -9193,7 +8567,155 @@
           {
             "season": 1,
             "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/1.mp4?lang=leg"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/1.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/285143/1/1.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/2.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/3.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/4.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/5.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/6.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/7.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/8.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/9.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/10.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/11.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/12.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 13,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/13.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 14,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/14.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 15,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/15.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 16,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/16.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 17,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/17.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 18,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/18.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 19,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/19.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 20,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/20.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 21,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/21.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 22,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/22.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 23,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/23.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 24,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/24.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 25,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/25.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 26,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/26.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 27,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/27.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 28,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/28.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 29,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/29.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 30,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/285143/1/30.mp4"
           },
           {
             "season": 1,
@@ -9284,6 +8806,16 @@
             "season": 1,
             "episode": 10,
             "url": "https://nixplay.lat/series/saimo-vods/221097/289763/1/10.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/289763/1/11.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/289763/1/12.mp4"
           }
         ]
       }
@@ -11835,180 +11367,6 @@
     ]
   },
   {
-    "title": "Véu de Sombras",
-    "year": 2026,
-    "tmdbId": 278275,
-    "tmdbTipo": "tv",
-    "imdbId": "tt35046984",
-    "thumb": "https://image.tmdb.org/t/p/w500/57ypwClwVnY6HD3KY79dCaEp69t.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/aiB8FUWA2suTybceLsOnfBWk8L6.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/7EwTNF79lWPWVH6LSdHPPVo3Xgw.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/mjtK3BKcd5sK7NCh49I4xiVnsZm.png",
-    "desc": "Lu Wuyi, a mais jovem raposa de nove caudas da misteriosa Seita da Lua Sem Forma, parte em uma missão com seu amigo Wu Wangyan para caçar Xiaowei, uma demônio raposa fugitiva. Ao infiltrar-se na Mansão Wei, na cidade de Luo'an, seus caminhos se cruzam com o vingativo Wu Shiguang e com Ji Ling e Li Jie, caçadores de demônios da Seita Shilin.\n\nEnquanto buscam a verdade, o grupo oscila entre a suspeita e a cooperação, cada um movido por seus próprios interesses. Em meio a confrontos sucessivos pelo Poder da Divindade Dragão, seus destinos são alterados drasticamente. Para preservar a paz mundial, eles enfrentarão sacrifícios dolorosos para subjugar Jiu Ying, o senhor de todos os demônios, selando uma jornada eterna de amor e redenção.",
-    "genre": [
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "rating": 7.3,
-    "popularity": 12,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/12.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/13.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/14.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/15.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/16.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 17,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/17.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 18,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/18.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 19,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/19.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 20,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/20.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 21,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/21.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 22,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/22.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 23,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/23.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 24,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/24.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 25,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/25.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 26,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/26.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 27,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/27.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 28,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/28.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 29,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/278275/1/29.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "O Promotor Militar Dobermann",
     "year": 2022,
     "tmdbId": 135652,
@@ -13400,97 +12758,6 @@
     ]
   },
   {
-    "title": "O Amor Pode Ser Traduzido?",
-    "year": 2026,
-    "tmdbId": 229891,
-    "tmdbTipo": "tv",
-    "imdbId": "tt30293074",
-    "thumb": "https://image.tmdb.org/t/p/w500/psKcuLNGd5AY4pwaUFM4yACZazl.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/svnZYhAboLrwHEtkKRm2mIdjocB.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/x3aUyOT8rW3kzFPE9eIwiJe9AfG.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/uymwfEQMcllKNLDImJIRmWOoWwB.png",
-    "desc": "Em uma viagem para gravar um programa de TV, os sentimentos de uma celebridade e seu intérprete acabam presos na barreira do idioma. Será que a linguagem do amor vai vencer?",
-    "genre": [
-      "Drama",
-      "Comédia"
-    ],
-    "age": "12",
-    "runtime": 75,
-    "rating": 8.4,
-    "popularity": 12.1,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/229891/1/12.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Febre de Primavera",
     "year": 2026,
     "tmdbId": 280948,
@@ -13819,6 +13086,115 @@
     ]
   },
   {
+    "title": "Na Direção do Amor",
+    "year": 2020,
+    "tmdbId": 113240,
+    "tmdbTipo": "tv",
+    "imdbId": "tt13271834",
+    "thumb": "https://image.tmdb.org/t/p/w500/a6oZ7GDonjmFsymoAxDL2uQ61h1.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9DUSmAB9DOZjXOg6tsUb7nFoA1F.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/eNXqV6pxUi0shwlMpIOF7MsRlPW.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/mkXLY9lrkoOPxNfzdbeaqV4j3SM.png",
+    "desc": "Um famoso atleta dá uma guinada na vida e decide correr atrás de seus sonhos depois de conhecer uma tradutora.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 70,
+    "rating": 7.5,
+    "popularity": 6,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Doramas | Drama",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/1.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/2.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/3.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/4.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/5.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/6.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/7.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/8.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/9.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/10.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/11.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/12.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 13,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/13.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 14,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/14.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 15,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/15.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 16,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/113240/1/16.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "Desgraça ao seu Dispor",
     "year": 2021,
     "tmdbId": 116386,
@@ -13925,117 +13301,6 @@
             "season": 1,
             "episode": 16,
             "url": "https://nixplay.lat/series/saimo-vods/221097/116386/1/16.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "É Tudo Meu",
-    "year": 2021,
-    "tmdbId": 124426,
-    "tmdbTipo": "tv",
-    "imdbId": "tt14023192",
-    "thumb": "https://image.tmdb.org/t/p/w500/6MxjFDMCSc4JENwvq0Wljl2w9WB.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/56qeHhntZQJAlQNOcKSuAGtmj3S.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/6DwsNN2Qnnr0yPITrqGKjf74mcE.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/tPCZgcyitUtULLldn4ot3RBBELA.png",
-    "desc": "Presas em uma vida repleta de riquezas, segredos e mentiras, duas mulheres em uma família conglomerada buscam derrubar tudo o que está em seu caminho para encontrar a verdadeira alegria.",
-    "genre": [
-      "Mistério",
-      "Drama"
-    ],
-    "age": "12",
-    "runtime": 69,
-    "rating": 7.5,
-    "popularity": 6.1,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Mistério",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/12.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/13.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/14.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/15.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/124426/1/16.mp4"
           }
         ]
       }
@@ -15049,116 +14314,6 @@
             "season": 1,
             "episode": 16,
             "url": "https://nixplay.lat/series/saimo-vods/221097/214997/1/16.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Meu Demônio Favorito",
-    "year": 2023,
-    "tmdbId": 218539,
-    "tmdbTipo": "tv",
-    "imdbId": "tt29569035",
-    "thumb": "https://image.tmdb.org/t/p/w500/tTyzuIwHyOX7oeLNGwD1SnN4G5y.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/eSB0fD6CbNW3LT8Z55V07fmYFpo.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/m3gB9uHIz1KWRl3OQtCwIbh9UBF.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/h157HVgveWHhNfrJs1YQJYcc4ta.png",
-    "desc": "Um demônio impiedoso perde os poderes depois de se envolver com uma poderosa herdeira. Mas é bem possível que ela seja a peça que faltava na vida dele.",
-    "genre": [
-      "Drama",
-      "Comédia"
-    ],
-    "age": "14",
-    "rating": 8.5,
-    "popularity": 12.1,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/12.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/13.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/14.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/15.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/218539/1/16.mp4"
           }
         ]
       }
@@ -16483,6 +15638,78 @@
     ]
   },
   {
+    "title": "Você Estava Lá",
+    "year": 2025,
+    "tmdbId": 271885,
+    "tmdbTipo": "tv",
+    "imdbId": "tt33550045",
+    "thumb": "https://image.tmdb.org/t/p/w500/utrGFclbnCqELR7GS34B4NMQkzo.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/7uVNWsjnmkvqpeqWHq5qpLBv3wd.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/8sIibXPwT8VxTzzPXFDeuwxWag0.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/oJ2aZtPp64vobvyNMMdGWt4Erb4.png",
+    "desc": "Duas mulheres decidem cometer um assassinato para acabar com um casamento abusivo. Até que uma visita inesperada ameaça tudo o que elas planejaram.",
+    "genre": [
+      "Crime",
+      "Drama",
+      "Mistério"
+    ],
+    "age": "16",
+    "runtime": 62,
+    "rating": 8.3,
+    "popularity": 4.5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Doramas | Crime",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/1.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/2.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/3.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/4.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/5.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/6.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/7.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/271885/1/8.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "Doce Engano",
     "year": 2023,
     "tmdbId": 210218,
@@ -16942,1127 +16169,6 @@
     ]
   },
   {
-    "title": "Família de Ferro",
-    "year": 2024,
-    "tmdbId": 250385,
-    "tmdbTipo": "tv",
-    "imdbId": "tt33085643",
-    "thumb": "https://image.tmdb.org/t/p/w500/m868OmP1qXF6BGGockyTm3aIwhQ.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/sevM7QtEPjJB8QN1h017zIbU3hC.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/zEaTwKuXBfh9JC0MYeEURqhgB54.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/n0NWiFsFH8FUwsbvK6q9ngIG1HX.png",
-    "desc": "Uma mulher cega descobre que pode voltar a enxergar, mas a cura parece impossível de conseguir. Até que sua família tem um golpe de sorte e um homem do passado reaparece.",
-    "genre": [
-      "Drama",
-      "Família",
-      "Comédia",
-      "Mistério"
-    ],
-    "age": "12",
-    "runtime": 70,
-    "rating": 6.2,
-    "popularity": 5.6,
-    "audios": [
-      "dublado",
-      "legendado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/1.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/1.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/2.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/2.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/3.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/3.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/4.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/4.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/5.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/5.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/6.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/6.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/7.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/7.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/8.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/8.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/9.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/9.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/10.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/10.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/11.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/11.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/12.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/12.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/13.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/13.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/14.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/14.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/15.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/15.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/16.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/16.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 17,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/17.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/17.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 18,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/18.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/18.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 19,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/19.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/19.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 20,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/20.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/20.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 21,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/21.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/21.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 22,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/22.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/22.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 23,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/23.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/23.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 24,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/24.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/24.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 25,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/25.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/25.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 26,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/26.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/26.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 27,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/27.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/27.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 28,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/28.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/28.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 29,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/29.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/29.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 30,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/30.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/30.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 31,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/31.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/31.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 32,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/32.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/32.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 33,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/33.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/33.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 34,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/34.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/34.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 35,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/35.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/35.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 36,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250385/1/36.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250385/1/36.mp4?lang=leg"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "A Vingança da Branca de Neve",
-    "year": 2024,
-    "tmdbId": 250951,
-    "tmdbTipo": "tv",
-    "imdbId": "tt32637850",
-    "thumb": "https://image.tmdb.org/t/p/w500/8Rw2sfFQshJDMPCI8QzBy1EfwP1.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/mWUJLaKshrT4s9dVu1kxbcHVDdN.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/haSVnDNp7L3vn8hhDMVSwyNhQjo.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/hK8eUyT688ug2QGlPyBz9QGlLcX.png",
-    "desc": "Uma batalha feroz e apaixonada começa entre uma mulher que quer tudo e uma mulher que arrisca tudo por vingança.",
-    "genre": [
-      "Drama",
-      "Mistério"
-    ],
-    "runtime": 40,
-    "rating": 6,
-    "popularity": 9,
-    "audios": [
-      "dublado",
-      "legendado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/1.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/1.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/2.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/2.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/3.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/3.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/4.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/4.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/5.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/5.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/6.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/6.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/7.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/7.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/8.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/8.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/9.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/9.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/10.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/10.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/11.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/11.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/12.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/12.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/13.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/13.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/14.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/14.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/15.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/15.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/16.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/16.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 17,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/17.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/17.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 18,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/18.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/18.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 19,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/19.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/19.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 20,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/20.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/20.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 21,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/21.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/21.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 22,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/22.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/22.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 23,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/23.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/23.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 24,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/24.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/24.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 25,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/25.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/25.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 26,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/26.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/26.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 27,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/27.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/27.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 28,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/28.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/28.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 29,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/29.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/29.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 30,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/30.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/30.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 31,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/31.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/31.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 32,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/32.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/32.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 33,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/33.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/33.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 34,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/34.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/34.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 35,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/35.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/35.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 36,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/36.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/36.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 37,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/37.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/37.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 38,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/38.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/38.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 39,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/39.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/39.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 40,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/40.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/40.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 41,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/41.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/41.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 42,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/42.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/42.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 43,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/43.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/43.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 44,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/44.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/44.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 45,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/45.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/45.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 46,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/46.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/46.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 47,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/47.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/47.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 48,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/48.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/48.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 49,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/49.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/49.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 50,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/50.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/50.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 51,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/51.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/51.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 52,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/52.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/52.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 53,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/53.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/53.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 54,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/54.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/54.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 55,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/55.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/55.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 56,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/56.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/56.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 57,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/57.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/57.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 58,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/58.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/58.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 59,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/59.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/59.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 60,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/60.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/60.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 61,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/61.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/61.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 62,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/62.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/62.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 63,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/63.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/63.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 64,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/64.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/64.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 65,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/65.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/65.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 66,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/66.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/66.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 67,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/67.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/67.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 68,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/68.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/68.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 69,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/69.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/69.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 70,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/70.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/70.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 71,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/71.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/71.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 72,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/72.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/72.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 73,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/73.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/73.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 74,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/74.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/74.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 75,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/75.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/75.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 76,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/76.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/76.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 77,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/77.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 78,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/78.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/78.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 79,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/79.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/79.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 80,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/80.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/80.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 81,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/81.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/81.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 82,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/82.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/82.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 83,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/83.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/83.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 84,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/84.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/84.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 85,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/85.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 86,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/86.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/86.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 87,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/87.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/87.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 88,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/88.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/250951/1/88.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 89,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/89.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 90,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/90.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 91,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/91.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 92,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/92.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 93,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/93.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 94,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/94.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 95,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/95.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 96,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/96.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 97,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/97.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 98,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/98.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 99,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/99.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 100,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/100.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 101,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/101.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 102,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/250951/1/102.mp4?lang=leg"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Os Auditores",
     "year": 2024,
     "tmdbId": 244071,
@@ -18439,165 +16545,6 @@
             "season": 1,
             "episode": 10,
             "url": "https://nixplay.lat/series/saimo-vods/221097/227189/1/10.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Meu colega de quarto é um Gumiho",
-    "year": 2021,
-    "tmdbId": 114118,
-    "tmdbTipo": "tv",
-    "imdbId": "tt13777028",
-    "thumb": "https://image.tmdb.org/t/p/w500/z5hWZAnMnvVJS8K6NNrbUbl8W29.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/bFjiFIVl8T3giKYQTweyr5Xp0QE.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/gLJwXaHSau9ZN516wLwwP5fdp6D.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/9rJ61D1LMINSqTktMe5GAa9bfep.png",
-    "desc": "Shin Woo Yeo é um professor bonito e inteligente. Ele também é uma raposa de nove caudas de 999 anos. Para se tornar um humano, ele coleta energia humana em uma cauda. Em breve, ele se tornará humano. Enquanto isso, Lee Dam é uma estudante universitária. Um dia, seu amigo bêbado adormece em cima de um carro caro. Ela se desculpa com Shin Woo Yeo, que é o proprietário do carro. Enquanto Lee Dam se esforça para levar sua amiga embora, Shin Woo Yeo lhe dá uma mão. Acontece um acidente que muda seu destino. A cauda de Shin Woo Yeo cai de sua boca e Lee Dam a engole sem querer. A cauda pode existir dentro de um ser humano por no máximo 1 ano e, depois disso, ela vai quebrar dentro dessa pessoa. Isso fará com que Lee Dam morra e Shin Woo Yeo perderá sua chance de se tornar um humano. Shin Woo Yeo explica a Lee Dam sua situação difícil e sugere que eles deveriam viver juntos até que encontrem uma solução. Lee Dam, que nunca teve um namorado na vida, agora mora com Shin Woo Yeo.",
-    "genre": [
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "runtime": 65,
-    "rating": 8.1,
-    "popularity": 7.7,
-    "audios": [
-      "dublado",
-      "legendado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/1.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/1.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/2.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/2.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/3.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/3.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/4.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/4.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/5.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/5.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/6.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/6.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/7.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/7.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/8.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/8.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/9.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/9.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/10.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/10.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/11.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/11.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/12.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/12.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/13.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/13.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/14.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/14.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/15.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/15.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/114118/1/16.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/114118/1/16.mp4?lang=leg"
-            ]
           }
         ]
       }
@@ -19638,95 +17585,6 @@
     ]
   },
   {
-    "title": "O Herdeiro Impossível",
-    "year": 2024,
-    "tmdbId": 223212,
-    "tmdbTipo": "tv",
-    "imdbId": "tt26693681",
-    "thumb": "https://image.tmdb.org/t/p/w500/7pkDg7fTMbdemdDHGdFTlh2a3P2.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/sXT9JVUznUwwVy3LsYeD4kCwGgv.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/if5ttwh8Vtk4RLZyko9Tcbb7a7y.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/94Mclm8qZaMV4T6xv6IfWomnw6C.png",
-    "desc": "Um garoto ambicioso cresce e entra em uma batalha de desejos em busca de um brilho próprio.",
-    "genre": [
-      "Drama"
-    ],
-    "runtime": 58,
-    "rating": 7.6,
-    "popularity": 4.8,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/223212/1/12.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Rainha do Divórcio",
     "year": 2024,
     "tmdbId": 222425,
@@ -19952,394 +17810,6 @@
             "season": 2,
             "episode": 8,
             "url": "https://nixplay.lat/series/saimo-vods/221097/215072/2/8.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Até o Fim da Lua",
-    "year": 2023,
-    "tmdbId": 137206,
-    "tmdbTipo": "tv",
-    "imdbId": "tt20857432",
-    "thumb": "https://image.tmdb.org/t/p/w500/xxaTu3Ibo5ZIYt6dEavYcIuvQMf.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/5fhS6Bh4VnF0SOZyZnhNpc0XHDb.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/xfCBPMODWJrFWiib3C2VAFBRwLg.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/wqlcL7FhloP0ZXUka4cQmNVJ4Dw.png",
-    "desc": "Em uma época em que os demônios estão no poder, eles são os mestres dos desprezíveis cultivadores e mortais. Os anciãos cultivadores consideram necessário enviar alguém de volta no tempo, para determinar a origem do lorde demônio e impedir seu despertar. Li Su Su aceita a missão, tornando-se a mortal Ye Xi Wu, terceira filha do General Ye que é casada com Tantai Jin, o príncipe refém e futuro lorde demônio. Ela está determinada a destruir Tantai Jin, que no futuro massacrará muitos. Mas como testemunha da vida passada de Tantai Jin e da ascensão ao poder, surge uma história inesperada, que complica sua busca.",
-    "genre": [
-      "Drama"
-    ],
-    "runtime": 55,
-    "rating": 8.3,
-    "popularity": 13.9,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Doramas | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/12.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/13.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/14.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/15.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/16.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 17,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/17.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 18,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/18.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 19,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/19.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 20,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/20.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 21,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/21.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 22,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/22.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 23,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/23.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 24,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/24.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 25,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/25.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 26,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/26.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 27,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/27.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 28,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/28.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 29,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/29.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 30,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/30.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 31,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/31.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 32,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/32.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 33,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/33.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 34,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/34.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 35,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/35.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 36,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/36.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 37,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/37.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 38,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/38.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 39,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/39.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 40,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/137206/1/40.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Meu Homem é um Cupido",
-    "year": 2023,
-    "tmdbId": 155040,
-    "tmdbTipo": "tv",
-    "imdbId": "tt30241060",
-    "thumb": "https://image.tmdb.org/t/p/w500/eAsPxMmbz5WPodGKxRWFzuSYQWL.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/vm1XKRtPkHmyTy9IXL1jDqROCIf.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/sAMXIreHjNR6XIBpboCgTy5Hpu5.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/8Oxk7NIamnLgkao2xdqHaXmemY0.png",
-    "desc": "Uma história de amor cruzada entre um cupido e uma humana. Humanos e seres mágicos não estão destinados a se relacionar, mas, quando ele atira uma flecha em si mesmo e se apaixona acidentalmente, o destino deles toma um rumo inesperado. Os dois se reconectam após séculos de reencarnação. Para onde essa história levará?",
-    "genre": [
-      "Comédia",
-      "Drama"
-    ],
-    "runtime": 65,
-    "rating": 7.5,
-    "popularity": 4.8,
-    "audios": [
-      "dublado",
-      "legendado"
-    ],
-    "group": "Doramas | Comédia",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/1.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/1.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/2.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/2.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/3.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/3.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/4.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/4.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/5.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/5.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/6.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/6.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/7.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/7.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/8.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/8.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/9.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/9.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/10.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/10.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/11.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/11.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/12.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/12.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/13.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/13.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/14.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/14.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/15.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/15.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/155040/1/16.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/155040/1/16.mp4?lang=leg"
-            ]
           }
         ]
       }
