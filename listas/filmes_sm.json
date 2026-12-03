@@ -15460,7 +15460,6 @@
   {
     "title": "A Bola Preta",
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802638.mp4",
-    "thumb": "https://image.tmdb.org/t/p/w500/66Pj7O90qWce4pYZYKriVkFNcOS.jpg",
     "audios": [
       "legendado"
     ],
@@ -17449,6 +17448,24 @@
     "group": "Filmes | Documentário"
   },
   {
+    "title": "A Carga [519116]",
+    "year": 2021,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/519116.mp4",
+    "tmdbId": 898820,
+    "tmdbTipo": "movie",
+    "imdbId": "tt12742766",
+    "thumb": "https://image.tmdb.org/t/p/w500/g0LFX03v60t6VTbW5BjDk8PS6fW.jpg",
+    "desc": "Luis Alberto Gaitán \"Lunga\" was a photographer from Guateque, Boyacá. He is the author of the most iconic pictures of the Colombian political leader Jorge Eliécer Gaitán, assassinated in 1948, giving birth to one of the cruellest waves of violence in the country. Since ever, Lunga's photographs have been reproduced over and over again without the proper credits. This film is a trip to the 40's and 50's Colombia's decades and it wants to give to Lunga the recognition of his work and his name in the history of Colombia as a photographer.",
+    "genre": [
+      "Documentário"
+    ],
+    "popularity": 0.2,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Documentário"
+  },
+  {
     "title": "A Carrocinha",
     "year": 1955,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/75210.mp4",
@@ -17601,8 +17618,8 @@
       "Suspense"
     ],
     "age": "14",
-    "rating": 6.8,
-    "popularity": 12,
+    "rating": 6.7,
+    "popularity": 9,
     "audios": [
       "dublado",
       "legendado"
@@ -17648,8 +17665,8 @@
       "Suspense"
     ],
     "age": "14",
-    "rating": 6.8,
-    "popularity": 12,
+    "rating": 6.7,
+    "popularity": 9,
     "audios": [
       "legendado"
     ],
@@ -18216,8 +18233,8 @@
       "Suspense"
     ],
     "age": "14",
-    "rating": 6.8,
-    "popularity": 12,
+    "rating": 6.7,
+    "popularity": 9,
     "audios": [
       "dublado"
     ],
@@ -18234,8 +18251,8 @@
       "Suspense"
     ],
     "age": "14",
-    "rating": 6.8,
-    "popularity": 12,
+    "rating": 6.7,
+    "popularity": 9,
     "audios": [
       "dublado"
     ],
@@ -23132,6 +23149,15 @@
     "group": "Filmes | Terror"
   },
   {
+    "title": "A Criatura",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/58903.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/zVUKwxHEwQE0jwNLXr3WrEWvHmn.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "A Criatura Mutante",
     "year": 2020,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795458.mp4",
@@ -26770,13 +26796,26 @@
     "group": "Filmes | Cinema TV"
   },
   {
-    "title": "A Escolhida [627290]",
-    "url": "https://nixplay.lat/movie/saimo-vods/221097/627290.mp4",
+    "title": "A Escolhida",
+    "year": 2011,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1148782.mp4",
+    "tmdbId": 1148782,
+    "tmdbTipo": "movie",
+    "imdbId": "tt28297198",
     "thumb": "https://image.tmdb.org/t/p/w500/tDqeMpHL7k2oa9GtRmxyCv2b4hM.jpg",
+    "desc": "Todos os dias uma jovem estudante é observada por Eleonora, uma mulher misteriosa de olhar gélido e penetrante. O breve encontro entre as duas provoca uma sinistra mudança no destino da garota, como um feitiço de predestinação.",
+    "genre": [
+      "Mistério",
+      "Terror"
+    ],
+    "age": "10",
+    "runtime": 8,
+    "rating": 8,
+    "popularity": 0.1,
     "audios": [
       "dublado"
     ],
-    "group": "Filmes"
+    "group": "Filmes | Mistério"
   },
   {
     "title": "A Escuridao",
@@ -28818,9 +28857,32 @@
     "year": 1994,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777450.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22482.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/22067.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22482.mp4"
     ],
+    "tmdbId": 22067,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0110186",
+    "thumb": "https://image.tmdb.org/t/p/w500/2dXA5dNh3kqDQwRt08TxxgldTOW.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/8yUVptQ82wWax8h3X9lURadGZ0d.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/4JiLjX0STeYNTOuITFEKlARVX2P.jpg",
+    "desc": "The story of a young man who must confront his own fears about love as well as his relationships with family and friends.",
+    "genre": [
+      "Crime",
+      "Drama",
+      "Romance"
+    ],
+    "runtime": 119,
+    "rating": 6.6,
+    "popularity": 1.4,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Crime"
+  },
+  {
+    "title": "A Face da Verdade [22067]",
+    "year": 1994,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/22067.mp4",
     "tmdbId": 22067,
     "tmdbTipo": "movie",
     "imdbId": "tt0110186",
@@ -29780,9 +29842,29 @@
     "year": 2024,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777505.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22490.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/1380861.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22490.mp4"
     ],
+    "tmdbId": 1380861,
+    "tmdbTipo": "movie",
+    "thumb": "https://image.tmdb.org/t/p/w500/fSjEqdSvrrd0uOAH5l7iIKb649c.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/eCTWVtW0qEGEWPaFWIwFyYnz5C0.jpg",
+    "desc": "Ao acordar no meio da noite, uma mulher caminha por uma casa escura em busca de uma saída.",
+    "genre": [
+      "Fantasia",
+      "Terror"
+    ],
+    "age": "14",
+    "runtime": 9,
+    "popularity": 0.1,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Fantasia"
+  },
+  {
+    "title": "A Febre [1380861]",
+    "year": 2024,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1380861.mp4",
     "tmdbId": 1380861,
     "tmdbTipo": "movie",
     "thumb": "https://image.tmdb.org/t/p/w500/fSjEqdSvrrd0uOAH5l7iIKb649c.jpg",
@@ -34085,6 +34167,15 @@
     "group": "Filmes | Drama"
   },
   {
+    "title": "A Garota dos Meus Sonhos",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/170603.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/rH5S0oCOpEfzUBZVPblSv8PtT7u.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "A Garota dos Meus Sonhos [39467]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/39467.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/rH5S0oCOpEfzUBZVPblSv8PtT7u.jpg",
@@ -35189,6 +35280,19 @@
       "dublado"
     ],
     "group": "Filmes"
+  },
+  {
+    "title": "A Grande Luta [857278]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/857278.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/b43BGGWKiPzkAnqyz3mVV0YzZzq.jpg",
+    "genre": [
+      "Família",
+      "Comédia"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Família"
   },
   {
     "title": "A Grande Mentira",
@@ -51921,6 +52025,30 @@
     "group": "Filmes | Thriller"
   },
   {
+    "title": "A Máquina Infernal [846807]",
+    "year": 2022,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/846807.mp4",
+    "tmdbId": 916605,
+    "tmdbTipo": "movie",
+    "imdbId": "tt15275256",
+    "thumb": "https://image.tmdb.org/t/p/w500/oUOBG41EQQXUc6P7Ay7f73yZxH8.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/68t9YraLbv4BHikPmjcw7SOPJi3.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/8d4gNr2WoW8U2AlRMUSrcBxWXNd.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/jfnLYO6SI2eWPRNA9mG9cArl14X.png",
+    "desc": "O recluso e controverso autor Bruce Cogburn é tirado do esconderijo por um fã obsessivo, forçando o romancista a confrontar um passado do qual ele achava que poderia escapar e a explicar os eventos desencadeados por seu best-seller décadas antes. A busca de Cogburn por quem está por trás da manipulação e do tormento mental que ele encontra leva a uma montanha-russa emocional cheia de medo e perigo, onde as coisas nem sempre são tão claras quanto parecem e onde ações passadas podem ter consequências terríveis.",
+    "genre": [
+      "Thriller",
+      "Mistério"
+    ],
+    "runtime": 111,
+    "rating": 6.2,
+    "popularity": 2.6,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Thriller"
+  },
+  {
     "title": "A Máquina dos Sonhos",
     "year": 1991,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/66469.mp4",
@@ -52918,7 +53046,8 @@
     "year": 1986,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783162.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/47243.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/47243.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/74225.mp4"
     ],
     "tmdbId": 74225,
     "tmdbTipo": "movie",
@@ -53195,13 +53324,29 @@
     "group": "Filmes | Comédia"
   },
   {
-    "title": "A Noite das Brincadeiras Mortais [74225]",
-    "url": "https://nixplay.lat/movie/saimo-vods/221097/74225.mp4",
+    "title": "A Noite das Brincadeiras Mortais",
+    "year": 1986,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/24913.mp4",
+    "tmdbId": 24913,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0090655",
     "thumb": "https://image.tmdb.org/t/p/w500/gw4H1ZRBkPUaCzj3Bk2gBXbrpZ4.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/lLxz3D3LBhyO3q9F0eBqSjepoD4.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/pqlUYwwEYicdEayWrk3TTbrZ6U1.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/rVajJnMasWF6psV8kNL8Jb6KAtn.png",
+    "desc": "Um grupo de estudantes vai passar o fim de semana do Dia da Mentira na casa de uma colega em uma ilha remota. Aos poucos, as pessoas vão morrendo uma a uma em circunstâncias cada vez mais estranhas.",
+    "genre": [
+      "Terror",
+      "Mistério"
+    ],
+    "age": "16",
+    "runtime": 89,
+    "rating": 6,
+    "popularity": 2.3,
     "audios": [
       "dublado"
     ],
-    "group": "Filmes"
+    "group": "Filmes | Terror"
   },
   {
     "title": "A Noite das Bruxas",
@@ -55812,6 +55957,15 @@
       "legendado"
     ],
     "group": "Filmes | Drama"
+  },
+  {
+    "title": "A Ovelha Negra",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/13997.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/ihGI8Gldygi49hV62mKa850H3Gf.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "A Ovelha Negra [336222]",
@@ -60221,6 +60375,19 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Terror"
+  },
+  {
+    "title": "A Próxima Vítima [110093]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/110093.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/sQxDZKXYSK8Tp6xxub5IpMD47xx.jpg",
+    "genre": [
+      "Terror",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Terror"
   },
@@ -65015,6 +65182,7 @@
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802870.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802753.mp4"
     ],
+    "thumb": "https://image.tmdb.org/t/p/w500/9duTLm4Xk62wGIWJBfdco9lPHvW.jpg",
     "audios": [
       "dublado",
       "legendado"
@@ -65383,6 +65551,18 @@
       "dublado"
     ],
     "group": "Filmes | Terror"
+  },
+  {
+    "title": "A Síndrome",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1082415.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/i29cfe8jk0bhiRLrhkaghVCnUA7.jpg",
+    "genre": [
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Suspense"
   },
   {
     "title": "A Síndrome de Berlin",
@@ -68077,6 +68257,33 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Animação"
+  },
+  {
+    "title": "A Viagem [634296]",
+    "year": 2001,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/634296.mp4",
+    "tmdbId": 129,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0245429",
+    "thumb": "https://image.tmdb.org/t/p/w500/hhoKhsyJ3hFaxEm5pMdZRiTu2lJ.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/ymc0OeXqhTcngENTbhiCHCH6iw6.png",
+    "desc": "Chihiro e seus pais estão se mudando para uma cidade diferente. A caminho da nova casa, o pai decide pegar um atalho. Eles se deparam com uma mesa repleta de comida, embora ninguém esteja por perto. Chihiro sente o perigo, mas seus pais começam a comer. Quando anoitece, eles se transformam em porcos. Agora, apenas Chihiro pode salvá-los.",
+    "genre": [
+      "Animação",
+      "Família",
+      "Fantasia",
+      "Aventura"
+    ],
+    "age": "10",
+    "runtime": 125,
+    "rating": 8.5,
+    "popularity": 45.5,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Animação"
   },
@@ -72390,8 +72597,8 @@
       "Suspense"
     ],
     "age": "14",
-    "rating": 6.8,
-    "popularity": 12,
+    "rating": 6.7,
+    "popularity": 9,
     "audios": [
       "dublado"
     ],
@@ -82381,6 +82588,21 @@
     "group": "Filmes | Drama"
   },
   {
+    "title": "Aftermath",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1144047.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/3jVwnnSD4YxkGZM1F6RdLAu8Ayy.jpg",
+    "genre": [
+      "Ficção científica",
+      "Mistério",
+      "Drama",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Ficção científica"
+  },
+  {
     "title": "Aftershock",
     "year": 2012,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/123103.mp4",
@@ -85358,9 +85580,30 @@
     "year": 2011,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781238.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37637.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/72842.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37637.mp4"
     ],
+    "tmdbId": 72842,
+    "tmdbTipo": "movie",
+    "imdbId": "tt1541149",
+    "thumb": "https://image.tmdb.org/t/p/w500/5t8UtFxxdf0QtwUZZ5vF3ei91mO.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/atPa3FCFIyJtJNeQUU12xGyP9Sz.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/bM0vYlrfd1TWO3AsOOnOo57E2fO.png",
+    "desc": "Garota órfã passa a conviver com a família de sua única amiga e gera turbulências por seu estilo controverso e pelo envolvimento com seu pai.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 90,
+    "rating": 6,
+    "popularity": 1.1,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Albatroz [72842]",
+    "year": 2011,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/72842.mp4",
     "tmdbId": 72842,
     "tmdbTipo": "movie",
     "imdbId": "tt1541149",
@@ -88786,7 +89029,8 @@
     "year": 2020,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783478.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/47592.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/47592.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/614696.mp4"
     ],
     "tmdbId": 614696,
     "tmdbTipo": "movie",
@@ -92130,8 +92374,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34908.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786990.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/63610.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/13902.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/63610.mp4"
     ],
     "thumb": "https://image.tmdb.org/t/p/w500/qZOWoWHH8Ukwtxl6MASFtXfy84c.jpg",
     "genre": [
@@ -92213,6 +92456,21 @@
       "legendado"
     ],
     "group": "Filmes | Terror"
+  },
+  {
+    "title": "Amaldiçoada [13902]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/13902.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/qZOWoWHH8Ukwtxl6MASFtXfy84c.jpg",
+    "genre": [
+      "Suspense",
+      "Faroeste",
+      "Drama",
+      "Terror"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Suspense"
   },
   {
     "title": "Amaldiçoado",
@@ -94407,15 +94665,6 @@
       "dublado"
     ],
     "group": "Filmes | Terror"
-  },
-  {
-    "title": "American Shaolin: Uma Nova Raça de Kickboxer",
-    "url": "https://nixplay.lat/movie/saimo-vods/221097/36934.mp4",
-    "thumb": "https://image.tmdb.org/t/p/w500/cp04wbuMkBEn6nTUY8gp3hmgf8D.jpg",
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes"
   },
   {
     "title": "American Sicario",
@@ -103206,6 +103455,19 @@
     "group": "Filmes | TV"
   },
   {
+    "title": "Anjo Negro [1361495]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1361495.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/17usk3QMG1wz115XIrUh4sj4d92.jpg",
+    "genre": [
+      "TV",
+      "Drama"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | TV"
+  },
+  {
     "title": "Anjo Vingador",
     "year": 1985,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/67390.mp4",
@@ -103354,6 +103616,15 @@
       "dublado"
     ],
     "group": "Filmes | Ação"
+  },
+  {
+    "title": "Anjo da Vingança",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/67392.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/g5H5CVyfQIMBJCK0UaVog3fapmn.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Anjo da Vingança [192712]",
@@ -105036,7 +105307,8 @@
     "year": 2020,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786849.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/64328.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/64328.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/627290.mp4"
     ],
     "tmdbId": 627290,
     "tmdbTipo": "movie",
@@ -105054,7 +105326,8 @@
     "rating": 6.2,
     "popularity": 2.5,
     "audios": [
-      "legendado"
+      "legendado",
+      "dublado"
     ],
     "group": "Filmes | Terror"
   },
@@ -105422,6 +105695,29 @@
     "title": "Antes de Partir",
     "year": 2018,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/513243.mp4",
+    "tmdbId": 513243,
+    "tmdbTipo": "movie",
+    "imdbId": "tt5459382",
+    "thumb": "https://image.tmdb.org/t/p/w500/I7bVa6GFmCaHuz9wQWTuyBnji6.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/nl9qVm3EbFOqgEQrXtaJtlSAVf0.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/5Sxt2voNtavMJ4jVF6JzvF2Sfra.jpg",
+    "desc": "Rory MacNeil é um escocês ranzinza que não dá a mínima para a opinião dos outros. Um dia ele descobre que tem poucos meses de vida, e sua possível salvação está em São Francisco. Contrariado, ele abandona a ilha onde sempre viveu e vai se hospedar na casa do filho, que não vê há anos e com quem tem uma relação conturbada. Mas um golpe do destino dá a Rory uma nova chance, não só com seu filho e seu neto, mas também com seu próprio coração.",
+    "genre": [
+      "Drama"
+    ],
+    "age": "14",
+    "runtime": 107,
+    "rating": 6.3,
+    "popularity": 1.2,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Antes de Partir [7350]",
+    "year": 2018,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/7350.mp4",
     "tmdbId": 513243,
     "tmdbTipo": "movie",
     "imdbId": "tt5459382",
@@ -107778,9 +108074,31 @@
     "year": 2018,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777933.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23810.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/785008.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23810.mp4"
     ],
+    "tmdbId": 785008,
+    "tmdbTipo": "movie",
+    "imdbId": "tt6143928",
+    "thumb": "https://image.tmdb.org/t/p/w500/dmKJSpNsmtnF9YbBpNWtCP10vrc.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/hrxx5xFUfxvn2YBYXdhlJogJXhu.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/btq77BPOOAhw3235pHetLgrMh8Z.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/rCuaTjiycqEDAbMQrc3WhEcRwRE.png",
+    "desc": "Uma dona de casa rica da Costa Leste tem sua vida virada de cabeça para baixo quando seu cunhado distante aparece para uma visita inesperada. Forçada a encarar a profunda disfunção de seu casamento, ela precisa desafiar o status quo e repensar seu próprio destino.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 90,
+    "rating": 3.2,
+    "popularity": 0.7,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Apesar de Tudo [785008]",
+    "year": 2018,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/785008.mp4",
     "tmdbId": 785008,
     "tmdbTipo": "movie",
     "imdbId": "tt6143928",
@@ -109951,7 +110269,8 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23863.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786985.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/64599.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/64599.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/940139.mp4"
     ],
     "thumb": "https://image.tmdb.org/t/p/w500/admY0YA4SxaeukplTHFmHM24tCJ.jpg",
     "genre": [
@@ -136920,6 +137239,9 @@
   {
     "title": "Barbie O Quebra-Nozes",
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801783.mp4",
+    "mirrors": [
+      "https://nixplay.lat/movie/saimo-vods/221097/15167.mp4"
+    ],
     "thumb": "https://image.tmdb.org/t/p/w500/dm7IBahbPkjbc5FOD6pW0mjYVAA.jpg",
     "genre": [
       "Animação",
@@ -137355,9 +137677,6 @@
     "title": "Barbie em O Quebra-Nozes",
     "year": 2026,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/1760311.mp4",
-    "mirrors": [
-      "https://nixplay.lat/movie/saimo-vods/221097/15167.mp4"
-    ],
     "thumb": "https://image.tmdb.org/t/p/w500/kvNqTV9GKDKfPpbxZ7mgQPKElct.jpg",
     "genre": [
       "Animação",
@@ -138522,6 +138841,20 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39723.mp4"
     ],
+    "thumb": "https://image.tmdb.org/t/p/w500/3CbQM3LoQXGWqN2HQYWy1gqWoRZ.jpg",
+    "genre": [
+      "Drama",
+      "TV",
+      "Romance"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Batalha de Natal [150308]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/150308.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/3CbQM3LoQXGWqN2HQYWy1gqWoRZ.jpg",
     "genre": [
       "Drama",
@@ -148760,6 +149093,19 @@
     "group": "Filmes | Ação"
   },
   {
+    "title": "Blame",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/876572.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/nnUoDaNvZXc1iD9SO43lMJ2xDCV.jpg",
+    "genre": [
+      "Suspense",
+      "Drama"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Suspense"
+  },
+  {
     "title": "Blankman Um Super-Herói Muito Atrapalhado",
     "year": 1994,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775260.mp4",
@@ -158288,6 +158634,15 @@
     "group": "Filmes | Thriller"
   },
   {
+    "title": "Busca Alucinante",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/199420.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/kvsfS8BvCslGATSc4vzVlxfCFkG.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Busca Alucinante [43642]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/43642.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/kvsfS8BvCslGATSc4vzVlxfCFkG.jpg",
@@ -162175,6 +162530,30 @@
     "group": "Filmes"
   },
   {
+    "title": "Caindo Como Flocos de Neve",
+    "year": 2024,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1298472.mp4",
+    "tmdbId": 1298472,
+    "tmdbTipo": "movie",
+    "imdbId": "tt32622618",
+    "thumb": "https://image.tmdb.org/t/p/w500/koRvn4KKPhURv0TOVGKvAJ3T893.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/nFTZSLycMXJh6nX3NMZmzeYqBi9.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/ffYR1O6DO8EX3bdgrJ1r91x18OP.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/z9FgRviFOqKDwq4wjYputwuTfqS.png",
+    "desc": "Uma fotógrafa busca um raro floco de neve de 12 lados para sua mostra e, com um amigo de infância, vive uma jornada inesquecível.",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "runtime": 84,
+    "rating": 5.9,
+    "popularity": 1.3,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Romance"
+  },
+  {
     "title": "Caindo em Pe",
     "year": 2020,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/597231.mp4",
@@ -162386,8 +162765,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48092.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794104.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96748.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/663260.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96748.mp4"
     ],
     "tmdbId": 663260,
     "tmdbTipo": "movie",
@@ -162409,6 +162787,32 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Mistério"
+  },
+  {
+    "title": "Caixa Preta [663260]",
+    "year": 2021,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/663260.mp4",
+    "tmdbId": 663260,
+    "tmdbTipo": "movie",
+    "imdbId": "tt10341034",
+    "thumb": "https://image.tmdb.org/t/p/w500/9Ee7gyWAF3OXRnsUOAMwB1Rwgmf.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/92tLofRwuX0mdqcybPz03xhpIgS.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/ofTXbhG2wZ3hrNbnoGvkNhWrjGB.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/8BxCoIvEP9uQYAYIEFmC99DibLv.png",
+    "desc": "O que aconteceu a bordo do voo Dubai-Paris antes de bater no maciço alpino? Técnico na BEA, autoridade responsável pelas investigações de segurança na aviação civil, Mathieu Vasseur é o investigador principal desse desastre aéreo sem precedentes. Teria sido um erro do piloto? Falha técnica? Ato terrorista? A análise minuciosa das caixas pretas fará com que Mathieu conduza secretamente a sua própria investigação. Ele ainda não sabe até onde vai a sua busca pela verdade.",
+    "genre": [
+      "Mistério",
+      "Thriller",
+      "Drama"
+    ],
+    "age": "14",
+    "runtime": 130,
+    "rating": 7.3,
+    "popularity": 4.8,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Mistério"
   },
@@ -164623,6 +165027,15 @@
       "dublado"
     ],
     "group": "Filmes | Drama"
+  },
+  {
+    "title": "Camuflagem",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/351984.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/iANAMsTvFpQWsidw536t6RwsE1p.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Camuflagem [56085]",
@@ -199091,6 +199504,15 @@
     "group": "Filmes | Ação"
   },
   {
+    "title": "Cortina de Fumaça",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/10149.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/4y376lUdfrIILKRNUCgYPxnP5eo.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Cortina de Fumaça [840652]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/840652.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/4y376lUdfrIILKRNUCgYPxnP5eo.jpg",
@@ -200871,6 +201293,31 @@
       "legendado"
     ],
     "group": "Filmes | Comédia"
+  },
+  {
+    "title": "Criando o Natal",
+    "year": 2023,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1129782.mp4",
+    "tmdbId": 1129782,
+    "tmdbTipo": "movie",
+    "imdbId": "tt27558065",
+    "thumb": "https://image.tmdb.org/t/p/w500/3FksPZqj2kIiiGHI3AGfUAkmGDM.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/lq2ibIRAoNCNnPA37hmFr3AH973.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/xO4H8vdbo9MmgjYZwnEc4kZXOpR.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/2t98YZW5TFdzUzrZplmh01IAO0r.png",
+    "desc": "Harper, uma professora e aspirante a ilustradora, é escolhida para colaborar com Caleb, um exigente autor de livros infantis cuja fama está diminuindo.",
+    "genre": [
+      "Romance",
+      "Comédia",
+      "Cinema TV"
+    ],
+    "runtime": 90,
+    "rating": 6,
+    "popularity": 1.2,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Romance"
   },
   {
     "title": "Criança em Perigo",
@@ -218946,8 +219393,7 @@
     "year": 2006,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778153.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25238.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/3549.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25238.mp4"
     ],
     "tmdbId": 3549,
     "tmdbTipo": "movie",
@@ -218981,6 +219427,30 @@
       "legendado"
     ],
     "group": "Filmes"
+  },
+  {
+    "title": "Depois do Casamento [3549]",
+    "year": 2006,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/3549.mp4",
+    "tmdbId": 3549,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0457655",
+    "thumb": "https://image.tmdb.org/t/p/w500/91H7yhhn7EL26sk23jOr1eBBJXD.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/c2nxaEE0yBcg9qeqrisbkvBxTNh.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/Aum2etYcyf7QMNbkADEOW7LdSyt.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/4uKSjtdmtOpCY6evxP2IeMD4koh.png",
+    "desc": "Jacob mantém com dificuldades um orfanato na Índia. Um empresário dinamarquês oferece uma doação, mas para obtê-la, Jacob vai à Dinamarca participar do casamento da filha dele. Lá ele descobre um segredo de família que pode mudar sua vida.",
+    "genre": [
+      "Drama"
+    ],
+    "age": "12",
+    "runtime": 124,
+    "rating": 7.2,
+    "popularity": 1.8,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
   },
   {
     "title": "Depois do Divórcio Meu Ex-Marido se Apaixonou Por Mim",
@@ -227371,6 +227841,20 @@
     "group": "Filmes"
   },
   {
+    "title": "Diabólico",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/323370.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/tteZE990Q0vCMevNqotdIzLxPBD.jpg",
+    "genre": [
+      "Terror",
+      "Ficção científica",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Terror"
+  },
+  {
     "title": "Diamant brut",
     "year": 2024,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788343.mp4",
@@ -235479,8 +235963,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14649.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788570.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70467.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/1526936.mp4?lang=leg"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70467.mp4"
     ],
     "tmdbId": 1526936,
     "tmdbTipo": "movie",
@@ -235494,6 +235977,25 @@
     "popularity": 0.2,
     "audios": [
       "dublado",
+      "legendado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Domingo de Páscoa [1526936]",
+    "year": 2008,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1526936.mp4?lang=leg",
+    "tmdbId": 1526936,
+    "tmdbTipo": "movie",
+    "imdbId": "tt1267829",
+    "thumb": "https://image.tmdb.org/t/p/w500/eTCROWXdNEP6Hip7MQ4oGrCxZS8.jpg",
+    "desc": "Um médico em busca de alívio. Uma mãe-prostituta. Um policial-corrupto-correto. Uma malabarista-mirim-de-rua. Vidas tortas e malditas que se encontram e desencontram em torno de uma barraca fajuta de hot-dog, no calçadão de Copacabana.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 15,
+    "popularity": 0.2,
+    "audios": [
       "legendado"
     ],
     "group": "Filmes | Drama"
@@ -265849,6 +266351,19 @@
     "group": "Filmes | Terror"
   },
   {
+    "title": "Estrada da Morte [41393]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/41393.mp4?lang=leg",
+    "thumb": "https://image.tmdb.org/t/p/w500/9grd4OCigNRhVvTiV3U5g5Kfeh1.jpg",
+    "genre": [
+      "Terror",
+      "Mistério"
+    ],
+    "audios": [
+      "legendado"
+    ],
+    "group": "Filmes | Terror"
+  },
+  {
     "title": "Estrada da Ressureição",
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084599.mp4",
     "mirrors": [
@@ -266644,6 +267159,19 @@
       "legendado"
     ],
     "qualidadeMax": "4K",
+    "group": "Filmes | Comédia"
+  },
+  {
+    "title": "Está Tudo Bem [1314808]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1314808.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/zHhRx6t96UlClbgygDK5upHr68t.jpg",
+    "genre": [
+      "Comédia",
+      "Drama"
+    ],
+    "audios": [
+      "dublado"
+    ],
     "group": "Filmes | Comédia"
   },
   {
@@ -275760,6 +276288,15 @@
     "group": "Filmes | Crime"
   },
   {
+    "title": "Fama",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/3537.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/7IDmjMU3gOmECooFFiPuWN2v4lQ.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Fama [28665]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/28665.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/7IDmjMU3gOmECooFFiPuWN2v4lQ.jpg",
@@ -283126,10 +283663,12 @@
   },
   {
     "title": "Finja-se de Morto",
+    "year": 2026,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802881.mp4",
     "mirrors": [
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802888.mp4"
     ],
+    "thumb": "https://image.tmdb.org/t/p/w500/64upOrgNEQ4cyNTInwXo0gBkaaZ.jpg",
     "audios": [
       "dublado"
     ],
@@ -283139,6 +283678,7 @@
     "title": "Finja-se de Morto",
     "year": 2026,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805279.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/64upOrgNEQ4cyNTInwXo0gBkaaZ.jpg",
     "audios": [
       "dublado"
     ],
@@ -285385,11 +285925,14 @@
   {
     "title": "Fogo Cruzado",
     "year": 2023,
-    "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803967.mp4",
+    "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805155.mp4",
     "mirrors": [
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300817.mp4",
+      "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803967.mp4",
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3729.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788830.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72754.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72754.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/926680.mp4"
     ],
     "tmdbId": 926680,
     "tmdbTipo": "movie",
@@ -285414,13 +285957,9 @@
     "group": "Filmes | Ação"
   },
   {
-    "title": "Fogo Cruzado",
+    "title": "Fogo Cruzado [26559]",
     "year": 2023,
-    "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805155.mp4",
-    "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300817.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/926680.mp4"
-    ],
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/26559.mp4",
     "tmdbId": 926680,
     "tmdbTipo": "movie",
     "imdbId": "tt16154506",
@@ -292483,6 +293022,32 @@
     "runtime": 90,
     "rating": 6.4,
     "popularity": 5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Ação"
+  },
+  {
+    "title": "Furia [126593]",
+    "year": 2014,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/126593.mp4",
+    "tmdbId": 242310,
+    "tmdbTipo": "movie",
+    "imdbId": "tt2401807",
+    "thumb": "https://image.tmdb.org/t/p/w500/pAZJoPuiKDWoPWHAucF1WWfzDjY.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/sg2ABfteLaTvYKe3LPPmQlZMrvN.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/m18REJrhAIwLPkRJGDZinLZd55D.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/WQ56Lzpfwzv7aakFiOY2tYGfr0.png",
+    "desc": "Paul Maguire (Nicolas Cage) esteve envolvido durante muito tempo com o mundo do crime, mas hoje ele tenta viver uma vida tranquila, protegendo a sua filha. Um dia, no entanto, a garota é sequestrada pelos líderes da máfia russa. Paul decide reunir os amigos de antigamente e se vingar dos sequestradores.",
+    "genre": [
+      "Ação",
+      "Crime",
+      "Thriller"
+    ],
+    "age": "16",
+    "runtime": 98,
+    "rating": 5.2,
+    "popularity": 2.7,
     "audios": [
       "dublado"
     ],
@@ -307140,6 +307705,15 @@
     "group": "Filmes | Aventura"
   },
   {
+    "title": "Guerra nas Ruas",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/273817.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/paN95Qo93vXK9pOOTseScUHcM2B.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Guerra nas Ruas [475964]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/475964.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/paN95Qo93vXK9pOOTseScUHcM2B.jpg",
@@ -313887,6 +314461,15 @@
     "group": "Filmes | Terror"
   },
   {
+    "title": "Help",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/851438.mp4?lang=leg",
+    "thumb": "https://image.tmdb.org/t/p/w500/AcvPAoA3ng61bFvbrsuJ8gHMS9q.jpg",
+    "audios": [
+      "legendado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Help Point",
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806339.mp4",
     "audios": [
@@ -314044,8 +314627,7 @@
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44665.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789319.mp4",
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74301.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/1388238.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/1234902.mp4"
+      "https://nixplay.lat/movie/saimo-vods/221097/1388238.mp4"
     ],
     "thumb": "https://image.tmdb.org/t/p/w500/zXPjfu3ONgUMmN73Ot0d2RXLJbp.jpg",
     "genre": [
@@ -314255,6 +314837,20 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Herança [1234902]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1234902.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/zXPjfu3ONgUMmN73Ot0d2RXLJbp.jpg",
+    "genre": [
+      "Drama",
+      "Mistério",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Drama"
   },
@@ -317811,6 +318407,15 @@
     "group": "Filmes | Mistério"
   },
   {
+    "title": "Hollow",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1019318.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/lceSIJHVJspP3lxdQCkgHSzuT2.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Hollow [892989]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/892989.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/lceSIJHVJspP3lxdQCkgHSzuT2.jpg",
@@ -320556,7 +321161,8 @@
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803464.mp4",
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4108.mp4",
-      "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084936.mp4"
+      "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084936.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/192141.mp4"
     ],
     "tmdbId": 31676,
     "tmdbTipo": "movie",
@@ -320584,6 +321190,31 @@
     "title": "Horas de Desespero",
     "year": 1990,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/31676.mp4",
+    "tmdbId": 31676,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0099409",
+    "thumb": "https://image.tmdb.org/t/p/w500/2Dihgk4DtWWJ92BItYrrgKM4d3e.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/gc1Y41h4Pfx9MyBKhTo7rtRC7xs.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/sQ4NdQC03atY2nLFEbGiaO65zZi.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/6qgddNVQqtm1TDwZHo2QvYpqdFj.png",
+    "desc": "Michael Bosworth (Mickey Rourke) é um criminoso psicopata que está sendo julgado. Ele seduz Nancy Breyers (Kelly Lynch), sua advogada, que o ajuda a escapar, mas enquanto fogem ela fica para trás. Ele decide esperar por ela, assim decide se esconder na casa do Cornells. Porém parece que os Cornells têm seus próprios problemas, pois Tim Cornell (Anthony Hopkins) e Nora Cornell (Mimi Rogers) estão se separando. Há ainda um agente do F.B.I., que está usando a advogada para levá-lo até Bosworth.",
+    "genre": [
+      "Thriller",
+      "Crime"
+    ],
+    "age": "16",
+    "runtime": 106,
+    "rating": 5.4,
+    "popularity": 1.9,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Thriller"
+  },
+  {
+    "title": "Horas de Desespero [18612]",
+    "year": 1990,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/18612.mp4",
     "tmdbId": 31676,
     "tmdbTipo": "movie",
     "imdbId": "tt0099409",
@@ -331100,8 +331731,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21460.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789294.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/75309.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/194856.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/75309.mp4"
     ],
     "tmdbId": 194856,
     "tmdbTipo": "movie",
@@ -331120,6 +331750,29 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Inocência [194856]",
+    "year": 1983,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/194856.mp4",
+    "tmdbId": 194856,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0087473",
+    "thumb": "https://image.tmdb.org/t/p/w500/1wstotGdg6O8hsXX3b3ochErHZk.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/qn4yFJIpZNah2VctSZnOThNScmV.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/ja9ZT6Plhp8ubxddbqu3O7eNxga.jpg",
+    "desc": "No Brasil imperial, um médico itinerante (Édson Celulari) em suas andanças conhece uma moça acometida de malária (Fernanda Torres) por quem se apaixona, sendo correspondido. Entretanto, o pai da jovem a prometeu para um rico fazendeiro da região e não admite ter sua vontade contestada.",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "runtime": 118,
+    "rating": 5.6,
+    "popularity": 0.4,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Drama"
   },
@@ -331881,34 +332534,9 @@
     "year": 2019,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778444.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26896.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26896.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/500916.mp4"
     ],
-    "tmdbId": 500916,
-    "tmdbTipo": "movie",
-    "imdbId": "tt7394816",
-    "thumb": "https://image.tmdb.org/t/p/w500/awFeMJIo2KibIBCrzcsgmcZnMHf.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/lY3CHPKZV41z5rW2npA0UGeMAHI.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/A3DD0R6vZ5SwD0qGKaU7HL5KVat.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/lQwXOM5EQQdJLsvJ2xAO8OsgNF3.png",
-    "desc": "O caçador Frank Walsh (Nicolas Cage) trabalha para alguns zoológicos dos Estados Unidos e está dedicando sua vida para proteger uns animais que capturou na Floresta Amazônica. Ele embarca num navio cargueiro sem saber que está ao lado de Richard Loffler, um assassino que está sendo extraditado para os EUA em segredo, e, com isso, a viagem começa a ter problemas.",
-    "genre": [
-      "Ação",
-      "Aventura",
-      "Thriller"
-    ],
-    "age": "14",
-    "runtime": 96,
-    "rating": 5.6,
-    "popularity": 3.5,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes | Ação"
-  },
-  {
-    "title": "Instinto",
-    "year": 2019,
-    "url": "https://nixplay.lat/movie/saimo-vods/221097/500916.mp4",
     "tmdbId": 500916,
     "tmdbTipo": "movie",
     "imdbId": "tt7394816",
@@ -331947,6 +332575,19 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Ação"
+  },
+  {
+    "title": "Instinto Assassino [123324]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/123324.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/wvgGvC0Y8AtahNkwCaHyRpIdusX.jpg",
+    "genre": [
+      "Ação",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Ação"
   },
@@ -332305,6 +332946,32 @@
       "legendado"
     ],
     "group": "Filmes | Terror"
+  },
+  {
+    "title": "Instinto [1286641]",
+    "year": 2019,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1286641.mp4",
+    "tmdbId": 500916,
+    "tmdbTipo": "movie",
+    "imdbId": "tt7394816",
+    "thumb": "https://image.tmdb.org/t/p/w500/awFeMJIo2KibIBCrzcsgmcZnMHf.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/lY3CHPKZV41z5rW2npA0UGeMAHI.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/A3DD0R6vZ5SwD0qGKaU7HL5KVat.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/lQwXOM5EQQdJLsvJ2xAO8OsgNF3.png",
+    "desc": "O caçador Frank Walsh (Nicolas Cage) trabalha para alguns zoológicos dos Estados Unidos e está dedicando sua vida para proteger uns animais que capturou na Floresta Amazônica. Ele embarca num navio cargueiro sem saber que está ao lado de Richard Loffler, um assassino que está sendo extraditado para os EUA em segredo, e, com isso, a viagem começa a ter problemas.",
+    "genre": [
+      "Ação",
+      "Aventura",
+      "Thriller"
+    ],
+    "age": "14",
+    "runtime": 96,
+    "rating": 5.6,
+    "popularity": 3.5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Ação"
   },
   {
     "title": "Instinto [1395618]",
@@ -342167,6 +342834,15 @@
       "legendado"
     ],
     "group": "Filmes | Drama"
+  },
+  {
+    "title": "Jogo Duro",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/351373.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/6A0LAngzGv1NmcXKHJdI71tOBeU.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Jogo Duro [2155]",
@@ -358951,9 +359627,28 @@
     "year": 2016,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778692.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/27244.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/602155.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/27244.mp4"
     ],
+    "tmdbId": 602155,
+    "tmdbTipo": "movie",
+    "imdbId": "tt4703728",
+    "thumb": "https://image.tmdb.org/t/p/w500/SQyT5mmDfXiB9Ymiyhftjsh8LL.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/jwPoi7kPUtnNBolVxqk8CN8xTBU.jpg",
+    "desc": "There's always an irreparable gap left by the loss of someone you love. Calvin is constantly reminded of the gap Zoe created when she killed the only person he really had. For Zoe, Calvin is just a reminder of a past she wants to forget. But then again, maybe nothing's ever truly irreparable.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 13,
+    "popularity": 0.1,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Lacuna [602155]",
+    "year": 2016,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/602155.mp4",
     "tmdbId": 602155,
     "tmdbTipo": "movie",
     "imdbId": "tt4703728",
@@ -367179,6 +367874,19 @@
     "group": "Filmes | Comédia"
   },
   {
+    "title": "Limites [606153]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/606153.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/qGNaVQQ2v1AEyp6K07vdWRj0cxX.jpg",
+    "genre": [
+      "Comédia",
+      "Drama"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Comédia"
+  },
+  {
     "title": "Limonov O Camaleão Russo",
     "year": 2024,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789697.mp4",
@@ -368803,6 +369511,26 @@
       "dublado"
     ],
     "group": "Filmes | Família"
+  },
+  {
+    "title": "Lizzie [646329]",
+    "year": 2026,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/646329.mp4",
+    "tmdbId": 1644878,
+    "tmdbTipo": "movie",
+    "thumb": "https://image.tmdb.org/t/p/w500/3QesjLRGXyXQnNEKX1KGZAajXFj.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/gSN9k52k2uLPBkf9TmXOoFxx78C.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/niPoi3h9xYh0fRvqMb3QWmYFMh2.jpg",
+    "desc": "A young woman, Eliza, returns to her hometown for summer break, and must confront a fragment of her past.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 9,
+    "popularity": 0.1,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
   },
   {
     "title": "Lição de Amor",
@@ -373187,6 +373915,28 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Fantasia"
+  },
+  {
+    "title": "Lua de Sangue [1056237]",
+    "year": 2025,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1056237.mp4",
+    "tmdbId": 1564649,
+    "tmdbTipo": "movie",
+    "thumb": "https://image.tmdb.org/t/p/w500/8cFTOHaFBnF3qlUliPSBpTz3J1f.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/sXm7MJbdeaEHNvklzzD5WuYiCxe.jpg",
+    "genre": [
+      "Fantasia",
+      "Terror",
+      "Animação"
+    ],
+    "age": "12",
+    "runtime": 11,
+    "rating": 9,
+    "popularity": 0.1,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Fantasia"
   },
@@ -383031,6 +383781,15 @@
       "dublado"
     ],
     "group": "Filmes | Thriller"
+  },
+  {
+    "title": "Malignant",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/803405.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/c8XXRzO3b0WGUYql2HkkSQ4SD2z.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Malignant [663810]",
@@ -399315,6 +400074,15 @@
     "group": "Filmes | Drama"
   },
   {
+    "title": "Metrópolis",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/9606.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/4XbTJgz5zADYp4fX6DbdhZga39q.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Meu Admirador Secreto",
     "year": 2018,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/497514.mp4",
@@ -400375,6 +401143,15 @@
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802832.mp4",
     "audios": [
       "legendado"
+    ],
+    "group": "Filmes"
+  },
+  {
+    "title": "Meu Casulo de Drywall",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1083860.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/gHK2FRHYChgermLNphA1v3WWtvk.jpg",
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes"
   },
@@ -404522,6 +405299,20 @@
     "group": "Filmes | Documentário"
   },
   {
+    "title": "Midas",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1288913.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/4OpIy4NafxHgGRRe5UVZCa2l7gY.jpg",
+    "genre": [
+      "Ação",
+      "Crime",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Ação"
+  },
+  {
     "title": "Midnight in the Switchgrass",
     "year": 2021,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790096.mp4",
@@ -406772,6 +407563,19 @@
       "legendado"
     ],
     "group": "Filmes | Drama"
+  },
+  {
+    "title": "Minha História",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/699280.mp4",
+    "mirrors": [
+      "https://nixplay.lat/movie/saimo-vods/221097/699280.mp4?lang=leg"
+    ],
+    "thumb": "https://image.tmdb.org/t/p/w500/f0vo1yoEVlbpJ0Fkn0FgU7dTrO8.jpg",
+    "audios": [
+      "dublado",
+      "legendado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Minha História [642434]",
@@ -411231,6 +412035,15 @@
     "group": "Filmes | Ação"
   },
   {
+    "title": "Missão Resgate de Natal",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1137888.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Missão Saturno 3",
     "year": 1980,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/19761.mp4",
@@ -415168,6 +415981,15 @@
     "group": "Filmes | Comédia"
   },
   {
+    "title": "Morrendo e Aprendendo",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/12187.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/gSqaYO4MO57nLZqnod4N2BWV02Q.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Morrendo e Aprendendo [330112]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/330112.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/gSqaYO4MO57nLZqnod4N2BWV02Q.jpg",
@@ -417148,6 +417970,32 @@
     "group": "Filmes | Ação"
   },
   {
+    "title": "Motoqueiros Selvagens [42533]",
+    "year": 2007,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/42533.mp4",
+    "tmdbId": 11199,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0486946",
+    "thumb": "https://image.tmdb.org/t/p/w500/c4u9GAAQt573pOtIWUqn1ttwADF.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/es74vwJqbT6cwMdJmTeSIcjJjoo.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/dWxeQd5cg0XUZUXj6DxBkzdefP1.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/m6AYjywAcYnakag9JHvLUKg6uLD.png",
+    "desc": "Quatro amigos de longa data se reencontram com um desejo em comum: largar suas vidas chatas e problemáticas. Atrapalhados e meio fora de forma, eles saem sem rumo pelas estradas, incorporados a uma gangue de motociclistas. A aventura ganha mais emoção quando os rivais Del Fuegos decidem desafiá-los.",
+    "genre": [
+      "Ação",
+      "Aventura",
+      "Comédia"
+    ],
+    "age": "14",
+    "runtime": 100,
+    "rating": 6,
+    "popularity": 5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Ação"
+  },
+  {
     "title": "Motor City",
     "year": 2026,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801180.mp4",
@@ -417918,6 +418766,31 @@
       "dublado"
     ],
     "group": "Filmes | Ação"
+  },
+  {
+    "title": "Mrs. Miracle e a Alegria do Natal",
+    "year": 2024,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1361199.mp4",
+    "tmdbId": 1361199,
+    "tmdbTipo": "movie",
+    "imdbId": "tt33669124",
+    "thumb": "https://image.tmdb.org/t/p/w500/nbr6L2Ys9XK4WTU6sH98yQozixS.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/8AkZOhaxbG8Yvurfzx3Y4G3tup4.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/dLjCLq0DoSHdd8JKqaLCucAu4bz.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/1zLrEaOsUeOtgKmtDFGGOQDRZHA.png",
+    "desc": "Mrs. Miracle, cujo nome verdadeiro é Annie Merkle, aparece como planejadora de patrimônio e usa sua magia para reatar os laços de uma família durante o Natal.",
+    "genre": [
+      "Cinema TV",
+      "Comédia",
+      "Romance"
+    ],
+    "runtime": 84,
+    "rating": 6.8,
+    "popularity": 1.5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Cinema TV"
   },
   {
     "title": "Ms. Kanyin",
@@ -420933,6 +421806,15 @@
       "dublado"
     ],
     "group": "Filmes | Drama"
+  },
+  {
+    "title": "My First Love",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1559455.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/jB5dGw6LGZaLmH0B6gAG1eRvW8Q.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "My First Summer",
@@ -435267,8 +436149,7 @@
     "year": 2015,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790689.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/80371.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/192141.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/80371.mp4"
     ],
     "tmdbId": 192141,
     "tmdbTipo": "movie",
@@ -435287,8 +436168,7 @@
     "rating": 7,
     "popularity": 4.7,
     "audios": [
-      "legendado",
-      "dublado"
+      "legendado"
     ],
     "group": "Filmes | Thriller"
   },
@@ -437617,6 +438497,15 @@
       "dublado"
     ],
     "group": "Filmes | Ação"
+  },
+  {
+    "title": "Noite das Bruxas Macabra",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/228676.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/3Rhwy4Wp79OzgOdUyhz5IHIDzto.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Noite das Vampiras",
@@ -453787,6 +454676,15 @@
     "group": "Filmes | Terror"
   },
   {
+    "title": "O Buraco",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/450301.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/oiqcSCkRzl9dRJBYdIgMqqoR2jj.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Buraco Negro",
     "year": 1979,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/9570.mp4",
@@ -459223,6 +460121,15 @@
     "group": "Filmes | Família"
   },
   {
+    "title": "O Colecionador",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1145568.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/1A0GJe9kLLw5ST8vja01bO6aOsa.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Colecionador [207270]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/207270.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/1A0GJe9kLLw5ST8vja01bO6aOsa.jpg",
@@ -464083,6 +464990,15 @@
     "group": "Filmes"
   },
   {
+    "title": "O Despertar do Mal",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1007205.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/aL7eKGYJOJ4xZFvm2LTiTZRbdvn.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Despertar do Mal [177552]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/177552.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/aL7eKGYJOJ4xZFvm2LTiTZRbdvn.jpg",
@@ -467663,6 +468579,32 @@
       "dublado"
     ],
     "group": "Filmes | Terror"
+  },
+  {
+    "title": "O Dueto de Natal",
+    "year": 2024,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1360779.mp4",
+    "tmdbId": 1360779,
+    "tmdbTipo": "movie",
+    "imdbId": "tt31438256",
+    "thumb": "https://image.tmdb.org/t/p/w500/y7Sj3fDkmUPUf8iJC1hs3Qkdnad.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/dPZNuTwd5GfzkdWSObmKawonbBF.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/7G6LMOkYUC8czwse2hiI4gPB4Vg.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/ivRzudA8HjOyVZH3UtDDFUV1ayA.png",
+    "desc": "Depois de se mudar para Nova York para tentar a sorte na Broadway, Violette consegue um emprego no Fiore’s, um restaurante lendário no distrito teatral, famoso por seus garçons cantores que trabalham lá enquanto esperam pela grande chance.",
+    "genre": [
+      "Cinema TV",
+      "Comédia",
+      "Romance",
+      "Música"
+    ],
+    "runtime": 84,
+    "rating": 6,
+    "popularity": 2.1,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Cinema TV"
   },
   {
     "title": "O Duque",
@@ -477257,7 +478199,7 @@
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50477.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799519.mp4",
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307405.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/1970.mp4"
+      "https://nixplay.lat/movie/saimo-vods/221097/465086.mp4"
     ],
     "tmdbId": 465086,
     "tmdbTipo": "movie",
@@ -477278,31 +478220,6 @@
     "audios": [
       "dublado",
       "legendado"
-    ],
-    "group": "Filmes | Terror"
-  },
-  {
-    "title": "O Grito",
-    "year": 2019,
-    "url": "https://nixplay.lat/movie/saimo-vods/221097/465086.mp4",
-    "tmdbId": 465086,
-    "tmdbTipo": "movie",
-    "imdbId": "tt3612126",
-    "thumb": "https://image.tmdb.org/t/p/w500/8QIAFG2REd8qBJwPGJuNQhqJ6FP.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/nr5smF4avc77lhWHNcGLF7guXv1.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/iuW78LWxApCvjLuMebcICwF2owQ.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/sN5YGxeleZAqDwcu085OW7cDjSH.png",
-    "desc": "Depois que uma jovem mãe mata sua família em sua própria casa, uma mãe solteira e um jovem detetive tentam investigar e resolver o caso. Mais tarde, ela descobre que a casa é amaldiçoada por um fantasma vingativo que condena aqueles que entram nela com uma morte violenta. Agora, ela corre para salvar a si mesma e a seu filho dos espíritos demoníacos da casa amaldiçoada em seu bairro.",
-    "genre": [
-      "Terror",
-      "Mistério"
-    ],
-    "age": "16",
-    "runtime": 93,
-    "rating": 5.4,
-    "popularity": 3.2,
-    "audios": [
-      "dublado"
     ],
     "group": "Filmes | Terror"
   },
@@ -482856,6 +483773,15 @@
     "group": "Filmes"
   },
   {
+    "title": "O Jantar",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/65485.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/msDr9MYuZp6YBN68yUOuqaoOmoo.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Jantar Está Servido",
     "year": 2020,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784007.mp4",
@@ -482900,8 +483826,7 @@
     "year": 2020,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779243.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29138.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/521034.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29138.mp4"
     ],
     "tmdbId": 521034,
     "tmdbTipo": "movie",
@@ -482926,9 +483851,9 @@
     "group": "Filmes | Família"
   },
   {
-    "title": "O Jardim Secreto [215685]",
+    "title": "O Jardim Secreto",
     "year": 2020,
-    "url": "https://nixplay.lat/movie/saimo-vods/221097/215685.mp4",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/521034.mp4",
     "tmdbId": 521034,
     "tmdbTipo": "movie",
     "imdbId": "tt2702920",
@@ -484436,7 +485361,8 @@
     "year": 2016,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776539.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/17755.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/17755.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/346658.mp4"
     ],
     "tmdbId": 346658,
     "tmdbTipo": "movie",
@@ -484460,9 +485386,9 @@
     "group": "Filmes | Drama"
   },
   {
-    "title": "O Juramento",
+    "title": "O Juramento [530157]",
     "year": 2016,
-    "url": "https://nixplay.lat/movie/saimo-vods/221097/346658.mp4",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/530157.mp4",
     "tmdbId": 346658,
     "tmdbTipo": "movie",
     "imdbId": "tt4433890",
@@ -485558,6 +486484,19 @@
     "group": "Filmes | Drama"
   },
   {
+    "title": "O Lenhador [1244563]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1244563.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/2HWvllzrtz0sdtoZRup2DUV7xzc.jpg",
+    "genre": [
+      "Drama",
+      "Crime"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
     "title": "O Lenço Amarelo",
     "year": 2009,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779210.mp4",
@@ -486446,6 +487385,18 @@
     "group": "Filmes | Suspense"
   },
   {
+    "title": "O Lobo da Estepe [74948]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/74948.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/8iIJSCpnNjN87PhRZh9D1CC5iPI.jpg",
+    "genre": [
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Suspense"
+  },
+  {
     "title": "O Lobo de Wall Street",
     "year": 2013,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779279.mp4",
@@ -486659,8 +487610,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256165.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791291.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82771.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/12163.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82771.mp4"
     ],
     "tmdbId": 12163,
     "tmdbTipo": "movie",
@@ -486713,6 +487663,31 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "O Lutador [12163]",
+    "year": 2008,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/12163.mp4",
+    "tmdbId": 12163,
+    "tmdbTipo": "movie",
+    "imdbId": "tt1125849",
+    "thumb": "https://image.tmdb.org/t/p/w500/zGXvybw9N2KSLkJ6T6pKJpT6Gfc.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/wcJmFsz8RqIhozMwvU81hreTX4i.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/nEopmfOxj1BLGuwWUWb6SoJM33p.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/2vIq0E6rgtTFFyqdSkrdK71RRAF.png",
+    "desc": "Randy \"Carneiro\" Robinson é um solitário e famoso lutador de wrestler que se sustenta através das lutas e de \"bicos\". Após um combate, Randy sofre um infarto e, depois de uma cirurgia, é informado que corre risco de morte se voltar a lutar. Assustado, divide sua angústia com uma stripper, por quem nutre um desejo e, que o ajuda a retomar o contato sua filha. Dividido entre um passado de glória e um futuro incerto, ele se vê pressionado a retornar ao ringue para uma importante revanche que pode mudar a sua vida.",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "age": "14",
+    "runtime": 109,
+    "rating": 7.5,
+    "popularity": 5.4,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Drama"
   },
@@ -487118,8 +488093,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313338.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800945.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313379.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/258315.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313379.mp4"
     ],
     "tmdbId": 258315,
     "tmdbTipo": "movie",
@@ -487136,6 +488110,27 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "O Maior Amor do Mundo [258315]",
+    "year": 2006,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/258315.mp4",
+    "tmdbId": 258315,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0481129",
+    "thumb": "https://image.tmdb.org/t/p/w500/spfHymhCUZxVL2AABJlBus3KyOU.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/zOOt8941OItZq1hVWwOtqxUFN3e.jpg",
+    "desc": "Antônio (José Wilker) é um famoso astrofísico brasileiro, que trabalha também como professor em uma universidade americana. Pouco antes de retornar ao Brasil, onde receberá uma homenagem do governo, Antônio recebe a notícia de sofre de um tumor fatal no cérebro. Já no Rio de Janeiro, ele descobre a verdadeira identidade de seus pais biológicos e a surpreendente história de amor entre eles, o que faz com que entre em uma jornada pessoal pela cidade.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 107,
+    "rating": 5.9,
+    "popularity": 0.6,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Drama"
   },
@@ -497559,6 +498554,15 @@
     "group": "Filmes | Ação"
   },
   {
+    "title": "O Padrasto",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/19904.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/3kAXV9OSJsNvK27FKQN1VcdDEuG.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Padre",
     "year": 1995,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/40156.mp4?lang=leg",
@@ -501703,6 +502707,15 @@
       "legendado"
     ],
     "group": "Filmes | Terror"
+  },
+  {
+    "title": "O Porão",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/18496.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/7WxtrpMQThTT26HPXciIrE0jTSw.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "O Porão [89747]",
@@ -506897,6 +507910,15 @@
     "group": "Filmes | Drama"
   },
   {
+    "title": "O Redentor",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/289198.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/gJVbwyT8Fpd6gZLkPLQn81XNN1r.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Redentor [464723]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/464723.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/gJVbwyT8Fpd6gZLkPLQn81XNN1r.jpg",
@@ -508511,6 +509533,15 @@
     "group": "Filmes | Aventura"
   },
   {
+    "title": "O Reino",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/471282.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/zrndeWQnHZJfupkQyUkibpecEGh.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Reino Animal",
     "year": 2023,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791475.mp4",
@@ -510069,6 +511100,15 @@
       "dublado"
     ],
     "group": "Filmes | Ação"
+  },
+  {
+    "title": "O Retorno do Duende",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/18009.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/fUJqVLFjiWvhgaNHJqRz1yaw5nW.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "O Retorno do Duende [518158]",
@@ -518482,6 +519522,15 @@
     "group": "Filmes | Drama"
   },
   {
+    "title": "O Traidor",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/575452.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/ek6VHMRsO7LksLYBUIoaEtjztDB.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "O Traidor [19621]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/19621.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/ek6VHMRsO7LksLYBUIoaEtjztDB.jpg",
@@ -525910,6 +526959,15 @@
       "legendado"
     ],
     "group": "Filmes | Ficção científica"
+  },
+  {
+    "title": "Oasis",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/26955.mp4?lang=leg",
+    "thumb": "https://image.tmdb.org/t/p/w500/pWKdRKC0QGieK5d3ju8tiQYwpKS.jpg",
+    "audios": [
+      "legendado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Oasis Don't Look Back In Anger",
@@ -534818,6 +535876,15 @@
       "dublado"
     ],
     "group": "Filmes | Faroeste"
+  },
+  {
+    "title": "Os Cafajestes",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/28525.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/16r4nuqmYoy9TEmDp9L9waTcuib.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Os Caminhos do Terror",
@@ -576111,6 +577178,21 @@
     "group": "Filmes | Ação"
   },
   {
+    "title": "Power [668763]",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/668763.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/38teDX74nsxkv2ysWvNT5EPXQ9E.jpg",
+    "genre": [
+      "Ação",
+      "Crime",
+      "Ficção científica",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Ação"
+  },
+  {
     "title": "Pra Lá de Bagdá 2",
     "year": 2024,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776542.mp4",
@@ -581204,8 +582286,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36409.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792148.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/86981.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/45437.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/86981.mp4"
     ],
     "tmdbId": 45437,
     "tmdbTipo": "movie",
@@ -581227,6 +582308,32 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Ação"
+  },
+  {
+    "title": "Programada para Matar [45437]",
+    "year": 1991,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/45437.mp4",
+    "tmdbId": 45437,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0101463",
+    "thumb": "https://image.tmdb.org/t/p/w500/yuBJvJEqvNvjmFiuYdbOYjvyZzO.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/6dLfKaaVHh0qGuF1qC5hELttHDT.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/n2epLoWoMUCLzRYIjqszY73ts5X.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/wO35adBBn9Ebuw3hHKeu0hlwMYc.png",
+    "desc": "Catherine é uma jovem violenta e perturbada que é abatida pelo governo em uma de suas escapadas. Ela acorda em um centro de treinamento e é ensinada a usar armas, combater e é submetida a um treinamento pesado de resistência. Quando termina, ela recebe o codinome \"Gata Negra\". Catherine agora é uma assassina do governo e é muito boa nisso, mas logo encontra um namorado e fica presa entre seu amor por ele e seu acordo com o governo.",
+    "genre": [
+      "Ação",
+      "Crime",
+      "Thriller",
+      "Romance"
+    ],
+    "runtime": 96,
+    "rating": 5.3,
+    "popularity": 1.4,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Ação"
   },
@@ -596645,6 +597752,15 @@
     "group": "Filmes | Terror"
   },
   {
+    "title": "Rapunzel",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1066143.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/vgVjSY95LOxmBZDrrdIZlnGEndJ.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Rapunzel Enrolados",
     "year": 2028,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774893.mp4",
@@ -602223,6 +603339,15 @@
     "group": "Filmes | Terror"
   },
   {
+    "title": "Regressão",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/227700.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/l4nRnHbJGWnlKWihm3lkMxnxXVi.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Regressão [241257]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/241257.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/l4nRnHbJGWnlKWihm3lkMxnxXVi.jpg",
@@ -604154,6 +605279,15 @@
       "legendado"
     ],
     "group": "Filmes | Comédia"
+  },
+  {
+    "title": "República dos Assassinos",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/258968.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/d5nSOfVMQVBGx8jpIsq87YJE7VK.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Resgatados dos Tubaroes",
@@ -618068,6 +619202,15 @@
     "group": "Filmes | Comédia"
   },
   {
+    "title": "Salvador",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1896.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/qUuscY0JN6BZAFnigiTUoViDY8l.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Salvador - O Martírio de um Povo",
     "year": 1986,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779745.mp4",
@@ -618701,6 +619844,15 @@
       "dublado"
     ],
     "group": "Filmes | Aventura"
+  },
+  {
+    "title": "Samsara",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/89708.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/qodkea4k0pNUmNTl5TJO2PdTqgW.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Samurai X 1 O Filme",
@@ -627838,9 +628990,33 @@
     "year": 2010,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804565.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7187.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/50475.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7187.mp4"
     ],
+    "tmdbId": 50475,
+    "tmdbTipo": "movie",
+    "imdbId": "tt1662557",
+    "thumb": "https://image.tmdb.org/t/p/w500/sago4xY1hAZunsJlnlg656ZMXaW.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/7sLysimtbhja8aJI3qGgUSAtTBQ.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/ymhdNo0zSGvwJLzC2crG4zA6uEN.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/bG8F4XJaqfHdvwzkISiqRb1zlhw.png",
+    "desc": "Kang é um reconhecido perito que incrimina Lee Sung-ho, um ambientalista radical. Depois que a polícia prende o ativista, a filha do cientista é sequestrada e agora ele vai fazer de tudo para salvá-la.",
+    "genre": [
+      "Crime",
+      "Thriller",
+      "Ação"
+    ],
+    "runtime": 123,
+    "rating": 7.4,
+    "popularity": 1.9,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Crime"
+  },
+  {
+    "title": "Sem Misericórdia [50475]",
+    "year": 2010,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/50475.mp4",
     "tmdbId": 50475,
     "tmdbTipo": "movie",
     "imdbId": "tt1662557",
@@ -634138,7 +635314,8 @@
     "year": 2011,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804482.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7272.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7272.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/36934.mp4"
     ],
     "tmdbId": 55292,
     "tmdbTipo": "movie",
@@ -634163,6 +635340,29 @@
     "title": "Shaolin",
     "year": 2011,
     "url": "https://nixplay.lat/movie/saimo-vods/221097/55292.mp4",
+    "tmdbId": 55292,
+    "tmdbTipo": "movie",
+    "imdbId": "tt1533749",
+    "thumb": "https://image.tmdb.org/t/p/w500/hEtN6CgtMLWopOGstYUFCcKrE3i.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/lewuyD46yg3pjZpxqMLwfudIwWz.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/9NKebnHJrC6QUs1bRKqcrDAV7D2.jpg",
+    "desc": "A China esta mergulhada em lutas de senhores da guerra, rivais tentam expandir seu poder sobre as terras vizinhas. Impulsionado pro seu sucesso no campo de batalha, o jovem e arrogante zomba Jie Hao um mestre de Shaolin quando ele bate em um deles em um duelo. Mas o orgulho vem antes da queda. Quando sua familia é exterminada por um caudilho rival, Hao é obrigado a refugiar-se.",
+    "genre": [
+      "Ação",
+      "Drama"
+    ],
+    "runtime": 131,
+    "rating": 6.8,
+    "popularity": 3.7,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Ação"
+  },
+  {
+    "title": "Shaolin [179012]",
+    "year": 2011,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/179012.mp4",
     "tmdbId": 55292,
     "tmdbTipo": "movie",
     "imdbId": "tt1533749",
@@ -656551,6 +657751,15 @@
     "group": "Filmes | Romance"
   },
   {
+    "title": "Surpresa! Fiquei Noiva",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/778873.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/4fV2Y4hj3DWLelU5dGQkONipS17.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "Surpresa! Fiquei Noiva [514222]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/514222.mp4",
     "thumb": "https://image.tmdb.org/t/p/w500/4fV2Y4hj3DWLelU5dGQkONipS17.jpg",
@@ -659552,26 +660761,13 @@
     "group": "Filmes | Comédia"
   },
   {
-    "title": "Tal Mãe, Tal Filha",
-    "year": 2007,
+    "title": "Tal Mãe, Tal Filha [145124]",
     "url": "https://nixplay.lat/movie/saimo-vods/221097/145124.mp4",
-    "tmdbId": 145124,
-    "tmdbTipo": "movie",
-    "imdbId": "tt0852976",
-    "thumb": "https://image.tmdb.org/t/p/w500/keqk9VrsYjp1fOyDfCNn5FyrswS.jpg",
-    "desc": "Mãe desesperada com o sequestro de sua filha adolescente busca ajuda com um professor do colégio que ela frequenta, sem desconfiar de que ele é o autor do crime.",
-    "genre": [
-      "Drama",
-      "Mistério",
-      "Cinema TV"
-    ],
-    "runtime": 92,
-    "rating": 6.3,
-    "popularity": 0.9,
+    "thumb": "https://image.tmdb.org/t/p/w500/2vpJlRahVcSGzcLRt6KtAFUkWzM.jpg",
     "audios": [
       "dublado"
     ],
-    "group": "Filmes | Drama"
+    "group": "Filmes"
   },
   {
     "title": "Tal Pai Tal Filha",
@@ -662588,6 +663784,29 @@
     "audios": [
       "dublado",
       "legendado"
+    ],
+    "group": "Filmes | Drama"
+  },
+  {
+    "title": "Tempestade de Gelo [62989]",
+    "year": 1997,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/62989.mp4",
+    "tmdbId": 68924,
+    "tmdbTipo": "movie",
+    "imdbId": "tt0119349",
+    "thumb": "https://image.tmdb.org/t/p/w500/ccNWlBwb0kp9ht3dxQk3EtoF5yf.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/yu57dADKL9PfxHZqVfpcNEccWNv.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/dHwdpl3p2zBmh8Qv2hK9K0FEm2v.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/fdWIoAUhABhrW5SdVCm3IkYo2Bo.png",
+    "desc": "Uma repentina tempestade de gelo prende grande parte das pessoas em casa. Dentro de casa, a família passa a encarar todas as suas contradições e seus problemas, formando um melancólico retrato de uma família burguesa nos anos 70.",
+    "genre": [
+      "Drama"
+    ],
+    "runtime": 112,
+    "rating": 6.9,
+    "popularity": 4.1,
+    "audios": [
+      "dublado"
     ],
     "group": "Filmes | Drama"
   },
@@ -669446,6 +670665,15 @@
     "group": "Filmes | Ação"
   },
   {
+    "title": "The Box",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/529811.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/yfP1qVee9b9pBSiLfAtu1srvIsj.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
+  },
+  {
     "title": "The Box - No Ritmo do Coração",
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779898.mp4",
     "mirrors": [
@@ -672673,7 +673901,8 @@
     "year": 2004,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792812.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91481.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91481.mp4",
+      "https://nixplay.lat/movie/saimo-vods/221097/1970.mp4"
     ],
     "tmdbId": 1970,
     "tmdbTipo": "movie",
@@ -672693,7 +673922,8 @@
     "rating": 5.9,
     "popularity": 5.6,
     "audios": [
-      "legendado"
+      "legendado",
+      "dublado"
     ],
     "group": "Filmes | Terror"
   },
@@ -673313,6 +674543,7 @@
     "tmdbId": 880557,
     "tmdbTipo": "movie",
     "imdbId": "tt11858526",
+    "thumb": "https://image.tmdb.org/t/p/w500/yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg",
     "desc": "A short comedy film following a vampire who needs to take a shit.",
     "genre": [
       "Comédia",
@@ -674426,8 +675657,7 @@
     "mirrors": [
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43025.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792978.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91633.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/7350.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91633.mp4"
     ],
     "tmdbId": 7350,
     "tmdbTipo": "movie",
@@ -677945,6 +679175,15 @@
       "legendado"
     ],
     "group": "Filmes | Documentário"
+  },
+  {
+    "title": "The Slender Man",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/438937.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/lOuBdnRaJFamWgJcZYDyR4YLjLI.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "The Slightest Touch",
@@ -684744,9 +685983,34 @@
     "year": 2020,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776967.mp4",
     "mirrors": [
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/19982.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/780154.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/19982.mp4"
     ],
+    "tmdbId": 780154,
+    "tmdbTipo": "movie",
+    "imdbId": "tt13723064",
+    "thumb": "https://image.tmdb.org/t/p/w500/9XuDY3jUDM5LU04xUNeqCWjzWLw.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/cGJUnIquDE7SZpCS7YDG29roLwL.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/x4yIhC3iNBMr5CfPZkwF7nSZrfR.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/nrcfEgjXJUxrQBHLzL8hby1v3f9.png",
+    "desc": "Os acontecimentos de uma festa de Ano-Novo expõem segredos entre amigos, partem corações e levam a um final chocante e inesperado.",
+    "genre": [
+      "Comédia",
+      "Drama",
+      "Thriller"
+    ],
+    "age": "16",
+    "runtime": 96,
+    "rating": 5.8,
+    "popularity": 1.9,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Comédia"
+  },
+  {
+    "title": "Todos os Meus Amigos Estão Mortos",
+    "year": 2020,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/780154.mp4",
     "tmdbId": 780154,
     "tmdbTipo": "movie",
     "imdbId": "tt13723064",
@@ -685278,6 +686542,15 @@
       "dublado"
     ],
     "group": "Filmes | Animação"
+  },
+  {
+    "title": "Tom Horn",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/5917.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/2psanhsRyBxZOlg9zg9uE54M32w.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Tom Jerry Uma Aventura no Museu",
@@ -705441,9 +706714,31 @@
     "mirrors": [
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797483.mp4",
       "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39509.mp4",
-      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301416.mp4",
-      "https://nixplay.lat/movie/saimo-vods/221097/360113.mp4"
+      "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301416.mp4"
     ],
+    "tmdbId": 360113,
+    "tmdbTipo": "movie",
+    "imdbId": "tt6412648",
+    "thumb": "https://image.tmdb.org/t/p/w500/pAa5mRyiZLaukORuF30rnkO6t7F.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/7P1N4n6vWqPJLR8gcLTQXjuYGhe.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/i9Qx9vpEhciQXog6f7aXFXbYUN7.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/oUOgykJQWVXWMdveg615DQFALVs.png",
+    "desc": "Este documentário mostra a construção do cinema, com depoimentos de alguns dos cineastas mais aclamados do mundo.",
+    "genre": [
+      "Documentário"
+    ],
+    "runtime": 111,
+    "rating": 8.2,
+    "popularity": 0.5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Documentário"
+  },
+  {
+    "title": "Um Filme de Cinema [360113]",
+    "year": 2015,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/360113.mp4",
     "tmdbId": 360113,
     "tmdbTipo": "movie",
     "imdbId": "tt6412648",
@@ -706442,6 +707737,15 @@
       "dublado"
     ],
     "group": "Filmes | Comédia"
+  },
+  {
+    "title": "Um Homem Comum",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/108726.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/bVI94QLBRxDfAxa8dqa9QDsVtmD.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Um Homem Comum [405965]",
@@ -710197,6 +711501,29 @@
       "legendado"
     ],
     "group": "Filmes | Comédia"
+  },
+  {
+    "title": "Um Natal Inesquecível",
+    "year": 2023,
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1134589.mp4",
+    "tmdbId": 1134589,
+    "tmdbTipo": "movie",
+    "imdbId": "tt27728524",
+    "thumb": "https://image.tmdb.org/t/p/w500/yKtjcTCbkt5qCUNCBaZvGq5Dl6F.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9RLNkUKyTmKwMnKGK7bfuMGFjrP.jpg",
+    "desc": "Infeliz com a possibilidade de ascender ao trono, a Princesa Colette deseja ser uma estilista. Após perder a memória, ela passa a trabalhar com o charmoso estilista Wilson James para uma festa de Natal.",
+    "genre": [
+      "Cinema TV",
+      "Comédia",
+      "Romance"
+    ],
+    "runtime": 90,
+    "rating": 6,
+    "popularity": 1.2,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Cinema TV"
   },
   {
     "title": "Um Natal Magico",
@@ -714141,6 +715468,15 @@
       "legendado"
     ],
     "group": "Filmes | Drama"
+  },
+  {
+    "title": "Um Sonho de Férias",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1588626.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "Um Sonho de Liberdade",
@@ -728589,6 +729925,15 @@
       "dublado"
     ],
     "group": "Filmes | Drama"
+  },
+  {
+    "title": "um campo aberto",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/1567975.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/x6wWq5t1206eSRcDkNzhaCLV6OK.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes"
   },
   {
     "title": "un lémur en fuga",
@@ -749146,6 +750491,20 @@
       "dublado"
     ],
     "group": "Filmes"
+  },
+  {
+    "title": "Witch",
+    "url": "https://nixplay.lat/movie/saimo-vods/221097/978040.mp4",
+    "thumb": "https://image.tmdb.org/t/p/w500/dsjyA06mUIPJfYeQs4WpUqquFGD.jpg",
+    "genre": [
+      "Fantasia",
+      "Terror",
+      "Suspense"
+    ],
+    "audios": [
+      "dublado"
+    ],
+    "group": "Filmes | Fantasia"
   },
   {
     "title": "Witchblade - O Filme",
