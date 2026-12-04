@@ -6339,7 +6339,8 @@
     ],
     "popularity": 1.5,
     "audios": [
-      "legendado"
+      "legendado",
+      "dublado"
     ],
     "group": "Doramas | Documentário",
     "seasons": [
@@ -6384,7 +6385,10 @@
           {
             "season": 1,
             "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/319338/1/8.mp4?lang=leg"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/319338/1/8.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/319338/1/8.mp4?lang=leg"
+            ]
           },
           {
             "season": 1,
@@ -10307,11 +10311,6 @@
           },
           {
             "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/81494/1/4.mp4"
-          },
-          {
-            "season": 1,
             "episode": 5,
             "url": "https://nixplay.lat/series/saimo-vods/221097/81494/1/5.mp4"
           },
@@ -10319,11 +10318,6 @@
             "season": 1,
             "episode": 6,
             "url": "https://nixplay.lat/series/saimo-vods/221097/81494/1/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/81494/1/7.mp4"
           },
           {
             "season": 1,
