@@ -7012,7 +7012,7 @@
     ],
     "age": "16",
     "rating": 5.9,
-    "popularity": 2,
+    "popularity": 4,
     "audios": [
       "dublado",
       "legendado"
@@ -7033,7 +7033,7 @@
     ],
     "age": "16",
     "rating": 5.9,
-    "popularity": 2,
+    "popularity": 4,
     "audios": [
       "dublado"
     ],
@@ -24401,14 +24401,6 @@
     "group": "Filmes | Crime"
   },
   {
-    "title": "A Dona S01E1111",
-    "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3040475.mp4",
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes"
-  },
-  {
     "title": "A Doutora e a Imperatriz",
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799185.mp4",
     "mirrors": [
@@ -30996,14 +30988,6 @@
       "legendado"
     ],
     "group": "Filmes | Ação"
-  },
-  {
-    "title": "A Força Do Querer S01E3185",
-    "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3040008.mp4",
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes"
   },
   {
     "title": "A Força Sinistra",
@@ -64443,7 +64427,6 @@
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802870.mp4",
       "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802753.mp4"
     ],
-    "thumb": "https://image.tmdb.org/t/p/w500/9duTLm4Xk62wGIWJBfdco9lPHvW.jpg",
     "audios": [
       "dublado",
       "legendado"
@@ -84151,8 +84134,8 @@
       "Suspense"
     ],
     "age": "16",
-    "rating": 6.2,
-    "popularity": 4,
+    "rating": 6.5,
+    "popularity": 3,
     "audios": [
       "dublado",
       "legendado"
@@ -84198,8 +84181,8 @@
       "Suspense"
     ],
     "age": "16",
-    "rating": 6.2,
-    "popularity": 4,
+    "rating": 6.5,
+    "popularity": 3,
     "audios": [
       "dublado"
     ],
@@ -84217,8 +84200,8 @@
       "Suspense"
     ],
     "age": "16",
-    "rating": 6.2,
-    "popularity": 4,
+    "rating": 6.5,
+    "popularity": 3,
     "audios": [
       "dublado"
     ],
@@ -98393,14 +98376,6 @@
     "group": "Filmes | Romance"
   },
   {
-    "title": "Amor e Intrigas S01E1340",
-    "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3051455.mp4",
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes"
-  },
-  {
     "title": "Amor e Liberdade",
     "year": 2018,
     "url": "http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782072.mp4",
@@ -98582,14 +98557,6 @@
       "dublado"
     ],
     "group": "Filmes | Drama"
-  },
-  {
-    "title": "Amor e Revolução S01E1111",
-    "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3078891.mp4",
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes"
   },
   {
     "title": "Amor e Tulipas",
@@ -528393,14 +528360,6 @@
     "group": "Filmes | Animação"
   },
   {
-    "title": "One Piece S23E1157",
-    "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2980781.mp4",
-    "audios": [
-      "legendado"
-    ],
-    "group": "Filmes"
-  },
-  {
     "title": "One Piece Stampede",
     "year": 2019,
     "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10574.mp4",
@@ -545114,6 +545073,7 @@
       "Thriller",
       "Faroeste"
     ],
+    "age": "16",
     "runtime": 93,
     "rating": 6.6,
     "popularity": 6.9,
@@ -601663,15 +601623,6 @@
       "dublado"
     ],
     "group": "Filmes | Thriller"
-  },
-  {
-    "title": "Renascer S01E",
-    "year": 1914,
-    "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3068729.mp4",
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes"
   },
   {
     "title": "Renascer da Terra",
@@ -687695,14 +687646,6 @@
       "dublado"
     ],
     "group": "Filmes | Documentário"
-  },
-  {
-    "title": "Travessia S02E1354",
-    "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3077010.mp4",
-    "audios": [
-      "dublado"
-    ],
-    "group": "Filmes"
   },
   {
     "title": "Travessuras de Natal",
