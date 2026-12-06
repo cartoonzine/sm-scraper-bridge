@@ -936,7 +936,8 @@
     "rating": 7.8,
     "popularity": 3.3,
     "audios": [
-      "dublado"
+      "dublado",
+      "legendado"
     ],
     "group": "Doramas | Drama",
     "seasons": [
@@ -1052,6 +1053,11 @@
             "season": 1,
             "episode": 22,
             "url": "https://nixplay.lat/series/saimo-vods/221097/332507/1/22.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 24,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/332507/1/24.mp4?lang=leg"
           }
         ]
       }
