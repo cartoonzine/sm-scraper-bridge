@@ -1057,7 +1057,10 @@
           {
             "season": 1,
             "episode": 24,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/332507/1/24.mp4?lang=leg"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/332507/1/24.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/332507/1/24.mp4?lang=leg"
+            ]
           }
         ]
       }
@@ -1973,6 +1976,11 @@
           },
           {
             "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/231462/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
             "episode": 3,
             "url": "https://nixplay.lat/series/saimo-vods/221097/231462/1/3.mp4?lang=leg"
           },
@@ -1980,6 +1988,11 @@
             "season": 1,
             "episode": 4,
             "url": "https://nixplay.lat/series/saimo-vods/221097/231462/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/231462/1/5.mp4?lang=leg"
           },
           {
             "season": 1,
