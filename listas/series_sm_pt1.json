@@ -55505,27 +55505,20 @@
   {
     "title": "A Casa do Dragão",
     "year": 2022,
-    "tmdbId": 94997,
-    "tmdbTipo": "tv",
-    "imdbId": "tt11198330",
     "thumb": "https://image.tmdb.org/t/p/w500/oKJDm4QCKbp6mR4FnxXrFlPJP8Y.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/vIprMXDcEruwpW4aL5PMTQrkljb.png",
-    "desc": "200 anos antes dos eventos de \"Game of Thrones\", os Targaryen estavam no ápice de seu poder, tendo inúmeros dragões sob seu comando, mas nem tudo dura para sempre. O início do fim da dinastia Targaryen.",
     "genre": [
-      "Sci-Fi & Fantasy",
+      "Ficção e fantasia",
       "Drama",
-      "Action & Adventure"
+      "Ação e aventura"
     ],
     "age": "16",
     "rating": 8.4,
-    "popularity": 81.7,
+    "popularity": 77,
     "audios": [
       "dublado",
       "legendado"
     ],
-    "group": "Séries | Sci-Fi & Fantasy",
+    "group": "Séries | Ficção e fantasia",
     "seasons": [
       {
         "season": 1,
@@ -80456,6 +80449,53 @@
     ]
   },
   {
+    "title": "A Elite: Rangers do Exército Americano",
+    "year": 2026,
+    "tmdbId": 341792,
+    "tmdbTipo": "tv",
+    "imdbId": "tt53110328",
+    "thumb": "https://image.tmdb.org/t/p/w500/gDvoChBWfrJd6pf5aK2YrZAvFOT.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/cmrm3W9mNQNNNeOfLcEMv3u93UY.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/v39p9Jvhi5RcnKrfd7w0BJ1iqLa.jpg",
+    "desc": "A Elite acompanha soldados na Escola Ranger do Exército Americano, onde testes físicos e mentais severos levam ao limite a resiliência, o trabalho em equipe e a liderança rumo à cobiçada Insígnia Ranger.",
+    "genre": [
+      "Documentário"
+    ],
+    "rating": 6,
+    "popularity": 7.4,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries | Documentário",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/341792/1/1.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/341792/1/2.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/341792/1/3.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/341792/1/4.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "A Emissária Divina",
     "year": 2024,
     "tmdbId": 252141,
@@ -92352,27 +92392,28 @@
     ]
   },
   {
-    "title": "A Família Baldwin",
-    "year": 2025,
-    "tmdbId": 284235,
+    "title": "Amor Eterno",
+    "year": 2017,
+    "tmdbId": 69316,
     "tmdbTipo": "tv",
-    "imdbId": "tt32544588",
-    "thumb": "https://image.tmdb.org/t/p/w500/qOQTCi9I25wDNUPXyFMhKTl9dVG.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/eJikuy1K9eXLYVZFyM7B7NQs1qM.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/tJz49ZIY8xTJan1vjA1vfTc0NRu.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/vpHcjeDojt2A20xeqxZqe8OmvsH.png",
-    "desc": "Um olhar íntimo e dos bastidores sobre a vida de Alec e Hilaria Baldwin e seus sete filhos, misturando os altos e baixos da vida em família com os desafios e o humor que surgem ao criar uma família numerosa sob os holofotes.",
+    "imdbId": "tt6488862",
+    "thumb": "https://image.tmdb.org/t/p/w500/dh0ctOcH6uUYqptNjOG9mgvKWGU.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/wLbQlNHDBYTbrsrffeYPG9KlCLy.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/pgJkDvZtkyUXsdGC24EZrdDO2sQ.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/ygH8NFsNLEInOMOmY6l1XZ6DoSE.png",
+    "desc": "Trezentos anos atrás, Bai Qian estava no terraço Zhu Xian, virou-se e saltou sem se arrepender. Ye Hua ficou ao lado do espelho de bronze para testemunhar com seus próprios olhos a morte dela. Trezentos anos depois, no Palácio do Dragão do Mar Oriental, os dois se encontram inesperadamente. Outra vida em outro mundo, depois de sofrer a traição, Bai Qian não sente mais nada, mas ela não consegue compreender as ações de Ye Hua. Três vidas, três mundos, ela e ele, eles estão fadados a amar novamente?",
     "genre": [
-      "Reality",
-      "Documentário"
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
     ],
-    "age": "10",
-    "rating": 7.5,
-    "popularity": 2.8,
+    "runtime": 45,
+    "rating": 7.7,
+    "popularity": 17,
     "audios": [
-      "dublado"
+      "legendado"
     ],
-    "group": "Séries | Reality",
+    "group": "Séries | Drama",
     "seasons": [
       {
         "season": 1,
@@ -92380,73 +92421,459 @@
           {
             "season": 1,
             "episode": 1,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866072.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027700.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/422.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/1.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/1.mp4?lang=leg"
             ]
           },
           {
             "season": 1,
             "episode": 2,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866073.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027701.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/423.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/2.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/2.mp4?lang=leg"
             ]
           },
           {
             "season": 1,
             "episode": 3,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866074.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027702.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/425.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/3.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/3.mp4?lang=leg"
             ]
           },
           {
             "season": 1,
             "episode": 4,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866075.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027703.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/426.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/4.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/4.mp4?lang=leg"
             ]
           },
           {
             "season": 1,
             "episode": 5,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866076.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027704.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/427.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/5.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/5.mp4?lang=leg"
             ]
           },
           {
             "season": 1,
             "episode": 6,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866077.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027705.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/429.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/6.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/6.mp4?lang=leg"
             ]
           },
           {
             "season": 1,
             "episode": 7,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866078.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027706.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/430.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/7.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/7.mp4?lang=leg"
             ]
           },
           {
             "season": 1,
             "episode": 8,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866079.mp4",
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027707.mp4",
             "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/431.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/284235/1/8.mp4"
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/8.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027708.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/9.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027709.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/10.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027710.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/11.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027711.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/12.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 13,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027712.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/13.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 14,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027713.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/14.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 15,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027714.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/15.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 16,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027715.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/16.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 17,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027716.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/17.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 18,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027717.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/18.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 19,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027718.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/19.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 20,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027719.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/20.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 21,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027720.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/21.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 22,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/69316/1/22.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 23,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027722.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/23.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 24,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027723.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/24.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 25,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027724.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/25.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 26,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027725.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/26.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 27,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027726.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/27.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 28,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027727.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/28.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 29,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027728.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/29.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 30,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027729.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/30.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 31,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027730.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/31.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 32,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027731.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/32.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 33,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027732.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/33.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 34,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027733.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/34.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 35,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027734.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/35.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 36,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027735.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/36.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 37,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027736.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/37.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 38,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027737.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/38.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 39,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027738.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/39.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 40,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027739.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/40.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 41,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027740.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/41.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 42,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027741.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/42.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 43,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027742.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/43.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 44,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027743.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/44.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 45,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027744.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/45.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 46,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027745.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/46.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 47,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027746.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/47.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 48,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027747.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/48.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 49,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027748.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/49.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 50,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027749.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/50.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 51,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/69316/1/51.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 52,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027751.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/52.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 53,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027752.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/53.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 54,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027753.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/54.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 55,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027754.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/55.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 56,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027755.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/56.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 57,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027756.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/57.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 58,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027757.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/69316/1/58.mp4?lang=leg"
             ]
           }
         ]
@@ -109875,9 +110302,9 @@
           {
             "season": 1,
             "episode": 35,
-            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/301558.mp4",
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302926.mp4",
             "mirrors": [
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302926.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/301558.mp4"
             ]
           },
           {
@@ -164167,9 +164594,9 @@
           {
             "season": 1,
             "episode": 4,
-            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/294308.mp4",
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/294309.mp4",
             "mirrors": [
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/294309.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/294308.mp4"
             ]
           },
           {
@@ -229692,6 +230119,43 @@
     ]
   },
   {
+    "title": "As Tartarugas Mutantes Ninja",
+    "year": 2003,
+    "tmdbId": 2284,
+    "tmdbTipo": "tv",
+    "imdbId": "tt0318913",
+    "thumb": "https://image.tmdb.org/t/p/w500/7Ig5DEBKDyiGZchsH5lMUrAsTLp.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/6xqMp5UfKUlYPSjwJ6jzRFxG5qR.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/eoe9wEmtgGUFosdgSS7hPxZIiO4.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/4BtFgLXJzwWsc3eB3LvodpPmJPw.png",
+    "desc": "Criadas nos esgotos pelo seu sábio sensei, quatro tartarugas mutantes dominaram as habilidades de furtividade, armas e luta. Leonardo! Raphael! Michelangelo! Donatello! Elas foram transformadas numa máquina de combate verde suprema: as Tartarugas Ninja!",
+    "genre": [
+      "Action & Adventure",
+      "Animação",
+      "Kids"
+    ],
+    "age": "L",
+    "runtime": 22,
+    "rating": 7.9,
+    "popularity": 33.6,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries | Action & Adventure",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 26,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/2284/1/26.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "As Tartarugas Ninjas",
     "year": 2012,
     "tmdbId": 51817,
@@ -249235,9 +249699,9 @@
           {
             "season": 1,
             "episode": 16,
-            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260675.mp4",
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260616.mp4",
             "mirrors": [
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260616.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260675.mp4"
             ]
           },
           {
@@ -269359,6 +269823,108 @@
     ]
   },
   {
+    "title": "A Família Baldwin",
+    "year": 2025,
+    "tmdbId": 284235,
+    "tmdbTipo": "tv",
+    "imdbId": "tt32544588",
+    "thumb": "https://image.tmdb.org/t/p/w500/qOQTCi9I25wDNUPXyFMhKTl9dVG.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/eJikuy1K9eXLYVZFyM7B7NQs1qM.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/tJz49ZIY8xTJan1vjA1vfTc0NRu.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/vpHcjeDojt2A20xeqxZqe8OmvsH.png",
+    "desc": "Um olhar íntimo e dos bastidores sobre a vida de Alec e Hilaria Baldwin e seus sete filhos, misturando os altos e baixos da vida em família com os desafios e o humor que surgem ao criar uma família numerosa sob os holofotes.",
+    "genre": [
+      "Reality",
+      "Documentário"
+    ],
+    "age": "10",
+    "rating": 7.5,
+    "popularity": 2.8,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries | Reality",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866072.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/422.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/1.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866073.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/423.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/2.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866074.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/425.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/3.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866075.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/426.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/4.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866076.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/427.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/5.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866077.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/429.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/6.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866078.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/430.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/7.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2866079.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/431.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/284235/1/8.mp4"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "A Família Baxter",
     "year": 2024,
     "tmdbId": 244563,
@@ -279662,8 +280228,8 @@
             "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2929258.mp4",
             "mirrors": [
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/202777.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260270.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260234.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260270.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/4482/2/18.mp4"
             ]
           },
@@ -279791,8 +280357,8 @@
             "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2929272.mp4",
             "mirrors": [
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/202791.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260283.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260284.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260284.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/260283.mp4"
             ]
           },
           {
@@ -316063,8 +316629,8 @@
       "Drama"
     ],
     "age": "16",
-    "rating": 7.3,
-    "popularity": 10,
+    "rating": 7.2,
+    "popularity": 38,
     "audios": [
       "dublado"
     ],
@@ -337830,8 +338396,8 @@
       "Drama"
     ],
     "age": "16",
-    "rating": 7.8,
-    "popularity": 22,
+    "rating": 7.7,
+    "popularity": 24,
     "audios": [
       "dublado"
     ],
@@ -347653,6 +348219,16 @@
             "season": 1,
             "episode": 10,
             "url": "https://nixplay.lat/series/saimo-vods/221097/307478/1/10.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/307478/1/11.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/307478/1/12.mp4"
           }
         ]
       }
@@ -446846,6 +447422,47 @@
     ]
   },
   {
+    "title": "AIKa ZERO",
+    "year": 2009,
+    "tmdbId": 43631,
+    "tmdbTipo": "tv",
+    "imdbId": "tt1470843",
+    "thumb": "https://image.tmdb.org/t/p/w500/w4tRLDshDPOyQTlt9rARCoLyV9l.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/xkiVVsVqOgtCrCjmpBUllZgOvqd.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/iXQ2NLSvMEXKseTIBgqvSTpBcdu.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/998iJoAUiobLadNyoqAXuigt6Fx.png",
+    "desc": "Em um futuro não muito distante, um terremoto levou Tóquio para o fundo do mar e muitos estão vivendo como \"salvantes\": pessoas que vivem em busca das pessoas sugadas de Tóquio que possuíam informações importantes ou artefatos. Uma dessas é Aika. Junto com sua filha sócia e armada com um sutiã dourado mágico, ela busca no oceano por tesouros e aventura.",
+    "genre": [
+      "Action & Adventure",
+      "Animação",
+      "Comédia"
+    ],
+    "runtime": 25,
+    "rating": 7.7,
+    "popularity": 8.5,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Action & Adventure",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/43631/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/43631/1/3.mp4?lang=leg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "AJ and the Queen",
     "year": 2020,
     "tmdbId": 84896,
@@ -460895,6 +461512,707 @@
     ]
   },
   {
+    "title": "Ace of the Diamond",
+    "year": 2013,
+    "tmdbId": 60761,
+    "tmdbTipo": "tv",
+    "imdbId": "tt3105422",
+    "thumb": "https://image.tmdb.org/t/p/w500/2kqZX7OKVHkLm2XmI2AXxAd0MrA.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/dfEmmE3RJh3OYxyqOFDBt0qMS0E.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/fbjBgKKQZkg8OnFkCiBqRHwnsqh.png",
+    "desc": "A história segue Eijun Sawamura, um arremessador que entra para uma escola da elite que possui um brilhante receptor chamado Kazuya Miyuki. Juntamente com o resto da equipe, eles se esforçam com muito trabalho duro e determinação para chegar até o célebre campeonato japonês, o Koshien.",
+    "genre": [
+      "Animação"
+    ],
+    "runtime": 24,
+    "rating": 7.8,
+    "popularity": 73.3,
+    "audios": [
+      "legendado",
+      "dublado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 13,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/13.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 14,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/14.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 15,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/15.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 16,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/16.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 17,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/17.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 18,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/18.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 19,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/19.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 21,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/21.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 22,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/22.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 23,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/23.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 24,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/24.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 25,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/25.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 26,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/26.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 27,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/27.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 28,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/28.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 29,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/29.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 31,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/31.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 32,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/32.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 33,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/33.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 34,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/34.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 36,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/36.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 37,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/37.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 38,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/38.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 39,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/39.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 42,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/42.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 43,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/43.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 44,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/44.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 45,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/45.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 46,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/46.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 48,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/48.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 49,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/49.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 50,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/50.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 51,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/51.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 52,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/52.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 53,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/53.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 54,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/54.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 56,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/56.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 57,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/57.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 58,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/58.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 60,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/60.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 61,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/61.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 62,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/62.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 63,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/63.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 64,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/64.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 66,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/66.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 67,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/67.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 68,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/68.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 69,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/69.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 71,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/71.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 73,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/73.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 74,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/74.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 75,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/1/75.mp4?lang=leg"
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episodes": [
+          {
+            "season": 2,
+            "episode": 17,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/2/17.mp4"
+          },
+          {
+            "season": 2,
+            "episode": 29,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/2/29.mp4"
+          },
+          {
+            "season": 2,
+            "episode": 36,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/2/36.mp4"
+          },
+          {
+            "season": 2,
+            "episode": 38,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/2/38.mp4"
+          },
+          {
+            "season": 2,
+            "episode": 44,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/2/44.mp4"
+          },
+          {
+            "season": 2,
+            "episode": 51,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/2/51.mp4"
+          }
+        ]
+      },
+      {
+        "season": 3,
+        "episodes": [
+          {
+            "season": 3,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/2.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/3.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/4.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/7.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/8.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/9.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 14,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/14.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 15,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/15.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 16,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/16.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 17,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/17.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 18,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/18.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 19,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/19.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 20,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/20.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 21,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/21.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 22,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/22.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 23,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/23.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 25,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/25.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 26,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/26.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 27,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/27.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 28,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/28.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 29,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/29.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 30,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/30.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 33,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/33.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 34,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/34.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 35,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/35.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 36,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/36.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 37,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/37.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 38,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/38.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 40,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/40.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 41,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/41.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 42,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/42.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 43,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/43.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 44,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/44.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 45,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/45.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 46,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/46.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 47,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/47.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 48,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/48.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 49,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/49.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 50,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/50.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 51,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/51.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 52,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/3/52.mp4?lang=leg"
+          }
+        ]
+      },
+      {
+        "season": 4,
+        "episodes": [
+          {
+            "season": 4,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/1.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/2.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/3.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/4.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/5.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/6.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/7.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/8.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/9.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/10.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/11.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/12.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 13,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/13.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 14,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/14.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 15,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/15.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 16,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/16.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 17,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/17.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 18,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/18.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 19,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/19.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 20,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/20.mp4"
+          },
+          {
+            "season": 4,
+            "episode": 21,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/21.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/60761/4/21.mp4?lang=leg"
+            ]
+          },
+          {
+            "season": 4,
+            "episode": 22,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/60761/4/22.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/60761/4/22.mp4?lang=leg"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "Aceleradas",
     "year": 2020,
     "tmdbId": 99385,
@@ -471901,6 +473219,87 @@
             "season": 1,
             "episode": 7,
             "url": "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/1691.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Afterschool Hanakokun",
+    "year": 2023,
+    "tmdbId": 233408,
+    "tmdbTipo": "tv",
+    "imdbId": "tt29473209",
+    "thumb": "https://image.tmdb.org/t/p/w500/z2HTuCdpRObzpR1oLRqodKrsEXh.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/otPRxPpTVNVwAWK1bB3vQ1H1usO.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/18S0TgsRcEajR0BZHKvxXSSMyGE.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/ntUetcfmnqeM8iaSxgQMcwxOydo.png",
+    "desc": "O espírito Hanako-kun e sua assistente humana, aluna do primeiro ano, Nene Yashiro, mantém a paz entre as forças sobrenaturais e os alunos da Academia Kamome. Mas como eles passam seu tempo quando não estão lutando para manter o equilíbrio entre o mundo dos vivos e dos espíritos? Junte-se a Hanako-kun e Nene em suas aventuras depois da escola!",
+    "genre": [
+      "Animação",
+      "Comédia",
+      "Sci-Fi & Fantasy"
+    ],
+    "age": "14",
+    "runtime": 10,
+    "rating": 8.1,
+    "popularity": 6.1,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/1.mp4?lang=leg",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/233408/1/1.m3u8?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/2.m3u8?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/3.mp4?lang=leg",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/233408/1/3.m3u8?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/4.mp4?lang=leg",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/233408/1/4.m3u8?lang=leg"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/233408/1/8.mp4?lang=leg"
           }
         ]
       }
@@ -486028,7 +487427,7 @@
     ],
     "age": "10",
     "rating": 7.7,
-    "popularity": 10,
+    "popularity": 25,
     "audios": [
       "dublado",
       "legendado"
@@ -503455,9 +504854,9 @@
           {
             "season": 2,
             "episode": 13,
-            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/273109.mp4",
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/273110.mp4",
             "mirrors": [
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/273110.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/273109.mp4"
             ]
           },
           {
@@ -538343,495 +539742,6 @@
     ]
   },
   {
-    "title": "Amor Eterno",
-    "year": 2017,
-    "tmdbId": 69316,
-    "tmdbTipo": "tv",
-    "imdbId": "tt6488862",
-    "thumb": "https://image.tmdb.org/t/p/w500/dh0ctOcH6uUYqptNjOG9mgvKWGU.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/wLbQlNHDBYTbrsrffeYPG9KlCLy.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/pgJkDvZtkyUXsdGC24EZrdDO2sQ.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/ygH8NFsNLEInOMOmY6l1XZ6DoSE.png",
-    "desc": "Trezentos anos atrás, Bai Qian estava no terraço Zhu Xian, virou-se e saltou sem se arrepender. Ye Hua ficou ao lado do espelho de bronze para testemunhar com seus próprios olhos a morte dela. Trezentos anos depois, no Palácio do Dragão do Mar Oriental, os dois se encontram inesperadamente. Outra vida em outro mundo, depois de sofrer a traição, Bai Qian não sente mais nada, mas ela não consegue compreender as ações de Ye Hua. Três vidas, três mundos, ela e ele, eles estão fadados a amar novamente?",
-    "genre": [
-      "Drama",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
-    "runtime": 45,
-    "rating": 7.7,
-    "popularity": 17,
-    "audios": [
-      "legendado"
-    ],
-    "group": "Séries | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027700.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/1.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027701.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/2.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027702.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/3.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027703.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/4.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027704.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/5.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027705.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/6.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027706.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/7.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027707.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/8.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027708.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/9.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027709.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/10.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027710.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/11.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027711.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/12.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027712.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/13.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 14,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027713.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/14.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 15,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027714.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/15.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 16,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027715.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/16.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 17,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027716.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/17.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 18,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027717.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/18.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 19,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027718.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/19.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 20,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027719.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/20.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 21,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027720.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/21.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 22,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/69316/1/22.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 23,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027722.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/23.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 24,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027723.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/24.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 25,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027724.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/25.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 26,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027725.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/26.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 27,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027726.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/27.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 28,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027727.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/28.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 29,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027728.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/29.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 30,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027729.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/30.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 31,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027730.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/31.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 32,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027731.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/32.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 33,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027732.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/33.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 34,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027733.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/34.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 35,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027734.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/35.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 36,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027735.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/36.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 37,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027736.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/37.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 38,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027737.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/38.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 39,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027738.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/39.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 40,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027739.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/40.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 41,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027740.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/41.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 42,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027741.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/42.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 43,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027742.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/43.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 44,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027743.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/44.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 45,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027744.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/45.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 46,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027745.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/46.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 47,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027746.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/47.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 48,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027747.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/48.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 49,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027748.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/49.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 50,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027749.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/50.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 51,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/69316/1/51.mp4?lang=leg"
-          },
-          {
-            "season": 1,
-            "episode": 52,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027751.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/52.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 53,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027752.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/53.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 54,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027753.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/54.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 55,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027754.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/55.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 56,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027755.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/56.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 57,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027756.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/57.mp4?lang=leg"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 58,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027757.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/69316/1/58.mp4?lang=leg"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "B Daman Crossfire",
     "year": 2011,
     "tmdbId": 119168,
@@ -551458,6 +552368,11 @@
             "season": 2,
             "episode": 1,
             "url": "https://nixplay.lat/series/saimo-vods/221097/130853/2/1.mp4"
+          },
+          {
+            "season": 2,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/130853/2/2.mp4"
           }
         ]
       }
@@ -556387,6 +557302,97 @@
             "season": 1,
             "episode": 26,
             "url": "https://nsrv.classotaku.app/file/classgg/5994/26.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Bakuten!!",
+    "year": 2021,
+    "tmdbId": 112601,
+    "tmdbTipo": "tv",
+    "imdbId": "tt13412606",
+    "thumb": "https://image.tmdb.org/t/p/w500/x8OolzKIDb5coJgGjVCQabtpMY7.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/1ndKKZfaUTV7AtInbz0kFxNA0Sw.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/pVRDtVoJgFhUVRBok9hogme8eVC.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/reqackDUUDhg5jQeBC0EX6RtMTR.png",
+    "desc": "Quanto mais eles riem, mais alto eles voam. Quanto mais eles choram, mais fortes eles ficam. No último ano do ensino fundamental, Futaba Shotaro descobre a ginástica artística e fica apaixonado por ela. Ele decide se matricular no Colégio Particular Soshukan (também conhecido como Colégio Ao) para participar de seu clube de ginástica artística masculina, cheio de veteranos únicos e do ginasta prodígio Misato Ryoya. Dedicar os mais tenros anos de sua vida a uma paixão certamente trará frustração e disputas, mas estes garotos vão trabalhar juntos para alcançar um sonho em comum!",
+    "genre": [
+      "Animação",
+      "Drama",
+      "Comédia"
+    ],
+    "runtime": 23,
+    "rating": 7.4,
+    "popularity": 5.6,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/112601/1/12.mp4?lang=leg"
           }
         ]
       }
@@ -572273,8 +573279,8 @@
             "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3028775.mp4",
             "mirrors": [
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/312120.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/298232.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/298204.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/298204.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/298232.mp4"
             ]
           },
           {
@@ -612240,6 +613246,14 @@
             "mirrors": [
               "https://nixplay.lat/series/saimo-vods/221097/288458/1/12.mp4"
             ]
+          },
+          {
+            "season": 1,
+            "episode": 13,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3035879.mp4",
+            "mirrors": [
+              "https://nixplay.lat/series/saimo-vods/221097/288458/1/13.mp4"
+            ]
           }
         ]
       }
@@ -620465,10 +621479,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/1.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43376.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810565.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289211.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289205.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289152.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289166.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289211.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/1.mp4",
               "https://nsrv.classotaku.app/file/classgg/5324/1.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/1.mp4"
@@ -620499,10 +621513,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/3.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43379.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810567.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289275.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289109.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289196.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289101.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289275.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/3.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/3.mp4"
             ]
@@ -620532,10 +621546,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/5.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43381.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810569.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289159.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289229.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289123.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289251.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289159.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/5.mp4",
               "https://nsrv.classotaku.app/file/classgg/5324/5.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/5.mp4"
@@ -620549,10 +621563,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/6.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43383.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810570.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289265.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289202.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289215.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289145.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289265.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289202.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/6.mp4",
               "https://nsrv.classotaku.app/file/classgg/5324/6.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/6.mp4"
@@ -620566,10 +621580,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/7.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43384.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810571.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289219.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289157.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289192.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289150.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289219.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/7.mp4",
               "https://nsrv.classotaku.app/file/classgg/5324/7.mp4"
             ]
@@ -620582,10 +621596,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/8.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43385.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810572.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289093.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289110.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289111.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289144.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289093.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/8.mp4",
               "https://nsrv.classotaku.app/file/classgg/5324/8.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/8.mp4"
@@ -620599,10 +621613,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/9.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43386.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810573.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289127.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289096.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289226.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289274.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289127.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289096.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/9.mp4",
               "https://nsrv.classotaku.app/file/classgg/5324/9.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/9.mp4"
@@ -620616,10 +621630,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/10.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43388.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810574.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289296.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289247.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289090.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289261.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289296.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/10.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/10.mp4"
             ]
@@ -620632,10 +621646,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/11.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43389.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810575.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289104.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289095.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289135.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289231.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289104.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289095.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/11.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/11.mp4"
             ]
@@ -620648,10 +621662,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/12.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43390.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810576.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289147.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289254.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289301.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289124.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289147.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289254.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/12.mp4"
             ]
           },
@@ -620679,10 +621693,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/14.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43393.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810578.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289307.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289126.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289132.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289230.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289307.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289126.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/14.mp4"
             ]
           },
@@ -620694,10 +621708,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/15.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43394.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810579.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289303.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289222.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289286.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289128.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289303.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/15.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/15.mp4"
             ]
@@ -620710,10 +621724,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/16.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43395.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810580.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289106.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289182.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289289.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289112.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289106.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289182.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/16.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/16.mp4"
             ]
@@ -620726,10 +621740,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/17.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43396.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810581.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289276.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289118.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289259.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289188.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289276.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289118.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/17.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/17.mp4"
             ]
@@ -620742,10 +621756,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/18.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43398.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810582.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289107.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289131.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289208.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289252.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289107.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/18.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/18.mp4"
             ]
@@ -620758,10 +621772,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/19.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43399.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810583.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289116.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289162.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289270.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289198.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289116.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/19.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/19.mp4"
             ]
@@ -620804,10 +621818,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/22.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43403.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810586.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289136.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289148.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289099.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289163.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289136.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289148.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/22.mp4"
             ]
           },
@@ -620819,10 +621833,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/23.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43404.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810587.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289164.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289125.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289264.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289160.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289164.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/23.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/23.mp4"
             ]
@@ -620835,10 +621849,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/24.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43405.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810588.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289094.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289117.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289195.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289089.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289094.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289117.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/24.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/24.mp4"
             ]
@@ -620851,10 +621865,10 @@
               "https://nsrv.classotaku.app/file/classgg/9039/25.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43406.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810589.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289285.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289180.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289218.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289156.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289285.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289180.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/25.mp4",
               "https://nsrv.classotaku.app/file/classgg/5327/25.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/25.mp4",
@@ -620906,8 +621920,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/28.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43410.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810592.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289189.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289184.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289189.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/28.mp4",
               "https://nsrv.classotaku.app/file/classgg/5327/28.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/28.mp4",
@@ -620922,8 +621936,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/29.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43411.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810593.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289223.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289146.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289223.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/29.mp4",
               "https://nsrv.classotaku.app/file/classgg/5327/29.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/29.mp4",
@@ -620939,8 +621953,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/30.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43413.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810594.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289233.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289197.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289233.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/30.mp4",
               "https://nsrv.classotaku.app/file/classgg/5327/30.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/30.mp4",
@@ -620956,8 +621970,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/31.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43414.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810595.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289105.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289240.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289105.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/31.mp4",
               "https://nsrv.classotaku.app/file/classgg/5327/31.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/31.mp4",
@@ -621024,8 +622038,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/35.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43419.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810599.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289253.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289237.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289253.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/35.mp4",
               "https://nsrv.classotaku.app/file/classgg/5327/35.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/35.mp4",
@@ -621041,8 +622055,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/36.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43420.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810600.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289224.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289293.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289224.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/36.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/36.mp4",
               "https://nsrv.classotaku.app/file/classgg/5325/36.mp4",
@@ -621073,8 +622087,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/38.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43423.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810602.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289203.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289281.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289203.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/38.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/38.mp4",
               "https://nsrv.classotaku.app/file/classgg/5325/38.mp4",
@@ -621105,8 +622119,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/40.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43425.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810604.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289191.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289305.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289191.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/40.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/40.mp4",
               "https://nsrv.classotaku.app/file/classgg/5325/40.mp4",
@@ -621168,8 +622182,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/44.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43430.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810608.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289158.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289242.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289158.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/44.mp4",
               "https://nsrv.classotaku.app/file/classgg/5326/44.mp4",
               "https://nsrv.classotaku.app/file/classgg/5325/44.mp4"
@@ -621247,8 +622261,8 @@
               "https://nsrv.classotaku.app/file/classgg/9039/49.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43437.mp4",
               "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2810613.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289214.mp4",
               "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289206.mp4",
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/289214.mp4",
               "https://nsrv.classotaku.app/file/classgg/1914/49.mp4",
               "https://nsrv.classotaku.app/file/classgg/5325/49.mp4",
               "https://nixplay.lat/series/saimo-vods/221097/67667/1/49.mp4"
@@ -649127,20 +650141,28 @@
   {
     "title": "Bleach",
     "year": 2004,
+    "tmdbId": 30984,
+    "tmdbTipo": "tv",
+    "imdbId": "tt0434665",
     "thumb": "https://image.tmdb.org/t/p/w500/dx28DE7EgLy0FatOvnaUg0k9j92.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/qtfMr08KQsWXnCHY0a96N8NpQ2l.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png",
+    "desc": "Ichigo Kurosaki, um adolescente de quinze anos, nunca pediu o dom de ver fantasmas — ele simplesmente nasceu com essa habilidade. Quando sua família é atacada por um Hollow, uma alma perdida e maligna, Ichigo conhece Rukia, uma Ceifeira de Almas que acaba lhe transferindo seus poderes. A partir desse momento, Ichigo passa a dedicar sua vida a proteger os inocentes e ajudar almas atormentadas a encontrar a paz.",
     "genre": [
-      "Ação e aventura",
+      "Action & Adventure",
       "Animação",
-      "Ficção e fantasia"
+      "Sci-Fi & Fantasy"
     ],
     "age": "12",
+    "runtime": 24,
     "rating": 8.3,
-    "popularity": 215,
+    "popularity": 150.3,
     "audios": [
       "dublado",
       "legendado"
     ],
-    "group": "Séries | Ação e aventura",
+    "group": "Séries | Action & Adventure",
     "seasons": [
       {
         "season": 1,
@@ -860396,6 +861418,11 @@
             "season": 15,
             "episode": 5,
             "url": "https://nixplay.lat/series/saimo-vods/221097/44006/15/5.mp4"
+          },
+          {
+            "season": 15,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/44006/15/6.mp4"
           }
         ]
       }
@@ -863797,6 +864824,11 @@
             "season": 12,
             "episode": 5,
             "url": "https://nixplay.lat/series/saimo-vods/221097/62650/12/5.mp4"
+          },
+          {
+            "season": 12,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/62650/12/6.mp4"
           }
         ]
       }
@@ -864344,21 +865376,14 @@
   {
     "title": "Chicago P.D.: Distrito 21",
     "year": 2014,
-    "tmdbId": 58841,
-    "tmdbTipo": "tv",
-    "imdbId": "tt2805096",
     "thumb": "https://image.tmdb.org/t/p/w500/3k9YHHlENlcIT8g2BqeXsaDI2Hh.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/cFZYtCx54BmFXe4wExts2tPnPHh.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/sUlrkNJiGWalfWcLOIqaq8zIHzV.png",
-    "desc": "O Distrito 21 do Departamento de Polícia de Chicado é composto pelos policiais uniformizados que lidam com o crime nas ruas e pela Unidade de Inteligência, que lida com crimes maiores como tráfico de drogas e assassinatos.",
     "genre": [
       "Crime",
       "Drama"
     ],
     "age": "14",
     "rating": 8.4,
-    "popularity": 155.7,
+    "popularity": 144,
     "audios": [
       "dublado"
     ],
@@ -867044,7 +868069,8 @@
             "mirrors": [
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99135.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99448.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/261725.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/261725.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/58841/12/18.mp4"
             ]
           },
           {
@@ -867054,7 +868080,8 @@
             "mirrors": [
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99137.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99449.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/261726.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/261726.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/58841/12/19.mp4"
             ]
           },
           {
@@ -867064,7 +868091,8 @@
             "mirrors": [
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99138.mp4",
               "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99450.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/299556.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/299556.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/58841/12/20.mp4"
             ]
           },
           {
@@ -867330,6 +868358,11 @@
             "season": 14,
             "episode": 5,
             "url": "https://nixplay.lat/series/saimo-vods/221097/58841/14/5.mp4"
+          },
+          {
+            "season": 14,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/58841/14/6.mp4"
           }
         ]
       }
@@ -880299,6 +881332,230 @@
     ]
   },
   {
+    "title": "Choboraunyopomi Gekijou Ai Mai Mii",
+    "year": 2013,
+    "tmdbId": 50071,
+    "tmdbTipo": "tv",
+    "imdbId": "tt2575728",
+    "thumb": "https://image.tmdb.org/t/p/w500/1hVJnWV0ghfhN3TLKFUxkYn9S2i.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/oPjJpo5dmipjeDGXmbBa9Hz5xJH.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/dnlf3ZiwMAPs7veQR5UQ87gnntA.jpg",
+    "desc": "A história segue as garotas de um clube de mangá - Ai, Mai, Mii e Ponoka-senpai - que podem estar lutando contra invasores malignos ameaçando a Terra, enfrentando rivais em torneios e lidando com outras situações absurdas quando não estão desenhando mangás.",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
+    "runtime": 5,
+    "rating": 6,
+    "popularity": 8.4,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/12.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 13,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/1/13.mp4?lang=leg"
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episodes": [
+          {
+            "season": 2,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/1.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/2.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/3.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/4.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/5.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/6.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/7.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/8.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/9.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/10.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/11.mp4?lang=leg"
+          },
+          {
+            "season": 2,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/2/12.mp4?lang=leg"
+          }
+        ]
+      },
+      {
+        "season": 3,
+        "episodes": [
+          {
+            "season": 3,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/1.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/2.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/3.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/4.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/5.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/6.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/7.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/8.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/9.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/10.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/11.mp4?lang=leg"
+          },
+          {
+            "season": 3,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/50071/3/12.mp4?lang=leg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "Chocolate com Pimenta",
     "year": 2003,
     "tmdbId": 17674,
@@ -890023,9 +891280,9 @@
           {
             "season": 1,
             "episode": 85,
-            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/282890.mp4",
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/282626.mp4",
             "mirrors": [
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/282626.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/282890.mp4"
             ]
           },
           {
@@ -992152,16 +993409,23 @@
   {
     "title": "Cyberpunk: Mercenários",
     "year": 2022,
+    "tmdbId": 105248,
+    "tmdbTipo": "tv",
+    "imdbId": "tt12590266",
     "thumb": "https://image.tmdb.org/t/p/w500/nWvAY8yHE873adMws83XqBPf7W2.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/qHYdWT5NYqtlYpvQKOqZaq2mTrk.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/s8xy1nl0uqF6b21fhyi4FQMa6f1.png",
+    "desc": "Para sobreviver em uma realidade distópica na qual a corrupção e os implantes cibernéticos controlam tudo, um jovem talentoso e impulsivo decide se tornar um mercenário.",
     "genre": [
       "Animação",
-      "Ação e aventura",
-      "Ficção e fantasia",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
       "Crime"
     ],
     "age": "16",
     "rating": 8.5,
-    "popularity": 43,
+    "popularity": 41.6,
     "audios": [
       "dublado"
     ],
@@ -992436,6 +993700,95 @@
             "season": 1,
             "episode": 10,
             "url": "https://nixplay.lat/series/saimo-vods/221097/333092/1/10.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Cyclops Shoujo Saipuu",
+    "year": 2013,
+    "tmdbId": 49307,
+    "tmdbTipo": "tv",
+    "imdbId": "tt3207782",
+    "thumb": "https://image.tmdb.org/t/p/w500/1PZDUpdJFj7muhU3VIFhdurTXut.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/29CKrUyTxES06KkLDDvHnZih60a.jpg",
+    "desc": "Quando Fuuka atingiu seu segundo ano do ensino médio, a puberdade pulou pra fora dela, agora ela é alta e tem peitos enormes. Devido ao seu penteado, suas colegas a chamam de Saipuu, depois de Ciclope. Ela e seu irmão tem uma promessa que agora deverá ser cumprida.",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
+    "age": "14",
+    "runtime": 2,
+    "rating": 7.1,
+    "popularity": 2.2,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/49307/1/12.mp4?lang=leg"
           }
         ]
       }
@@ -1023492,6 +1024845,97 @@
     ]
   },
   {
+    "title": "Days with My Stepsister",
+    "year": 2024,
+    "tmdbId": 206629,
+    "tmdbTipo": "tv",
+    "imdbId": "tt21975478",
+    "thumb": "https://image.tmdb.org/t/p/w500/u9Em1XurYnmR0m36VntK6PakxIx.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/4VobhteGHVBfW5tDF1ZL4gymssz.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/hDNonguUASAjugMhnm5JeMu1gD8.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/noGvikxvhsBJyvyJaGG3ff0EcKT.png",
+    "desc": "Quando seu pai se casa outra vez, Yuta Asamura acaba tendo que dividir o mesmo teto com sua nova meia-irmã, Saki Ayase, a garota mais bonita da sua turma na escola. Carregando as cicatrizes dos divórcios conturbados de seus pais, eles prometem manter uma distância respeitosa. Mas o que começa como uma amizade cautelosa floresce em algo mais profundo a partir de experiências compartilhadas... Será admiração, amor familiar ou algo mais?",
+    "genre": [
+      "Animação",
+      "Drama"
+    ],
+    "age": "14",
+    "runtime": 24,
+    "rating": 7.7,
+    "popularity": 20.1,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/206629/1/12.mp4?lang=leg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "De Ator a Cantor",
     "year": 2024,
     "tmdbId": 248123,
@@ -1025112,9 +1026556,9 @@
           {
             "season": 3,
             "episode": 13,
-            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/288382.mp4",
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/288383.mp4",
             "mirrors": [
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/288383.mp4"
+              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/288382.mp4"
             ]
           }
         ]
@@ -1042150,6 +1043594,96 @@
             "season": 1,
             "episode": 12,
             "url": "https://nixplay.lat/series/saimo-vods/221097/303084/1/12.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Deep Insanity THE LOST CHILD",
+    "year": 2021,
+    "tmdbId": 128118,
+    "tmdbTipo": "tv",
+    "imdbId": "tt14924740",
+    "thumb": "https://image.tmdb.org/t/p/w500/eyp0ZUVJq3mpYrLhjYzADzQrWLn.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9IxU7LKQdcgw21GgnZ0l5tfzZpa.jpg",
+    "desc": "Uma doença misteriosa coloca milhões em coma. Um reino subterrâneo surge no lugar de origem: a Antártica. A população é composta de estranhas criaturas e os recursos naturais não descobertos fazem da região uma mina de ouro. Muitos indivíduos adentram em busca de riqueza, mas Daniel Kai Shigure procura algo mais profundo: a cura. Imune à doença, ele pode ser a última esperança da humanidade.",
+    "genre": [
+      "Animação",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "age": "14",
+    "runtime": 24,
+    "rating": 5.8,
+    "popularity": 9.4,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/128118/1/12.mp4?lang=leg"
           }
         ]
       }
@@ -1112255,6 +1113789,192 @@
             "season": 1,
             "episode": 6,
             "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/248637.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?",
+    "year": 2019,
+    "tmdbId": 88808,
+    "tmdbTipo": "tv",
+    "imdbId": "tt10443344",
+    "thumb": "https://image.tmdb.org/t/p/w500/9f4PMYrswGpil2NGS8K8qDqjs6n.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/4haPENUcDjwOKKxOw6xlxkOTWPm.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/qglAMT5xbN18go9m7fvnJXScI2f.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/vLEa66frleGGXWc1d7DPBZ87Naa.png",
+    "desc": "Masato Oosuki é um estudante colegial que foi enviado para o mundo do jogo com o qual sempre sonhou. Contudo, ele foi acompanhado de Mamako, a sua mãe super-coruja?! Venha conhecer este novo tipo de comédia de aventura com a sua mãe a tiracolo!",
+    "genre": [
+      "Animação",
+      "Action & Adventure",
+      "Comédia",
+      "Sci-Fi & Fantasy"
+    ],
+    "age": "16",
+    "runtime": 24,
+    "rating": 6.4,
+    "popularity": 6.8,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/12.mp4?lang=leg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Do You Love Your Mom and Her TwoHit MultiTarget Attacks",
+    "year": 2019,
+    "tmdbId": 88808,
+    "tmdbTipo": "tv",
+    "imdbId": "tt10443344",
+    "thumb": "https://image.tmdb.org/t/p/w500/9f4PMYrswGpil2NGS8K8qDqjs6n.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/4haPENUcDjwOKKxOw6xlxkOTWPm.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/qglAMT5xbN18go9m7fvnJXScI2f.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/vLEa66frleGGXWc1d7DPBZ87Naa.png",
+    "desc": "Masato Oosuki é um estudante colegial que foi enviado para o mundo do jogo com o qual sempre sonhou. Contudo, ele foi acompanhado de Mamako, a sua mãe super-coruja?! Venha conhecer este novo tipo de comédia de aventura com a sua mãe a tiracolo!",
+    "genre": [
+      "Animação",
+      "Action & Adventure",
+      "Comédia",
+      "Sci-Fi & Fantasy"
+    ],
+    "age": "16",
+    "runtime": 24,
+    "rating": 6.4,
+    "popularity": 6.8,
+    "audios": [
+      "legendado"
+    ],
+    "group": "Séries | Animação",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/1.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/2.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/3.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/4.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/5.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/6.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/7.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/8.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/9.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/10.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/11.mp4?lang=leg"
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/88808/1/12.mp4?lang=leg"
           }
         ]
       }
@@ -1201707,11 +1203427,6 @@
             "season": 4,
             "episode": 23,
             "url": "https://nixplay.lat/series/saimo-vods/221097/1415/4/23.mp4"
-          },
-          {
-            "season": 4,
-            "episode": 24,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/1.mp4"
           }
         ]
       },
@@ -1201721,122 +1203436,122 @@
           {
             "season": 5,
             "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/2.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/1.mp4"
           },
           {
             "season": 5,
             "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/3.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/2.mp4"
           },
           {
             "season": 5,
             "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/4.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/3.mp4"
           },
           {
             "season": 5,
             "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/5.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/4.mp4"
           },
           {
             "season": 5,
             "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/6.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/5.mp4"
           },
           {
             "season": 5,
             "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/7.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/6.mp4"
           },
           {
             "season": 5,
             "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/8.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/7.mp4"
           },
           {
             "season": 5,
             "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/9.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/8.mp4"
           },
           {
             "season": 5,
             "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/10.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/9.mp4"
           },
           {
             "season": 5,
             "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/11.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/10.mp4"
           },
           {
             "season": 5,
             "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/12.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/11.mp4"
           },
           {
             "season": 5,
             "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/13.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/12.mp4"
           },
           {
             "season": 5,
             "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/14.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/13.mp4"
           },
           {
             "season": 5,
             "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/15.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/14.mp4"
           },
           {
             "season": 5,
             "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/16.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/15.mp4"
           },
           {
             "season": 5,
             "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/17.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/16.mp4"
           },
           {
             "season": 5,
             "episode": 17,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/18.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/17.mp4"
           },
           {
             "season": 5,
             "episode": 18,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/19.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/18.mp4"
           },
           {
             "season": 5,
             "episode": 19,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/20.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/19.mp4"
           },
           {
             "season": 5,
             "episode": 20,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/21.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/20.mp4"
           },
           {
             "season": 5,
             "episode": 21,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/22.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/21.mp4"
           },
           {
             "season": 5,
             "episode": 22,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/23.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/22.mp4"
           },
           {
             "season": 5,
             "episode": 23,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/24.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/23.mp4"
           },
           {
             "season": 5,
             "episode": 24,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/1.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/5/24.mp4"
           }
         ]
       },
@@ -1201846,107 +1203561,107 @@
           {
             "season": 6,
             "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/2.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/1.mp4"
           },
           {
             "season": 6,
             "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/3.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/2.mp4"
           },
           {
             "season": 6,
             "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/4.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/3.mp4"
           },
           {
             "season": 6,
             "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/5.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/4.mp4"
           },
           {
             "season": 6,
             "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/6.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/5.mp4"
           },
           {
             "season": 6,
             "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/7.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/6.mp4"
           },
           {
             "season": 6,
             "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/8.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/7.mp4"
           },
           {
             "season": 6,
             "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/9.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/8.mp4"
           },
           {
             "season": 6,
             "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/10.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/9.mp4"
           },
           {
             "season": 6,
             "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/11.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/10.mp4"
           },
           {
             "season": 6,
             "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/12.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/11.mp4"
           },
           {
             "season": 6,
             "episode": 12,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/13.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/12.mp4"
           },
           {
             "season": 6,
             "episode": 13,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/14.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/13.mp4"
           },
           {
             "season": 6,
             "episode": 14,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/15.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/14.mp4"
           },
           {
             "season": 6,
             "episode": 15,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/16.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/15.mp4"
           },
           {
             "season": 6,
             "episode": 16,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/17.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/16.mp4"
           },
           {
             "season": 6,
             "episode": 17,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/18.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/17.mp4"
           },
           {
             "season": 6,
             "episode": 18,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/19.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/18.mp4"
           },
           {
             "season": 6,
             "episode": 19,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/20.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/19.mp4"
           },
           {
             "season": 6,
             "episode": 20,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/21.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/20.mp4"
           },
           {
             "season": 6,
             "episode": 21,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/1.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/6/21.mp4"
           }
         ]
       },
@@ -1201956,61 +1203671,66 @@
           {
             "season": 7,
             "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/2.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/1.mp4"
           },
           {
             "season": 7,
             "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/3.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/2.mp4"
           },
           {
             "season": 7,
             "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/4.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/3.mp4"
           },
           {
             "season": 7,
             "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/5.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/4.mp4"
           },
           {
             "season": 7,
             "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/6.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/5.mp4"
           },
           {
             "season": 7,
             "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/7.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/6.mp4"
           },
           {
             "season": 7,
             "episode": 7,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/8.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/7.mp4"
           },
           {
             "season": 7,
             "episode": 8,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/9.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/8.mp4"
           },
           {
             "season": 7,
             "episode": 9,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/10.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/9.mp4"
           },
           {
             "season": 7,
             "episode": 10,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/11.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/10.mp4"
           },
           {
             "season": 7,
             "episode": 11,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/12.mp4"
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/11.mp4"
           },
           {
             "season": 7,
             "episode": 12,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/12.mp4"
+          },
+          {
+            "season": 7,
+            "episode": 13,
             "url": "https://nixplay.lat/series/saimo-vods/221097/1415/7/13.mp4"
           }
         ]
@@ -1232908,6 +1234628,316 @@
             "season": 1,
             "episode": 3,
             "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/306602.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Escândalo na Realeza",
+    "year": 2024,
+    "tmdbId": 244326,
+    "tmdbTipo": "tv",
+    "imdbId": "tt30102397",
+    "thumb": "https://image.tmdb.org/t/p/w500/qtHzcaeIqqpUaU402tVH9K3q1n8.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/uVoFanWZev0SMspGnMycQuUFuJi.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/xk0Nx9434JYSbSzRXVsnK0ZNvhg.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/AuYVUDcbAFGdo4aUcu4CFnFuGZF.png",
+    "desc": "Baseado na entrevista real de 2019 entre Emily Maitlis e o príncipe Andrew sobre as acusações escandalosas que o príncipe enfrentou em relação ao seu envolvimento com Jeffrey Epstein e Virginia Giuffre, acompanha a ação de Maitlis e do príncipe Andrew na preparação para a entrevista, o evento em si e as muitas perguntas deixadas em seu rastro que mudariam suas vidas para sempre.",
+    "genre": [
+      "Drama"
+    ],
+    "age": "16",
+    "rating": 6.5,
+    "popularity": 3.5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries | Drama",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2871488.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/8877.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2871489.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/8878.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2871490.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/8879.mp4"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Escândalo na Realeza",
+    "year": 2024,
+    "tmdbId": 244326,
+    "tmdbTipo": "tv",
+    "imdbId": "tt30102397",
+    "thumb": "https://image.tmdb.org/t/p/w500/qtHzcaeIqqpUaU402tVH9K3q1n8.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/uVoFanWZev0SMspGnMycQuUFuJi.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/xk0Nx9434JYSbSzRXVsnK0ZNvhg.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/AuYVUDcbAFGdo4aUcu4CFnFuGZF.png",
+    "desc": "Baseado na entrevista real de 2019 entre Emily Maitlis e o príncipe Andrew sobre as acusações escandalosas que o príncipe enfrentou em relação ao seu envolvimento com Jeffrey Epstein e Virginia Giuffre, acompanha a ação de Maitlis e do príncipe Andrew na preparação para a entrevista, o evento em si e as muitas perguntas deixadas em seu rastro que mudariam suas vidas para sempre.",
+    "genre": [
+      "Drama"
+    ],
+    "age": "16",
+    "rating": 6.5,
+    "popularity": 3.5,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries | Drama",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/252408.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/252406.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/252407.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Escândalo no Parlamento Inglês",
+    "year": 2018,
+    "tmdbId": 79299,
+    "tmdbTipo": "tv",
+    "imdbId": "tt6938856",
+    "thumb": "https://image.tmdb.org/t/p/w500/tJOrLWaFOveLiX2eQneK5oWEHwr.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/hEgzWYtXzbPVpNDWfAE9m273j6D.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/rFcLQMUEuOHMC4GLeXPrSilmQa1.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/cRnqdR9uC6N2ksxoOyR9lPrZmli.png",
+    "desc": "Líder do Partido Liberal, Jeremy Thorpe esconde que teve um caso com um homem e vive desesperado para que seu segredo não seja revelado. No entanto, enquanto Norman Scott estiver por perto, a sua brilhante carreira está em risco.",
+    "genre": [
+      "Drama"
+    ],
+    "age": "14",
+    "runtime": 60,
+    "rating": 7.1,
+    "popularity": 4.4,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries | Drama",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/79299/1/1.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/79299/1/2.mp4"
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "https://nixplay.lat/series/saimo-vods/221097/79299/1/3.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Escândalos e Assassinatos na Família Murdaugh",
+    "year": 2023,
+    "tmdbId": 218530,
+    "tmdbTipo": "tv",
+    "imdbId": "tt26340238",
+    "thumb": "https://image.tmdb.org/t/p/w500/qRR718PVtKQQj0TOtXCH9eHJUGp.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/6TQvbtYAkP1ZfFjP8ayTIkDLgb4.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/hZ4CG5DatLSaWmTTygh8m8xrhVw.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/fEBGUe7zalmhneq6OPf8gIKjNEy.png",
+    "desc": "Tragédias chocam uma pequena comunidade da Carolina do Sul e expõem segredos arrepiantes de uma poderosa família local.",
+    "genre": [
+      "Documentário",
+      "Crime"
+    ],
+    "age": "16",
+    "rating": 6.8,
+    "popularity": 2.3,
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries | Documentário",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845593.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/139616.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/218530/1/1.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845594.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/139617.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/218530/1/2.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845595.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/139618.mp4",
+              "https://nixplay.lat/series/saimo-vods/221097/218530/1/3.mp4"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Esgotado por Voce",
+    "thumb": "https://image.tmdb.org/t/p/w500/bwCh9TYFgZffO9y1qn8zQVCr3L6.jpg",
+    "audios": [
+      "dublado"
+    ],
+    "group": "Séries",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "season": 1,
+            "episode": 1,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027877.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/253038.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 2,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027878.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/253039.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 3,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027879.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289738.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 4,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027880.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289739.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 5,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027881.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289740.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 6,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027882.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254410.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 7,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027883.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289741.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 8,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027884.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289742.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 9,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027885.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289743.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 10,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027886.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289744.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 11,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027887.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289745.mp4"
+            ]
+          },
+          {
+            "season": 1,
+            "episode": 12,
+            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027888.mp4",
+            "mirrors": [
+              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/289746.mp4"
+            ]
           }
         ]
       }
