@@ -1084,10 +1084,7 @@
           {
             "season": 1,
             "episode": 6,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/332507/1/6.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/332507/1/6.mp4?lang=leg"
-            ]
+            "url": "https://nixplay.lat/series/saimo-vods/221097/332507/1/6.mp4"
           },
           {
             "season": 1,
@@ -3671,8 +3668,7 @@
     "rating": 8.3,
     "popularity": 9,
     "audios": [
-      "dublado",
-      "legendado"
+      "dublado"
     ],
     "group": "Doramas | Drama",
     "seasons": [
@@ -3682,10 +3678,7 @@
           {
             "season": 1,
             "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/289139/1/1.mp4",
-            "mirrors": [
-              "https://nixplay.lat/series/saimo-vods/221097/289139/1/1.mp4?lang=leg"
-            ]
+            "url": "https://nixplay.lat/series/saimo-vods/221097/289139/1/1.mp4"
           },
           {
             "season": 1,
