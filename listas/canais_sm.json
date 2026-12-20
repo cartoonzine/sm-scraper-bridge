@@ -32,7 +32,7 @@
     "categoria": "24 Horas",
     "logo": "https://img.faz-o-eli.online/24h.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f75a625c4cea731ba8515bb6acff8c0f/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/707ff95f07ebe598b08f6c6c74b605b9/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Dragon%20Ball%20Z%20TV/index.m3u8"
     ]
   },
@@ -169,9 +169,12 @@
     "categoria": "Documentários",
     "logo": "https://img.faz-o-eli.online/ae.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5ff189d9de3635f9a68ad49fccee791f/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/101?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/272b704de2e00e1c93137f8c72f56bab/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/A%26E%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/A%26E%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/A%26E%2B%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/102?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/103?ext=.ts"
     ]
   },
   {
@@ -180,9 +183,9 @@
     "categoria": "Variedades",
     "logo": "https://img.faz-o-eli.online/adultswim.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/2f474b466b9d6439b26522101244abd7/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f9cf01e283a9ad8b715403b08b9342a1/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8"
     ]
   },
   {
@@ -213,7 +216,7 @@
     "categoria": "Esportes",
     "logo": "https://pub.itheone.org/epg-logos/2026-10-20-v2/amazon-prime-video-2.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/bef7809fc9fbfc0cc2fa2bd4ba5a64aa/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3594dd851d130bc7e91b1443f2fe2b60/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%202%20TV/index.m3u8",
       "https://live.lixe.net/hls/g2/Amazon%20Prime%20Video%202%20TV/index.m3u8"
     ]
@@ -242,9 +245,12 @@
     "categoria": "Filmes e Séries",
     "logo": "https://img.faz-o-eli.online/amc.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d013f4c5281a8ae56223d2a1fe66f4ba/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/104?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/7bcd82d8b72fdcdd6251524289544f3f/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/AMC%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g4/AMC%20HD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/AMC%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/105?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/106?ext=.ts"
     ]
   },
   {
@@ -254,7 +260,7 @@
     "logo": "https://img.faz-o-eli.online/animalplanet.png",
     "urls": [
       "https://live.lixe.net/hls/g3/Animal%20Planet%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/088d6711ea07b8fc359a5f429bb9091f/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/875d3eef53b78650f2a10ba1c9c9caa1/error.txt?format=m3u8"
     ]
   },
   {
@@ -272,9 +278,12 @@
     "categoria": "Variedades",
     "logo": "https://mondrian.claro.com.br/channels/inverse/arte1.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e713f8c490160581203630ee37f83039/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/107?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ae1035a678cdedd657bafbc5517be873/error.txt?format=m3u8",
       "https://grupoa.satlabscloud.com.br/ARTE_1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://live.lixe.net/hls/g3/Arte%201%20HD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Arte%201%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/108?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/109?ext=.ts"
     ]
   },
   {
@@ -285,10 +294,13 @@
     "urls": [
       "https://live.lixe.net/hls/g3/AXN%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/AXN%20HD%2B%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/110?ext=.ts",
       "https://eitvplay.appmembers.com.br/event59/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/bcaba8622d4343f48875922a10e861b1/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/0451e53170e459d1d0b695c6719aba49/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/AXN%20HD%20TV/index.m3u8",
-      "https://grupoa.satlabscloud.com.br/AXN_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8"
+      "https://grupoa.satlabscloud.com.br/AXN_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8",
+      "https://nexustvplay.bbroot.com/live/111?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/112?ext=.ts"
     ]
   },
   {
@@ -344,7 +356,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/BAND%20NEWS%20UHD%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event31/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f985f21250c58a3d80b1bbbfa20f5c46/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/976ec6aef30745e36c36602b9826df6d/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g4/BAND%20NEWS%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20NEWS%2B%20TV/index.m3u8"
@@ -365,9 +377,9 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/band.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e1123988b9b521f8176e60acb10a473f/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/BAND%20RJ%20TV/index.m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/061a102cdf3f9ecf60cc3fcc31e75ceb/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g1/BAND%20RJ%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/BAND%20RJ%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/BAND_RIO/tracks-v1a1/mono.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
   },
@@ -396,9 +408,9 @@
     "logo": "https://img.faz-o-eli.online/band.png",
     "urls": [
       "https://live.lixe.net/hls/g3/BAND%20HDTV%20UHD%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/bc928d64eca015a4d000d9520baed53f/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/BAND%20HDTV%2B%20TV/index.m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d099c80a9772c094f8d4aa9052e052b8/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/BAND%20HDTV%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/BAND%20HDTV%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
@@ -409,11 +421,11 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/bandsports.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20Sports%20UHD%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event29/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
       "https://video41.mais.uol.com.br/live/290.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e154d3105784cd1eddb156d8447cf783/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/7ce8df61e893f4785271415bd0f9a761/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8"
     ]
   },
@@ -450,9 +462,9 @@
     "categoria": "Variedades",
     "logo": "http://www.fontedecanais.me/logos/canais/bis.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d1a29325ce7266d7096d7a4defb99350/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g6/BIS%20HD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/BIS%20HD%20TV/index.m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/2d8b56714ba9cda46fb31ce81f26b35e/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/BIS%20HD%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g6/BIS%20HD%20TV/index.m3u8"
     ]
   },
   {
@@ -489,7 +501,10 @@
     "logo": "https://pixcdn.cfd/stella/img/Sc6VVp/logo.png",
     "urls": [
       "https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%2B%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/113?ext=.ts",
+      "https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/114?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/115?ext=.ts"
     ]
   },
   {
@@ -553,7 +568,7 @@
     "logo": "https://img.faz-o-eli.online/off.png",
     "urls": [
       "https://live.lixe.net/hls/g3/OFF%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/c02ac8d62dd252a3c4516e8c5d70c4da/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3754bc0488a40ddfa4469b68a848c456/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/OFF%20HD%20TV/index.m3u8"
     ]
   },
@@ -586,7 +601,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/CN%20Cartoon%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/CN%20Cartoon%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9915601645cc78abe04c1ffed903da92/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d05c20ceb491a80c33dddc2ee3374146/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/CN%20Cartoon%20HD%20TV/index.m3u8"
     ]
   },
@@ -596,7 +611,7 @@
     "categoria": "Infantil",
     "logo": "https://img.faz-o-eli.online/cartoonito.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4f29f37fac3d5edaee104cc773e85668/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5006ddf667640ac2a776869f4705e980/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Cartoonito%20TV/index.m3u8"
     ]
   },
@@ -606,7 +621,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/cazetv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/54531b7240fb62a6d1f8236f53aefbae/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/78d3db505860c52fd213df96f315db39/error.txt?format=m3u8",
       "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/240p-cc/index.m3u8"
     ]
   },
@@ -616,7 +631,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/cazetv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a807fb067d080d13a910caadb2c120fb/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/7a7bb6dccd1cbfa6f53e14256914725f/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/CazeTV%202%20TV/index.m3u8"
     ]
   },
@@ -645,8 +660,11 @@
     "logo": "https://img.faz-o-eli.online/cinemax.png",
     "urls": [
       "https://live.lixe.net/hls/g3/CineMax%20UHD%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3531cbdcb7ce4e31b23b0bc659758201/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g5/CineMax%20UHD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/116?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b4b334519e353e2937a7c4cfd8cfe166/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g5/CineMax%20UHD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/117?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/118?ext=.ts"
     ]
   },
   {
@@ -667,7 +685,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/CNN%20BRASIL%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/eb030699ab3cd35ba7e3f524a0dae35e/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/7ddb6804146899e1b61bc82fb733d6ce/error.txt?format=m3u8"
     ]
   },
   {
@@ -696,7 +714,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/391f7bf7c4567a436f64927a20a6d7bc/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3b585ed7fb74f81c7fcf85859d91085e/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8"
     ]
   },
@@ -706,7 +724,7 @@
     "categoria": "Documentários",
     "logo": "https://img.faz-o-eli.online/curta.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/852ae1baa6d18d5e481d40260d903077/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/dc657b3f1fe5094dbb94a55d0925d864/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Curta%20HD%20TV/index.m3u8"
     ]
   },
@@ -726,7 +744,7 @@
     "logo": "https://img.faz-o-eli.online/discoverychannel.png",
     "urls": [
       "https://live.lixe.net/hls/g3/DISCOVERY%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/525946e5e4a11142f8d813b325b2b4f3/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9bd737db6448bded3ce81b68e9c25e0a/error.txt?format=m3u8"
     ]
   },
   {
@@ -736,7 +754,7 @@
     "logo": "https://img.faz-o-eli.online/discoveryhh.png",
     "urls": [
       "https://eitvplay.appmembers.com.br/event18/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/63267eb1b42878810cbe054f8a0287a3/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/12ee5563fe4f27e172b743cc0adcb53f/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20H%26H%20HD%20TV/index.m3u8"
     ]
   },
@@ -746,7 +764,7 @@
     "categoria": "Documentários",
     "logo": "https://mondrian.claro.com.br/channels/inverse/investigacao-discovery.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b28146a92a657e688d5557fb45daf318/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/467fe66db0983386182a6c3ccae8bc29/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/ID%20HD%20TV/index.m3u8"
     ]
   },
@@ -756,10 +774,10 @@
     "categoria": "Infantil",
     "logo": "https://img.faz-o-eli.online/discoverykids.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%2B%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event42/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/811c95deccb78360dffe783675fc262f/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/09e69f54a876b1c5fb078941ea8606e3/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g6/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%20TV/index.m3u8"
     ]
@@ -771,7 +789,7 @@
     "logo": "https://img.faz-o-eli.online/discoveryscience.png",
     "urls": [
       "https://eitvplay.appmembers.com.br/event37/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f74219cbf08dd756a2c99e50164c78bd/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/2b2b966004a68b92c8ecc1202b679566/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20SCIENCE%20TV/index.m3u8"
     ]
   },
@@ -784,9 +802,9 @@
       "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%2B%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event40/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/08935771138b820db1bbeba3db28e6d7/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g5/DISCOVERY%20THEATER%20HD%20TV/index.m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/67e4407778ee5df99c7f7368c5789152/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g5/DISCOVERY%20THEATER%20HD%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8"
     ]
   },
   {
@@ -797,7 +815,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/DISCOVERY%20TURBO%20HD%2B%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event36/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b5c512282891c3117f09bdf89389b27a/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3b3a194da3802eb265c923b6048dd1ac/error.txt?format=m3u8",
       "https://grupoa.satlabscloud.com.br/DISCOVERY_TURBO_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8"
     ]
   },
@@ -807,7 +825,7 @@
     "categoria": "Documentários",
     "logo": "https://img.faz-o-eli.online/discoveryworld.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6819c435d505519b71eb7c6c4b66e9be/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ec1281a315efff6a863a6df80880270e/error.txt?format=m3u8",
       "https://grupoa.satlabscloud.com.br/DISCOVERY_WORLD_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
   },
@@ -874,7 +892,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/espn.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/daaf5b7b4db350c4007ac473a1ba158e/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/95d770a6849e1b09c134239d68b6152b/error.txt?format=m3u8",
       "https://grupoa.satlabscloud.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
   },
@@ -884,7 +902,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/espn2.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/948f4ca574f9b5973fc0c33e4454982c/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3f22149848e0a734a6c36080d462eaa6/error.txt?format=m3u8",
       "https://grupoa.satlabscloud.com.br/ESPN2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
   },
@@ -895,7 +913,7 @@
     "logo": "https://img.faz-o-eli.online/espn5.png",
     "urls": [
       "https://eitvplay.appmembers.com.br/event28/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/8f5e03d80939a09532709255ce6e2780/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/efd475fc524181d5881c76c42c54976c/error.txt?format=m3u8"
     ]
   },
   {
@@ -904,7 +922,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/espn6.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6167d2141907e42fe99e87f7bb31b721/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e3bb2dba9cd2aa1eecdd1ebda3c8c90d/error.txt?format=m3u8",
       "https://grupoa.satlabscloud.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
   },
@@ -951,8 +969,8 @@
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYNcM2WEol3BCV29O2ecQ4rbPC6pgSDwmIT7Q3ySajjHDA3oHRfh0ikOez&s=10",
     "urls": [
       "https://eitvplay.appmembers.com.br/event52/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://live.lixe.net/hls/g6/Fashion%20TV%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/Fashion%20TV%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Fashion%20TV%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g6/Fashion%20TV%20TV/index.m3u8"
     ]
   },
   {
@@ -961,7 +979,10 @@
     "categoria": "Filmes e Séries",
     "logo": "https://pixcdn.cfd/stella/img/S3wHZE/logo.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/Film%20%26%20Arts%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/119?ext=.ts",
+      "https://live.lixe.net/hls/g3/Film%20%26%20Arts%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/120?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/121?ext=.ts"
     ]
   },
   {
@@ -970,8 +991,8 @@
     "categoria": "Esportes",
     "logo": "https://mondrian.claro.com.br/channels/inverse/fish-tv.png",
     "urls": [
-      "https://grupoa.satlabscloud.com.br/FISH_TV_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV",
-      "https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8",
+      "https://grupoa.satlabscloud.com.br/FISH_TV_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV"
     ]
   },
   {
@@ -981,7 +1002,7 @@
     "logo": "https://img.faz-o-eli.online/foodnetwork.png",
     "urls": [
       "https://eitvplay.appmembers.com.br/event53/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5e20e60ca4ef9370e4b393adc9a83668/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/03e4a52dc7f3b51930dd2c2a46f5195a/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Food%20Network%20HD%20TV/index.m3u8"
     ]
   },
@@ -1000,7 +1021,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/845dc24f643f2085e9dfe63de082842d/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/38efece9bde8b4ecd76145fad160d840/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Globo%20Rede%20Amaz%C3%B4nica%20Manaus%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162793.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8",
@@ -1026,7 +1047,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b99e95265778d1e1fe8a57a78f50894c/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/2b8bad34ead0d4e874de75a6d1079f2e/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Globo%20TV%20Verdes%20Mares%20Fortaleza%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/TV%20Verdes%20Mares%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162741.m3u8",
@@ -1040,7 +1061,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6fb8ecbf6ccee229dd75a65c798f19a6/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4703e89e822ec10b494a21a11631b9bd/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20Brasilia%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/154000.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8",
@@ -1053,8 +1074,8 @@
     "categoria": "TV Aberta",
     "logo": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/GLOBO%20EPTV%20HD%20CAMPINAS%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/GLOBO%20EPTV%20HD%20CAMPINAS%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83550.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83503.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83504.m3u8"
@@ -1103,7 +1124,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b15f9c3791f2d020e8c801589b21bb05/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b8769e54324ce9b7b9cfbda15d1d9809/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Globo%20TV%20Gazeta%20Vitoria%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162684.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/147408.m3u8",
@@ -1116,7 +1137,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3e8481c2cb83add69992a74d8096be82/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ea499c33d3c35b0ea5fafded35d3f89d/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162787.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83270.m3u8",
@@ -1175,9 +1196,9 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20MINAS%20UHD%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b8d31f1730be74460b0f9fdf3a1363ba/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/cc0cbfac218ce53d879244ebb644957f/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162792.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83565.m3u8",
@@ -1227,10 +1248,10 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6b4efdae2f8564ca5c924ac335684dc0/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/403a805c4b90bdde620e3c582d863352/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/GLOBO%20Nordeste%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20RECIFE%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/GLOBO%20Nordeste%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162790.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83567.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8"
@@ -1281,10 +1302,10 @@
       "https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8",
       "https://net11.sattvgo.com.br/GLOBO_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/1f6c864502da42e3a1ca872ea029a507/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/0025626c8a9c492935125895c6f30dce/error.txt?format=m3u8",
+      "https://grupoa.satlabscloud.com.br/GLOBO_RIO/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
       "https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8",
-      "https://grupoa.satlabscloud.com.br/GLOBO_RIO/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83568.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83502.m3u8"
@@ -1335,10 +1356,10 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d2bd7cf4ed9de1e9a3c5911298a40482/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/RBS%20HD%20TV/index.m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/0770e3b53774fda7682d8b4cde84139c/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g5/GLOBO%20RS%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20RS%20HD%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/RBS%20HD%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/154096.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83611.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8"
@@ -1352,7 +1373,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/8aa3c0a475bb8844bd121a349750d884/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/19f156a6f50ef01c72e10dc5516d0b32/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83510.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8",
@@ -1509,7 +1530,7 @@
       "https://live.lixe.net/hls/g3/GLOBO%20News%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsfrp5mjrb/out/v1/9fa07e663bc94e9f93c53726a558478a/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b6f614b496c775a05e506c50a835db45/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/59b4f7636a1a4900b83e29d907a3f6c9/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%20TV/index.m3u8"
     ]
@@ -1520,10 +1541,10 @@
     "categoria": "Filmes e Séries",
     "logo": "https://img.faz-o-eli.online/globonovelas.prev.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/Globoplay%20Novelas%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Globoplay%20Novelas%20HD%2B%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/Globoplay%20Novelas%20UHD%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/out/v1/cb791b7362754ba1b87d9474ccd95fa3/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/14210c41601f0e0738af0e87f5e51556/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/177a0cb3927d30c460d4b8c455bf5e8e/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Globoplay%20Novelas%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g1/Globoplay%20Novelas%20HD%20TV/index.m3u8"
     ]
@@ -1535,7 +1556,7 @@
     "logo": "https://img.faz-o-eli.online/gloob.png",
     "urls": [
       "https://live.lixe.net/hls/g3/GLOOB%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4d5e78c4a1e16952084f480861d447a8/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e33e21b4ed6f6362f81deb737b48a2b1/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/GLOOB%20HD%20TV/index.m3u8"
     ]
   },
@@ -1557,7 +1578,7 @@
       "https://live.lixe.net/hls/g3/GNT%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/GNT%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/h9c8z9m1dq/out/v1/9b1b1aa15b4f471ea19674290554499e/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/529edc88ba6902466c53232d6c104641/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/db6b857c3d2c553325c9505b7fdfa8fa/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8"
     ]
   },
@@ -1586,7 +1607,7 @@
     "categoria": "Filmes e Séries",
     "logo": "https://img.faz-o-eli.online/hbo.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a2b4ffbf2fd19531996f36252a92f67d/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/659520c3770db38fb906d54bd96137dc/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20DUB.%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8"
@@ -1601,7 +1622,7 @@
       "https://live.lixe.net/hls/g3/HBO%20FAMILY%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%2B%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event90/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f3a89c1aa38ef23e654cb3ac9e0ac0fb/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/df453d99ec3c1e175d75dfeed9d7be00/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
@@ -1615,7 +1636,7 @@
       "https://live.lixe.net/hls/g3/HBO%20MUNDI%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%2B%20TV/index.m3u8",
       "https://cdn-rs1.satlabscloud.com.br/HBO_MUNDI_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/55b8ba37306719c7dc3cf57bbdfb5228/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/39dd6d57bedab262773100571183a2d5/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8"
     ]
   },
@@ -1627,7 +1648,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%2B%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/HBO_PLUS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4e861a11ed7eaf3e0a3d46fc17c2c9c3/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/31d5229101cba1ac2ae98c2b70fb6fef/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%20TV/index.m3u8"
     ]
@@ -1641,7 +1662,7 @@
       "https://live.lixe.net/hls/g3/HBO%20POP%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20POP%20HD%2B%20TV/index.m3u8",
       "https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6894287d090a99c1892789a931ca8ca9/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/194d27a54b814bbdcfd2a99c29488439/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8"
     ]
   },
@@ -1653,10 +1674,10 @@
     "urls": [
       "https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%2B%20TV/index.m3u8",
-      "https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
       "https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8",
-      "https://grupoa.satlabscloud.com.br/HBO_SIGNATURE/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV"
+      "https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+      "https://grupoa.satlabscloud.com.br/HBO_SIGNATURE/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV",
+      "https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8"
     ]
   },
   {
@@ -1680,7 +1701,7 @@
       "https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8",
       "https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/144eb93e65bc57a72bfe8f8773eaca57/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/43fe93f01f8bf99800aff556a1c432f7/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g2/HBO%202%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8"
     ]
@@ -1692,9 +1713,9 @@
     "logo": "https://img.faz-o-eli.online/hgtv.png",
     "urls": [
       "https://live.lixe.net/hls/g3/HGTV%20UHD%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9156e276121834109605d638947b9b4d/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/HGTV%20TV/index.m3u8",
-      "https://grupoa.satlabscloud.com.br/HGTV_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/1efe4c2d6baa7883cc5c5be8ed5d7ba5/error.txt?format=m3u8",
+      "https://grupoa.satlabscloud.com.br/HGTV_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+      "https://live.lixe.net/hls/g3/HGTV%20TV/index.m3u8"
     ]
   },
   {
@@ -1705,7 +1726,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/8201c9d5aac392826e440847dcb7f74e/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4055be54e69909b1758db741ddec081c/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/HISTORY_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV"
     ]
@@ -1718,7 +1739,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/H2%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ff826214cdb102b91bfd4d05285f88d5/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d32c2c261ba198074a54f1bce765d378/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/H2%20HD%20TV/index.m3u8"
     ]
   },
@@ -1747,8 +1768,8 @@
     "logo": "https://www.tvlogo.org/brazil/jovem-pan-news-br.png",
     "urls": [
       "https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8",
-      "https://live.lixe.net/hls/g3/Jovem%20Pan%20News%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g5/Jovem%20Pan%20News%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g5/Jovem%20Pan%20News%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/Jovem%20Pan%20News%20TV/index.m3u8"
     ]
   },
   {
@@ -1784,8 +1805,8 @@
     "categoria": "Filmes e Séries",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgSpdXfXMnvjc83HGXzceyxQxaH7P3ZSaJXZBQdhW8GcsEjkS7MEPDdGU&s=10",
     "urls": [
-      "https://live.lixe.net/hls/g1/LIFE%20TIME%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/LIFE%20TIME%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/LIFE%20TIME%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g1/LIFE%20TIME%20TV/index.m3u8"
     ]
   },
   {
@@ -1821,7 +1842,7 @@
     "categoria": "Filmes e Séries",
     "logo": "http://www.fontedecanais.gs/logos/canais/max.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b598651ce19c13c1bfab936e0d0f4375/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/32107f431b6d761e53899da6b0a7e671/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20MAX%202%20HD%20TV/index.m3u8"
     ]
   },
@@ -1831,7 +1852,7 @@
     "categoria": "Filmes e Séries",
     "logo": "https://img.faz-o-eli.online/max.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9894c1acb204832fbd9ed36e5e90043c/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4656eb806c60a8493d522b3439e792de/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20MAX%203%20HD%20TV/index.m3u8"
     ]
   },
@@ -1861,10 +1882,13 @@
     "urls": [
       "https://live.lixe.net/hls/g3/MEGAPIX%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/MEGAPIX%20HD%2B%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/122?ext=.ts",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/21ilsertww/out/v1/124c84cbafc745b6b2c47fc9be606727/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/46a861fdb9b07c9371c33fcecec9384e/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/c0c1d56fa13193a3a8ccdb081282768c/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g5/MEGAPIX%20UHD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/123?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/124?ext=.ts"
     ]
   },
   {
@@ -1885,7 +1909,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/MULTISHOW%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6203001ecd28f49bc8ab56658d19ef03/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/360fc26861c3beb85016a155a2c82a6f/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g2/MULTISHOW%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/MULTISHOW%20HD%20TV/index.m3u8"
     ]
@@ -1950,8 +1974,8 @@
     "categoria": "Variedades",
     "logo": "https://vipcanais.net/images/paramountplus.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g1/Paramount%2B%204%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g1/Paramount%2B%204%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8"
     ]
   },
   {
@@ -1969,7 +1993,7 @@
     "categoria": "Esportes",
     "logo": "https://www.fontedecanais.gs/logos/canais/paramountplus.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/180ebfb58dd58d2c06965974b32104d3/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/c6eddcc6cad203163287e157838919d5/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Paramount%2B%202%20TV/index.m3u8"
     ]
   },
@@ -2018,7 +2042,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/PREMIERE%202%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%202%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a3e327efed66148ce47a7e23acea4c3a/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/2506fc74cfe80f36ebe7c49269500a81/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%202%20HD%20TV/index.m3u8"
     ]
   },
@@ -2031,7 +2055,7 @@
       "https://live.lixe.net/hls/g3/PREMIERE%203%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9356680ae75dfa8026469f8e934ccb3b/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/54b970d1745f659dda5a6e82c028e291/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%203%20HD%20TV/index.m3u8"
     ]
   },
@@ -2044,7 +2068,7 @@
       "https://live.lixe.net/hls/g3/PREMIERE%204%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/7d4ed109b92b6d1f3cb73bd7143369df/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ffe7e2bb6c17f5d59c87728fd3afbd2a/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%20TV/index.m3u8"
     ]
   },
@@ -2057,7 +2081,7 @@
       "https://live.lixe.net/hls/g3/PREMIERE%205%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%205%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/8319cd34ade6ce1cafc13eabd90618e9/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/bddab93c768cd2deba126abb0dbf35e1/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%205%20HD%20TV/index.m3u8"
     ]
   },
@@ -2102,7 +2126,7 @@
       "https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/044eec8644d6c55edc28959c788e5edf/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d0ee7616def78ce2a005d49ba770006e/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%20TV/index.m3u8"
     ]
   },
@@ -2140,7 +2164,7 @@
     "logo": "https://mondrian.claro.com.br/channels/inverse/record-tv.png",
     "urls": [
       "https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9b9a837eb29b805c8a30787f61f938c4/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6b4da7a645ef36fd9bc66bd3bc24bd79/error.txt?format=m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/147655.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/147667.m3u8"
     ]
@@ -2223,7 +2247,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/record.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a266363c3302ad1acb97aaad5a484d25/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/1fe251991d8c8e37d2b14f9bae462212/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TV%20Record%20Minas%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/RECORD%20BH%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/147652.m3u8",
@@ -2239,7 +2263,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Record%20News%20HD%2B%20TV/index.m3u8",
       "https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/37d82e6e303b00d713e48db3b4b47316/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/269301b355314a6e99a27421873a3a9e/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g1/Record%20News%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Record%20News%20HD%20TV/index.m3u8"
     ]
@@ -2262,7 +2286,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/record.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/da5f1fd8a41ab11e2dd685a46b7580b9/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/93063e332f02f08eda772126bee7f931/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Record%20TV%20RIO%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162969.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8",
@@ -2292,7 +2316,7 @@
       "https://live.lixe.net/hls/g3/Record%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Record%20HD%2B%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/76084fd0a51c38be1f3b22393615cbc4/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/15c46cab2489f784bfb0c337cdc84227/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g6/Record%20TV%20SP%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Record%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Record%20TV%20SP%20TV/index.m3u8",
@@ -2340,9 +2364,9 @@
     "categoria": "TV Aberta",
     "logo": "https://i.imgur.com/TXJKwzZ.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g2/Rede%20Brasil%20HD%20TV/index.m3u8",
-      "https://grupoa.satlabscloud.com.br/REDE_BRASIL_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV"
+      "https://grupoa.satlabscloud.com.br/REDE_BRASIL_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV",
+      "https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8"
     ]
   },
   {
@@ -2389,7 +2413,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Rede%20Vida%20HD%2B%20TV/index.m3u8",
       "http://186.219.52.187/rede_vida/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a42fb3037ee6d78baa619144168fbe26/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/11f6e3f726f12d24f8c6c526980bdaf7/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Rede%20Vida%20HD%20TV/index.m3u8"
     ]
   },
@@ -2401,7 +2425,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Rede%20TV!%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Rede%20TV!%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4b83039b6134bb44b4b56c6ec53a9084/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/c094dade8abe44418a9dba47032f2ee6/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8"
     ]
   },
@@ -2441,8 +2465,8 @@
     "categoria": "Variedades",
     "logo": "https://mondrian.claro.com.br/channels/inverse/sabor-e-arte.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/Sabor%20%26%20Arte%20TV/index.m3u8",
       "https://live.lixe.net/hls/g5/Sabor%20%26%20Arte%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/Sabor%20%26%20Arte%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/SABOR_E_ARTE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
   },
@@ -2489,9 +2513,9 @@
       "https://sbtnews.maissbt.com/3.m3u8",
       "https://sbtnews.maissbt.com/index.m3u8",
       "https://live.lixe.net/hls/g3/SBT%20NEWS%20HD%20TV/index.m3u8",
+      "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
       "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-      "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-      "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8"
+      "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8"
     ]
   },
   {
@@ -2528,9 +2552,9 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/sbt.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/146835c9fcdf5eaaf2ad794c253b3216/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/df6a27409609e28d34be1680bfca9d70/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g5/SBT%20RJ%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83517.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/165438.m3u8"
@@ -2576,7 +2600,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/SBT%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/SBT%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/8fcb9a07d80b619f11ade5c36d1b71db/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/efa9481b756344087df4e5028de55a2c/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/SBT%20HD%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/140653.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/151040.m3u8",
@@ -2598,8 +2622,8 @@
     "categoria": "TV Aberta",
     "logo": "http://jaetv.live/uploads/logo_69ff8002171452.19958932.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/TV%20Alterosa%20Varginha%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/TV%20ALTEROSA%20INTERIOR%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/TV%20Alterosa%20Varginha%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/142101.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/283909.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83495.m3u8"
@@ -2652,8 +2676,11 @@
     "logo": "https://img.faz-o-eli.online/sonychannel.png",
     "urls": [
       "https://live.lixe.net/hls/g3/SONY%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b0e813254dc301f98dafcb841a770374/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/SONY%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/125?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/03670d3d968d23a4d35efb5a3cfe9b81/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/SONY%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/126?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/127?ext=.ts"
     ]
   },
   {
@@ -2673,8 +2700,11 @@
     "urls": [
       "https://live.lixe.net/hls/g3/SPACE%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/SPACE%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/19b2e8654a96dd305090055cd61e8f6f/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/128?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6baeca34f2c9e6677b7d06b142dcf0ce/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/129?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/130?ext=.ts"
     ]
   },
   {
@@ -2746,10 +2776,10 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/SporTV%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/SporTV%204K%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/SporTV%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5929f71092daa26100b0b98cf9ec1a29/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e41a2f6efc471c6d483d6b6b187ddd0a/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8"
     ]
   },
@@ -2762,7 +2792,7 @@
       "https://live.lixe.net/hls/g3/SporTV2%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/SporTV2%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e8963655f0951475e19adcaea6fb499e/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a38f5f2bc7d3f2ee6085ce23f11414bf/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/SporTV2%20HD%20TV/index.m3u8"
     ]
   },
@@ -2775,7 +2805,7 @@
       "https://live.lixe.net/hls/g3/SporTV3%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/SporTV3%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/123175c4be83c1397e97efbb422850b2/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e48b3ba7fd689b34d7103db3c5edbc6b/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/SporTV3%20TV/index.m3u8"
     ]
   },
@@ -2785,7 +2815,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportynet.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5d090d310941f0680bf714769c507db9/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/09b46fc643ef17c8316b6e19ff9386ac/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Sportynet%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Sportynet%20TV/index.m3u8",
       "https://live.lixe.net/hls/g6/Sportynet%20TV/index.m3u8"
@@ -2797,8 +2827,11 @@
     "categoria": "Filmes e Séries",
     "logo": "https://img.faz-o-eli.online/studiouniversal.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3b12f062f0a9da3a2b518eee5e1e31fa/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/131?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/c2016fcf3e0a9ca5c1a530ba7d736508/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/132?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/133?ext=.ts"
     ]
   },
   {
@@ -2807,9 +2840,12 @@
     "categoria": "Filmes e Séries",
     "logo": "https://img.faz-o-eli.online/tcm.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e86e27ff86523550a540ba090cf0920b/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/134?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ed23bb2fe7c1782de720db09e1b71020/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/TCM%20TV/index.m3u8",
       "https://live.lixe.net/hls/g1/TCM%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/TCM%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/135?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/136?ext=.ts"
     ]
   },
   {
@@ -2820,9 +2856,12 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Telecine%20Action%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/eac08ad20ee4cb61d73dcdb993a113e2/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/152?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/77edf233caf4aeb4ca3417770cd23116/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g5/Telecine%20Action%20UHD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Telecine%20Action%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/153?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/154?ext=.ts"
     ]
   },
   {
@@ -2833,9 +2872,12 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Telecine%20Cult%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/8695883b63be526ac8c23ef4e1e9fe7e/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/155?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a6f7b66c3b0482d5dfd249295abf43f0/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g5/Telecine%20Cult%20UHD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/156?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/157?ext=.ts"
     ]
   },
   {
@@ -2846,8 +2888,11 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Telecine%20FUN%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/2d37c3c9e6daf4ad22e3e15782a6f0b9/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/158?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/399fc0a44532c8a9fb2441dbf44a6f16/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/159?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/160?ext=.ts"
     ]
   },
   {
@@ -2858,9 +2903,12 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20UHD%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f9d20ec0afc574bff2189df0eabcab51/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/161?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/34de3cd06950dba938c580857b55a18f/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g2/Telecine%20Pipoca%20UHD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g2/Telecine%20Pipoca%20UHD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/162?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/163?ext=.ts"
     ]
   },
   {
@@ -2871,9 +2919,12 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Telecine%20Premium%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/38f9bc79c42fb50d8402af6fa2c84aae/error.txt?format=m3u8",
+      "https://nexustvplay.bbroot.com/live/164?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f2e178420b0615e25220923020ad28d8/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g1/Telecine%20Premium%20UHD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/165?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/166?ext=.ts"
     ]
   },
   {
@@ -2884,8 +2935,11 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/546022665c043c133391deee4602ea0b/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/167?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d2b0273f4d9e2810216e3e8c0007de03/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/168?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/169?ext=.ts"
     ]
   },
   {
@@ -2903,11 +2957,11 @@
     "categoria": "Variedades",
     "logo": "https://img.faz-o-eli.online/tlc.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/70e7e51b1947d83df456d86cedf82e57/error.txt?format=m3u8",
-      "https://grupoa.satlabscloud.com.br/TLC_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://live.lixe.net/hls/g3/TLC%20HD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9952d7187f282b5cf19675ad966e81b3/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/TLC%20HD%20TV/index.m3u8",
+      "https://grupoa.satlabscloud.com.br/TLC_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
     ]
   },
   {
@@ -2918,10 +2972,13 @@
     "urls": [
       "https://live.lixe.net/hls/g3/TNT%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/140?ext=.ts",
       "https://net11.sattvgo.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6aa9096d069dcfed54f800c66afbfed5/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/227b4f0417690c1fab705904bb4331b9/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8",
-      "https://grupoa.satlabscloud.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
+      "https://grupoa.satlabscloud.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+      "https://nexustvplay.bbroot.com/live/141?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/142?ext=.ts"
     ]
   },
   {
@@ -2932,7 +2989,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%2B%20TV/index.m3u8",
       "https://eitvplay.appmembers.com.br/event157/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/24f1432e9bc0ebcc4ba6e8e773f0b855/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/592d50fd5358714dd50a25954cda05d9/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%20TV/index.m3u8"
     ]
   },
@@ -2971,8 +3028,11 @@
     "urls": [
       "https://live.lixe.net/hls/g3/TNT%20SERIES%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/741f6cc5c3298bba3cc098a01463e599/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/137?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/71699e17a00da005658863e7c678b7c2/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/138?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/139?ext=.ts"
     ]
   },
   {
@@ -3001,7 +3061,7 @@
     "categoria": "TV Aberta",
     "logo": "https://mondrian.claro.com.br/channels/inverse/tv-aparecida.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/344d7e9f524acedac5a93a6b515f196b/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/355688bf7ac02aaf06a1124e9f8e09b4/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TV%20Aparecida%20HD%20TV/index.m3u8"
     ]
   },
@@ -3095,7 +3155,7 @@
     "urls": [
       "https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8",
       "https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ac9dfc8fc16d7cd39483c5151b035a04/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/23ba814d5e04e80417aa8379e4c2d12a/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TV%20Cultura%20HD%20TV/index.m3u8",
       "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
     ]
@@ -3126,8 +3186,8 @@
     "categoria": "Variedades",
     "logo": "https://i.imgur.com/IrYR7Kp.png",
     "urls": [
-      "https://live.lixe.net/hls/g6/TV%20EVANGELIZAR%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/TV%20EVANGELIZAR%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/TV%20EVANGELIZAR%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g6/TV%20EVANGELIZAR%20TV/index.m3u8"
     ]
   },
   {
@@ -3138,8 +3198,8 @@
     "urls": [
       "https://video08.logicahost.com.br/tvc21/tvc21/chunklist_w930922724.m3u8",
       "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8",
-      "https://live.lixe.net/hls/g6/Gazeta%20HD%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g6/Gazeta%20HD%20TV/index.m3u8"
     ]
   },
   {
@@ -3148,9 +3208,9 @@
     "categoria": "TV Aberta",
     "logo": "https://mondrian.claro.com.br/channels/inverse/tv-justica.png",
     "urls": [
+      "https://live.lixe.net/hls/g3/TV%20Justica%20TV/index.m3u8",
       "https://live.lixe.net/hls/g5/TV%20Justica%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/TV_JUSTICA/index.m3u8?token=TLGacFXd0gIXIuo2u8Zj7f4FE5J2vtgf",
-      "https://live.lixe.net/hls/g3/TV%20Justica%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/183762.m3u8"
     ]
   },
@@ -3160,8 +3220,8 @@
     "categoria": "Variedades",
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/novo-tempo-br.png",
     "urls": [
-      "https://eitvplay.appmembers.com.br/event74/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://live.lixe.net/hls/g3/Novo%20Tempo%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Novo%20Tempo%20TV/index.m3u8",
+      "https://eitvplay.appmembers.com.br/event74/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ"
     ]
   },
   {
@@ -3171,9 +3231,9 @@
     "logo": "https://img.faz-o-eli.online/tvpaieterno.png",
     "urls": [
       "https://eitvplay.appmembers.com.br/event142/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/2b7b45af650994f4fdcbf3006d917661/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/TV%20Pai%20Eterno%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g5/TV%20Pai%20Eterno%20TV/index.m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/335e42829d0ba9ade80195462f43dcb7/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g5/TV%20Pai%20Eterno%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/TV%20Pai%20Eterno%20TV/index.m3u8"
     ]
   },
   {
@@ -3192,8 +3252,8 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png",
     "urls": [
       "https://eitvplay.appmembers.com.br/event11/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-      "https://live.lixe.net/hls/g3/TV%20Senado%20TV/index.m3u8",
       "https://live.lixe.net/hls/g6/TV%20Senado%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g3/TV%20Senado%20TV/index.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/149353.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/195183.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/147738.m3u8"
@@ -3279,8 +3339,11 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Universal%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Universal%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/73eae84ef445f459fc306126d551e38c/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/Universal%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/146?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/54dfed00d8553ab34b6edf5eb7a9a437/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/Universal%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/147?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/148?ext=.ts"
     ]
   },
   {
@@ -3289,7 +3352,10 @@
     "categoria": "Filmes e Séries",
     "logo": "https://mondrian.claro.com.br/channels/inverse/usa.png",
     "urls": [
-      "https://live.lixe.net/hls/g3/USA%20Network%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/143?ext=.ts",
+      "https://live.lixe.net/hls/g3/USA%20Network%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/144?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/145?ext=.ts"
     ]
   },
   {
@@ -3300,8 +3366,11 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Warner%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Warner%20HD%2B%20TV/index.m3u8",
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/97c2088b5c45fa22b290eccf279aac65/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/Warner%20HD%20TV/index.m3u8"
+      "https://nexustvplay.bbroot.com/live/149?ext=.ts",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4a363ab7a1eeb72b355ff96b748bfafe/error.txt?format=m3u8",
+      "https://live.lixe.net/hls/g3/Warner%20HD%20TV/index.m3u8",
+      "https://nexustvplay.bbroot.com/live/150?ext=.ts",
+      "https://nexustvplay.bbroot.com/live/151?ext=.ts"
     ]
   },
   {
@@ -3310,8 +3379,8 @@
     "categoria": "Esportes",
     "logo": "https://mondrian.claro.com.br/channels/inverse/woohoo.png",
     "urls": [
-      "https://live.lixe.net/hls/g4/Woohoo%20TV/index.m3u8",
-      "https://live.lixe.net/hls/g3/Woohoo%20TV/index.m3u8"
+      "https://live.lixe.net/hls/g3/Woohoo%20TV/index.m3u8",
+      "https://live.lixe.net/hls/g4/Woohoo%20TV/index.m3u8"
     ]
   },
   {
@@ -3320,7 +3389,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/xsports.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/08472dd88ad9f26620116acacdab4b15/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/137fd2968c7a1f71bf0a27ebebe2a156/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g2/VIVO%209%20TV/index.m3u8"
     ]
   },
@@ -3330,7 +3399,7 @@
     "categoria": "24 Horas",
     "logo": "https://img.faz-o-eli.online/24h.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/1b0bc79387af5d2b1afde7986cd21c87/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/02563726e673fc505a09cf56f9069ee1/error.txt?format=m3u8"
     ]
   },
   {
@@ -3339,7 +3408,7 @@
     "categoria": "24 Horas",
     "logo": "https://img.faz-o-eli.online/24h.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9d8e29719277811a2b1f925e819abb50/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6b74e7e8b408d641518c30a7d45ec9d8/error.txt?format=m3u8"
     ]
   },
   {
@@ -3348,7 +3417,7 @@
     "categoria": "24 Horas",
     "logo": "https://img.faz-o-eli.online/24h.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b6b6112cb2ce3da7e00b401b2e0bdf87/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b2ee5d0c7ca7d351b2166f57b67daa82/error.txt?format=m3u8"
     ]
   },
   {
@@ -3357,7 +3426,7 @@
     "categoria": "24 Horas",
     "logo": "https://img.faz-o-eli.online/24h.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3d7db35ff3673c1af5953461fb439037/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/31ed5d295f313228b8ad55bc480f55b9/error.txt?format=m3u8"
     ]
   },
   {
@@ -3366,7 +3435,7 @@
     "categoria": "24 Horas",
     "logo": "https://img.faz-o-eli.online/24h.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/978dba775d8d8f9313cf098bfc393a38/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b080983aa3da6d24dd33f1fc65e5e527/error.txt?format=m3u8"
     ]
   },
   {
@@ -3375,7 +3444,7 @@
     "categoria": "24 Horas",
     "logo": "https://img.faz-o-eli.online/24h.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4b7024c1dfddbaa07358bd88d72652c1/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f9ec0bbbbe406417ac3472d06e976bee/error.txt?format=m3u8"
     ]
   },
   {
@@ -3384,7 +3453,7 @@
     "categoria": "PPV",
     "logo": "https://img.faz-o-eli.online/afazenda2.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a0a8c9be705390c944e02dc7301b714e/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/706b6da124ef3a191d0ec46836024cfd/error.txt?format=m3u8"
     ]
   },
   {
@@ -3393,7 +3462,7 @@
     "categoria": "PPV",
     "logo": "https://img.faz-o-eli.online/afazenda2.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/4c2a83446dc7a73cf09ada3d4b5cda14/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d9609b1fb271e4032d0dbb184e286b29/error.txt?format=m3u8"
     ]
   },
   {
@@ -3411,7 +3480,7 @@
     "categoria": "PPV",
     "logo": "https://img.faz-o-eli.online/afazenda2.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3b43c5243c757d2bf572ed9df07836d2/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/32358e647c72c92b0fd419d093c4e6da/error.txt?format=m3u8"
     ]
   },
   {
@@ -3420,7 +3489,7 @@
     "categoria": "PPV",
     "logo": "https://img.faz-o-eli.online/afazenda2.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/72722064b519d04c49632cd7c742d713/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/68db8a4b6c4d4c5475dddc3c40069aec/error.txt?format=m3u8"
     ]
   },
   {
@@ -3429,7 +3498,7 @@
     "categoria": "Esportes",
     "logo": "https://mondrian.claro.com.br/channels/inverse/ge-tv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/1a0d460daabaf506f29d455b55acac68/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/78c696a9ef87377a6af3592810cbb8f8/error.txt?format=m3u8"
     ]
   },
   {
@@ -3438,7 +3507,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/globosp.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/ee2b264a35b125de28398b53722d6d78/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/d0a2bf657508363d255cdf8f05738fa2/error.txt?format=m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/147726.m3u8"
     ]
   },
@@ -3448,7 +3517,7 @@
     "categoria": "Filmes e Séries",
     "logo": "http://www.fontedecanais.gs/logos/canais/max.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/45a603833d92c47a3a2427baccc3f78a/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/609e468eab2b557587782265e6ba1183/error.txt?format=m3u8"
     ]
   },
   {
@@ -3457,7 +3526,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/pt_abola.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6cccf57d1bce8887dce7f2c8031ba2b8/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/a3d4aeb2d1c47f239f073d9911189586/error.txt?format=m3u8"
     ]
   },
   {
@@ -3466,7 +3535,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/pt_benficatv.prev.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3a793ecab73aa9913f16a46a09c65d38/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5b25bb5675652e8425bab5b96089a133/error.txt?format=m3u8"
     ]
   },
   {
@@ -3475,7 +3544,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/pt_canal11.prev.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/463f48e4fc6b3283bbe483e2abf438db/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/8404575edb676de5dd94f90386da9756/error.txt?format=m3u8"
     ]
   },
   {
@@ -3484,7 +3553,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/pt_eleven1.prev.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/54774366f4196bb983b69d599f36fc98/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/0fe2bbb767008ad0497d66353347addf/error.txt?format=m3u8"
     ]
   },
   {
@@ -3493,7 +3562,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/pt_eleven2.prev.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f9be736cfae85512e03a8e79058519cd/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/c4ba1798b4de61a32956a40dabff9305/error.txt?format=m3u8"
     ]
   },
   {
@@ -3502,7 +3571,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/pt_eleven3.prev.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/cc4cde3c722dc39f3c61983275dc733b/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5a84e7662993109f330d69aac4f16fee/error.txt?format=m3u8"
     ]
   },
   {
@@ -3511,7 +3580,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3786fa3a34ce661030d7ad1c4cd78074/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6d77908307f3844e2133926bfbcf0d74/error.txt?format=m3u8"
     ]
   },
   {
@@ -3520,7 +3589,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/93989b44533619c85b7827dc2a9ad44b/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/871c476bd4a6a9e968fdf7984a49a31e/error.txt?format=m3u8"
     ]
   },
   {
@@ -3529,7 +3598,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e85908386331f19fa2e090d9d3a732b6/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/76cdc8a765e3135f79e19abb61757a99/error.txt?format=m3u8"
     ]
   },
   {
@@ -3538,7 +3607,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/0c521fa4416e96268b778aee4869c695/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/762353879723331851574957e1f6b022/error.txt?format=m3u8"
     ]
   },
   {
@@ -3547,7 +3616,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/f7f8449ec8ffa9e34ee425d4bf82ef06/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b5fcc22c13390c8f9b6fcd25361d5493/error.txt?format=m3u8"
     ]
   },
   {
@@ -3556,7 +3625,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3ca1089a0c6fa7f09c26bcd263801442/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/6c2f03bd26135d4de5462f5d1a07b111/error.txt?format=m3u8"
     ]
   },
   {
@@ -3565,7 +3634,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/15cb28054019be424d86e5c9a3ecc788/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/96b35326110af2e510cfd1c9fa2fe901/error.txt?format=m3u8"
     ]
   },
   {
@@ -3574,7 +3643,7 @@
     "categoria": "TV Aberta",
     "logo": "https://img.faz-o-eli.online/record.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/876ff1292234c22f85ff9e903c4d421b/error.txt?format=m3u8",
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/27cec118326a80503c3def31e0d9f1b9/error.txt?format=m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162766.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162767.m3u8"
@@ -3586,7 +3655,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportynet.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/20238f515033bfa4c477d644d70fdc09/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/9d016741793cb2d4516cc94b7ba333ee/error.txt?format=m3u8"
     ]
   },
   {
@@ -3595,7 +3664,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/sportynet.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/e0c3ecffbbaf8d3c2384bd2cee07950a/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/b327190b43a108e0823827230996cbaa/error.txt?format=m3u8"
     ]
   },
   {
@@ -3604,7 +3673,7 @@
     "categoria": "Variedades",
     "logo": "https://img.faz-o-eli.online/mtv.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/5e21be650eb2a06f49f4c11363c0607c/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/24b3136c57912bc0780216fa0c02321a/error.txt?format=m3u8"
     ]
   },
   {
@@ -3613,7 +3682,7 @@
     "categoria": "Esportes",
     "logo": "https://redeflixapi.click/assets/channel-logos/f9487ad489e58538efaacad6.webp",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/1b77b50e43b72c9e352b8b20f2d5162b/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/3ddc7ec7828c327faea7b78aac4eb0c9/error.txt?format=m3u8"
     ]
   },
   {
@@ -4208,7 +4277,7 @@
     "categoria": "Esportes",
     "logo": "https://img.faz-o-eli.online/espn3.png",
     "urls": [
-      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/dfb3669ce80a90a18a18566aaf6c1478/error.txt?format=m3u8"
+      "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/505d414a31ce37c61d44dd78b7880711/error.txt?format=m3u8"
     ]
   },
   {
