@@ -1,462 +1,5 @@
 [
   {
-    "title": "Okura: Casos Esquecidos",
-    "year": 2024,
-    "tmdbId": 263035,
-    "tmdbTipo": "tv",
-    "imdbId": "tt33744588",
-    "thumb": "https://image.tmdb.org/t/p/w500/lpmar1IFlEkJxMwmIBSqsVZ3eHb.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/uudkHnX9WhMOfRNloThNlvlwOEz.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/68W1CyWln1nefz5WbLBFarbzZrL.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/i1RRQI9HBVezqnJKHfBlqVq1PXK.png",
-    "desc": "Um jovem investigador e um policial experiente trabalham duro em casos não solucionados e esquecidos.",
-    "genre": [
-      "Drama",
-      "Mistério",
-      "Crime"
-    ],
-    "age": "12",
-    "runtime": 45,
-    "rating": 6,
-    "popularity": 2.5,
-    "audios": [
-      "legendado"
-    ],
-    "group": "Séries | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896666.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87442.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896667.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87444.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896668.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87445.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896669.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87446.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896670.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87447.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896671.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87449.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896672.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87450.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896673.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87451.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896674.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87452.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896675.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87454.mp4"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Okusama wa Mahou Shoujo",
-    "year": 2005,
-    "tmdbId": 37577,
-    "tmdbTipo": "tv",
-    "imdbId": "tt10270808",
-    "thumb": "https://image.tmdb.org/t/p/w500/tlE9GYAw7qEJXT9KagE1JpV4iIH.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/iIdPalv9ijGnrryiDOizYyzVXga.jpg",
-    "desc": "Ureshiko Asaba, 26 anos, casada. Poucas pessoas sabem que ela é uma garota mágica chamada \"Agnes\", e ela é realmente a guardiã da cidade onde ela mora. Um dia ela conhece Sayaka Kurenai, aka \"Cruje\", outra menina mágica nomeada pelo reino mágico como sucessor legítimo de sua posição, mas Agnes reluta em deixá-la assumir porque ela sabe que Cruje tem ordens para apagar todo o lugar, incluindo Seus habitantes humanos com o propósito de criar um novo. Para complicar as coisas, Ureshiko deve lidar com a crescente distância entre ela e seu marido, Tamotsu, seus sentimentos de crescente para Tatsumi Kagura, um jovem que agora está vivendo como inquilino em sua casa, eo fato de que no momento em que ela beija Um humano comum, ela perderia seus poderes para sempre.",
-    "genre": [
-      "Animação",
-      "Comédia",
-      "Sci-Fi & Fantasy"
-    ],
-    "runtime": 25,
-    "rating": 7.4,
-    "popularity": 4.3,
-    "audios": [
-      "legendado"
-    ],
-    "group": "Séries | Animação",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/5.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/6.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/7.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/8.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/9.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/10.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 11,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/11.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 12,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/12.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 13,
-            "url": "https://nsrv.classotaku.app/file/classgg/4030/13.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Old Fashion Cupcake",
-    "year": 2022,
-    "tmdbId": 203990,
-    "tmdbTipo": "tv",
-    "imdbId": "tt21054980",
-    "thumb": "https://image.tmdb.org/t/p/w500/14Zv44QlQm4Ln210lS6Qja2yZPI.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/q9WmffEHcTB1c9rk4A4yjEyP5yP.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/z349ylgfh7lEj1KWT3yiDRUxTxp.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/v05Rb6dcii6X5thNeTwGUSBX4HQ.png",
-    "desc": "Nozue (Kouhei Takeda) é um funcionário de escritório de 39 anos que acredita que a carreira e vida são entediantes e estão estagnadas. Embora o subordinado dele de 29 anos, Togawa (Tatsunari Kimura), seja frio e distante no início, ele mantém em segredo o respeito e os sentimentos que tem por Nozue. Quando o destino os reúne em uma lanchonete, o relacionamento deles vai aos poucos mudando. À medida que passam mais tempo juntos, Nozue se vê atraído pela inesperada bondade e charme de Togawa, e a faísca de algo mais começa a se acender entre eles. Agora, eles têm a oportunidade de fazerem essa conexão recém-descoberta dar certo. E Nazoe finalmente tem a chance de dar um novo rumo à sua vida. Este drama japonês BL de 2022 foi baseado no mangá “Old-Fashioned Cupcake”, de Sagan Sagan, e dirigido por Ayaka Kato.",
-    "genre": [
-      "Drama"
-    ],
-    "runtime": 26,
-    "rating": 7.5,
-    "popularity": 2.1,
-    "audios": [
-      "legendado"
-    ],
-    "group": "Séries | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896661.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87456.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896662.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87457.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896663.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87458.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896664.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87459.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896665.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87461.mp4"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Olhar Indiscreto",
-    "year": 2023,
-    "tmdbId": 135814,
-    "tmdbTipo": "tv",
-    "imdbId": "tt15525658",
-    "thumb": "https://image.tmdb.org/t/p/w500/mA0Qx70TI7mubGkUx8ekrYfZFnz.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9Er52vtNYd5Mhwk81IdPQoCZxgV.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/ux6jlAQJOXqxnJnvWpelEXBCcVJ.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/vE1yimtysMOhGRaYy2vvtXgkgr1.png",
-    "desc": "Uma talentosa hacker adepta ao voyeurismo se envolve em uma perigosa investigação depois que a vizinha prostituta viaja no fim de semana.",
-    "genre": [
-      "Drama",
-      "Mistério"
-    ],
-    "age": "18",
-    "runtime": 38,
-    "rating": 6.6,
-    "popularity": 3.7,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Séries | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855316.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149841.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302076.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/1.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855317.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149842.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302077.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/2.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855318.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149843.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302078.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/3.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855319.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149844.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302079.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/4.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855320.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149845.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302080.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/5.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 6,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855321.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149846.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302081.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/6.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 7,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855322.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149847.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302082.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/7.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 8,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855323.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149848.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302083.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/8.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 9,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855324.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149849.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302084.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/9.mp4"
-            ]
-          },
-          {
-            "season": 1,
-            "episode": 10,
-            "url": "http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855325.mp4",
-            "mirrors": [
-              "http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/149850.mp4",
-              "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/302085.mp4",
-              "https://nixplay.lat/series/saimo-vods/221097/135814/1/10.mp4"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Olhar de Mulher",
-    "year": 1997,
-    "tmdbId": 8953,
-    "tmdbTipo": "tv",
-    "imdbId": "tt0145621",
-    "thumb": "https://image.tmdb.org/t/p/w500/aOqmIfovFtLyJY7iKiWwFAvLpcL.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/hU67esWGcBbsSiHdYRMpeYXRQJz.jpg",
-    "desc": "Maria Inês, uma mulher de meia idade, é encarregada de cuidar do seu marido Ignácio San Milán e dos seus três filhos, Adriana, André e Mónica. Só que ao contrário das outras mulheres, ela não é feliz ao ser a mulher da casa, pois quer alcançar os objetivos e metas que abandonou há muito tempo ou ainda não os fez, mas evita contar isso à família San Milán para evitar problemas.",
-    "genre": [
-      "Drama"
-    ],
-    "rating": 7.4,
-    "popularity": 10.5,
-    "audios": [
-      "dublado"
-    ],
-    "group": "Séries | Drama",
-    "seasons": [
-      {
-        "season": 1,
-        "episodes": [
-          {
-            "season": 1,
-            "episode": 1,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/8953/1/1.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 2,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/8953/1/2.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 3,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/8953/1/3.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 4,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/8953/1/4.mp4"
-          },
-          {
-            "season": 1,
-            "episode": 5,
-            "url": "https://nixplay.lat/series/saimo-vods/221097/8953/1/5.mp4"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "title": "Olhe nos Meus Olhos",
     "year": 2024,
     "tmdbId": 218538,
@@ -32177,7 +31720,14 @@
   {
     "title": "Only Murders in the Building",
     "year": 2021,
+    "tmdbId": 107113,
+    "tmdbTipo": "tv",
+    "imdbId": "tt11691774",
     "thumb": "https://image.tmdb.org/t/p/w500/cpwpCgSadr6BFSyY7PGs74PbiV9.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/sMPGLb2cjsE7K4T0h4Vsiv93V5J.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/13bQLSTb8R7aQPav9dnTUxg8fv9.png",
+    "desc": "Três desconhecidos que compartilham uma obsessão por crimes e de repente, se veem envolvidos em um quando investigam a misteriosa morte de um vizinho no prédio em que moram em Nova York.",
     "genre": [
       "Comédia",
       "Mistério",
@@ -32185,7 +31735,7 @@
     ],
     "age": "16",
     "rating": 8.4,
-    "popularity": 174,
+    "popularity": 52.1,
     "audios": [
       "dublado"
     ],
@@ -33818,21 +33368,11 @@
   },
   {
     "title": "Operação Alto Mar: Estados Unidos",
-    "year": 2024,
-    "tmdbId": 258983,
-    "tmdbTipo": "tv",
-    "imdbId": "tt33484556",
-    "thumb": "https://image.tmdb.org/t/p/w500/itaAUyaTuoCMv47Q4x31mAjj5CD.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/qcf6pplsXnwc2hfJ0QaFD4t9PYL.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/sKSMLJs4t7n7VMOQGORhqyy6OO9.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/a6Yjr9gmiO0UxqK43XG7UAMCPrG.png",
-    "desc": "O Departamento de Segurança Nacional e a Alfândega e Proteção de Fronteiras dos EUA investigam contrabando nos principais portos e hidrovias do país.",
+    "thumb": "https://image.tmdb.org/t/p/w500/qQcc0NlfAlZ7eLVUS14KI2ZzqlN.jpg",
     "genre": [
       "Reality",
       "Documentário"
     ],
-    "rating": 8,
-    "popularity": 0.4,
     "audios": [
       "dublado"
     ],
@@ -37987,21 +37527,11 @@
   },
   {
     "title": "Operação Infiltrados",
-    "year": 2024,
-    "tmdbId": 275437,
-    "tmdbTipo": "tv",
-    "imdbId": "tt36934625",
-    "thumb": "https://image.tmdb.org/t/p/w500/q8Y2B7O8vkS1WZAfMDhyVUV6E9B.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/771HZol17CrYmIgCLuVLyio5Oj0.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/lb9JBjYJSGFzuHWeSgkz301nE3S.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/6nVDz3WhPfB6QHkCLZLoYqcebgs.png",
-    "desc": "Policiais disfarçados e o CIS trabalham juntos para prender traficantes ativos em diversas cidades dos EUA.",
+    "thumb": "https://image.tmdb.org/t/p/w500/zCkWsKluEfBKFdgNEgqC62cwSsL.jpg",
     "genre": [
       "Documentário",
       "Crime"
     ],
-    "rating": 7,
-    "popularity": 0.5,
     "audios": [
       "dublado"
     ],
@@ -39201,20 +38731,10 @@
   },
   {
     "title": "Operação Transplante",
-    "year": 2025,
-    "tmdbId": 287447,
-    "tmdbTipo": "tv",
-    "imdbId": "tt36334618",
-    "thumb": "https://image.tmdb.org/t/p/w500/9g7LOUoHj6aekP2JP9Jap8zskOy.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/dJPgMxOP56DBU9wEZDSzJc8P3Za.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/zoEfTFHnjFSpY4WiY1OhSpVtwUt.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/24qxye3BWIBymyJFquXgZiZQ4tQ.png",
-    "desc": "Esta série documenta com exclusividade a jornada de equipes médicas e pacientes envolvidos com transplantes de órgãos em São Paulo. Da captação até a alta hospitalar, os episódios revelam desafios intensos e a corrida pela vida.",
+    "thumb": "https://image.tmdb.org/t/p/w500/cPGbVgQviQkQyOG8ljcGoL57Cbt.jpg",
     "genre": [
       "Documentário"
     ],
-    "age": "12",
-    "popularity": 3,
     "audios": [
       "dublado"
     ],
@@ -48739,25 +48259,14 @@
   {
     "title": "Os Altruístas",
     "year": 2026,
-    "tmdbId": 308007,
-    "tmdbTipo": "tv",
-    "imdbId": "tt36786185",
     "thumb": "https://image.tmdb.org/t/p/w500/enOhB2zy0o0P7Vn4WhK8NRsjA8J.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/zfekt5xnjl4TPOW1IVZVp3dPFNn.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/atzzmC0r9aXHPgFlSZPJxj9qnri.png",
-    "desc": "Jovens, idealistas e, de repente, bilionários. Este casal tentou fazer boas ações, mas só despertou o pior um no outro. Uma história de amor tóxico inspirada em uma fraude real.",
-    "genre": [
-      "Crime",
-      "Drama"
-    ],
     "age": "14",
-    "rating": 6.6,
+    "rating": 6.3,
     "popularity": 16,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Crime",
+    "group": "Séries",
     "seasons": [
       {
         "season": 1,
@@ -115497,21 +115006,11 @@
   },
   {
     "title": "Ossans Love",
-    "year": 2021,
-    "tmdbId": 128351,
-    "tmdbTipo": "tv",
-    "imdbId": "tt15094728",
-    "thumb": "https://image.tmdb.org/t/p/w500/jltYSCMBX6kA2eRsLbVIyBgMr1S.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/5U2iNwHAieNaM8Tz62sp6b6X0bp.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/4d3vr6aLLHmSCJAsblDvL47Du3k.jpg",
-    "desc": "Tin Yat Hung, um homem solteiro, não teve sucesso em arrumar uma namorada. Um dia, ele descobre que seu chefe, KK, secretamente coleta fotos dele e logo descobre que KK está apaixonado por ele. Incomodado com a confissão ousada de KK e suas buscas românticas, Tin Yat Hung busca o conselho de seus amigos e descobre que seu colega de trabalho, Siu Muk, também está apaixonado por ele. Pego em um triângulo amoroso, Yat Hung navega por seus sentimentos por seus dois interesses amorosos.",
+    "thumb": "https://image.tmdb.org/t/p/w500/c5RC0Iv3NLJmvsZmwNdJPOW5HIg.jpg",
     "genre": [
       "Comédia",
       "Drama"
     ],
-    "runtime": 45,
-    "rating": 6.2,
-    "popularity": 2.3,
     "audios": [
       "legendado"
     ],
@@ -123829,22 +123328,15 @@
   {
     "title": "Overgeared",
     "year": 2026,
-    "tmdbId": 324502,
-    "tmdbTipo": "tv",
-    "imdbId": "tt43691353",
     "thumb": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/y599yjmKJoPEVGgUTyuHgixRbmV.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
-    "desc": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
     "genre": [
       "Animação",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
+      "Ficção e fantasia",
+      "Ação e aventura"
     ],
     "age": "14",
-    "rating": 7.7,
-    "popularity": 22.4,
+    "rating": 7.6,
+    "popularity": 37,
     "audios": [
       "dublado",
       "legendado"
@@ -158915,18 +158407,27 @@
   {
     "title": "Patria",
     "year": 2020,
-    "thumb": "https://image.tmdb.org/t/p/w500/m3EJtyMPsByG5AfFNDCwIuGvjqP.jpg",
+    "tmdbId": 85964,
+    "tmdbTipo": "tv",
+    "imdbId": "tt6625730",
+    "thumb": "https://image.tmdb.org/t/p/w500/7tprukjJUH3f3Z4V9JDk4rGGuNw.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/tXwIyN0m5U05vdrUgqPNefR9n7l.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/jGr3z1g6iXvGBglwCPSNvELuCcW.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/enFqI3w7Hd5BNGOB8tT46JuL9os.png",
+    "desc": "A série segue a história de duas famílias divididas pelo conflito separatista no País Basco. No dia em que o ETA anuncia o abandono das armas, Bittori decide voltar à cidade onde seu marido, Txato, foi morto pelos terroristas.",
     "genre": [
-      "Novela",
-      "Drama"
+      "Drama",
+      "War & Politics",
+      "Crime"
     ],
     "age": "16",
+    "runtime": 60,
     "rating": 7.4,
-    "popularity": 3,
+    "popularity": 3.1,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Novela",
+    "group": "Séries | Drama",
     "seasons": [
       {
         "season": 1,
@@ -173911,22 +173412,11 @@
   },
   {
     "title": "Peixe Vermelho, Peixe Azul",
-    "year": 2025,
-    "tmdbId": 293703,
-    "tmdbTipo": "tv",
-    "imdbId": "tt18940264",
-    "thumb": "https://image.tmdb.org/t/p/w500/fhtkX44A4cTYMNKNcosEFYX7zfq.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/kGgJR0JyxIjmugpGJx0UpujxFA4.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/oUrIBgcwYzBad8npDLc53wtPJIK.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/9NIfq6df1XmqCJZf7cvWP9B23tg.png",
-    "desc": "Um peixe, dois peixes, são Peixe Vermelho e Peixe Azul! Daqui para lá e de lá para cá, esses amigos encontram opostos de Norte a Sul!",
+    "thumb": "https://image.tmdb.org/t/p/w500/oU7faqy2fpb8uwZQnrDA2NJGBJJ.jpg",
     "genre": [
       "Animação",
-      "Kids"
+      "Infantil"
     ],
-    "age": "L",
-    "rating": 8,
-    "popularity": 2.7,
     "audios": [
       "dublado"
     ],
@@ -183877,24 +183367,13 @@
   },
   {
     "title": "Pequeno Príncipe e Seus Amigos",
-    "year": 2023,
-    "tmdbId": 230025,
-    "tmdbTipo": "tv",
-    "imdbId": "tt29489398",
     "thumb": "https://image.tmdb.org/t/p/w500/gzEPtTooxBfaABRvHptJZuibisT.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/p0xchWs40KnIdsBPJl4HpkXcATB.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/hw9t4rbRkm8rNQBvYpy67WmWH14.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/a1DOIxJHq2GVNUnKxQ0VbBXCIJV.png",
-    "desc": "O Pequeno Príncipe e seus amigos, a Raposa e a Rosa, embarcam em uma aventura em uma nave espacial. Do pátio da escola até a galáxia, a diversão e aventura estão só começando!",
     "genre": [
       "Animação",
-      "Kids",
+      "Infantil",
       "Família",
-      "Sci-Fi & Fantasy"
+      "Ficção e fantasia"
     ],
-    "runtime": 11,
-    "rating": 7,
-    "popularity": 3.9,
     "audios": [
       "dublado"
     ],
@@ -185168,27 +184647,20 @@
   {
     "title": "Percy Jackson e os Olimpianos",
     "year": 2023,
-    "tmdbId": 103540,
-    "tmdbTipo": "tv",
-    "imdbId": "tt12324366",
     "thumb": "https://image.tmdb.org/t/p/w500/i30zp0HtZ7FicUn065xrhnYKN90.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/3OSv7336hppqzhMKZYhFgWOpkPd.png",
-    "desc": "Percy Jackson terá uma missão perigosa. Enquanto enfrenta monstros e engana deuses, ele terá uma jornada através dos EUA para devolver o raio-mestre de Zeus e impedir uma guerra iminente. Com a ajuda de seus colegas de missão, Annabeth e Grover, a jornada de Percy o deixará mais próximo das respostas das seguintes perguntas: \"como se encaixar num mundo onde ele se sente deslocado?\" e \"qual será o seu futuro?\".",
     "genre": [
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
+      "Ação e aventura",
+      "Ficção e fantasia",
       "Drama",
       "Família"
     ],
     "age": "12",
     "rating": 7.3,
-    "popularity": 93.7,
+    "popularity": 76,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Action & Adventure",
+    "group": "Séries | Ação e aventura",
     "seasons": [
       {
         "season": 1,
@@ -190979,15 +190451,7 @@
   },
   {
     "title": "Perseguição com John Walsh",
-    "year": 2019,
-    "tmdbId": 86152,
-    "tmdbTipo": "tv",
-    "imdbId": "tt9657538",
     "thumb": "https://image.tmdb.org/t/p/w500/iFnNzTMsth6EhbTqIZL4quiRmHh.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/oJuf9LrswAk6q6fbMClO01qgWFQ.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/s4EV1l3NaA9MpAIF1lgrvLAdCCI.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/2ygPNuYUFljdgWt53ywc3E7VEdv.png",
-    "desc": "A série acompanha os passos do investigador John Walsh, que dedica sua vida a localizar foragidos da justiça, encontrar crianças desaparecidas e criar um justiça criminal mais eficiente.",
     "genre": [
       "Crime",
       "Mistério",
@@ -190995,10 +190459,6 @@
       "Drama",
       "Reality"
     ],
-    "age": "14",
-    "runtime": 45,
-    "rating": 7.5,
-    "popularity": 5.1,
     "audios": [
       "dublado"
     ],
@@ -191364,23 +190824,11 @@
   },
   {
     "title": "Perseguições em Alta Velocidade",
-    "year": 2023,
-    "tmdbId": 230463,
-    "tmdbTipo": "tv",
-    "imdbId": "tt28685393",
-    "thumb": "https://image.tmdb.org/t/p/w500/cYVwPaqs4mhQur7t1rRuK4Xg8y9.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/rqeLAlEBJExuO7PLRf7m9rZG7fO.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/771cuXXKnr4oKlCig32dvsLnFMB.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/uu6QneLUoLx53i57YWXGc81PYLi.png",
-    "desc": "Acompanhe de perto algumas das perseguições policiais mais incríveis já filmadas. Com imagens inéditas, esta série repleta de adrenalina revela um mundo em que os criminosos farão de tudo para escapar.",
+    "thumb": "https://image.tmdb.org/t/p/w500/iUgSvnsNOjkjcGKfzO2iSKrwRQF.jpg",
     "genre": [
       "Documentário",
       "Crime"
     ],
-    "age": "14",
-    "runtime": 42,
-    "rating": 7,
-    "popularity": 0.7,
     "audios": [
       "dublado"
     ],
@@ -206505,21 +205953,10 @@
   },
   {
     "title": "Piscinas Incríveis",
-    "year": 2015,
-    "tmdbId": 66661,
-    "tmdbTipo": "tv",
-    "imdbId": "tt4719894",
-    "thumb": "https://image.tmdb.org/t/p/w500/b6L3WGwikTJL0vuGR1XVvsjmucw.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/fBFzeLigf9r75Qd1BUNzrSdheLk.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/xN9qhScwd82b33FmSkvnyR01mn.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/mTTChIXLdVMmI7b1CB8zEOAkRC2.png",
-    "desc": "Siga o premiado designer de piscinas Lucas Congdon e sua equipe enquanto eles lidam com designs sem precedentes, clientes desafiadores, equipamentos com defeito, crises climáticas, materiais implacáveis e muito mais em sua busca para construir maravilhas naturais de tirar o fôlego nos quintais do dia-a-dia.",
+    "thumb": "https://image.tmdb.org/t/p/w500/14lnqw3UeqYBK604Xx2eOiJeKVn.jpg",
     "genre": [
       "Reality"
     ],
-    "age": "L",
-    "rating": 7.3,
-    "popularity": 2,
     "audios": [
       "dublado"
     ],
@@ -227944,11 +227381,25 @@
   {
     "title": "Polar Bear Cafe",
     "year": 2012,
-    "popularity": 19,
+    "tmdbId": 45856,
+    "tmdbTipo": "tv",
+    "imdbId": "tt2177954",
+    "thumb": "https://image.tmdb.org/t/p/w500/6hRhXxEDn4TDyFRLQUZ4cfCvtl7.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/jnY9e8G8KHkkqUUxzMr64mcnWLO.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/gKYw0fq31Pgof1LwmMyJ0cRVvHN.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/vtZsADniMft2EcYbXEKb6junn78.png",
+    "desc": "O café Polar gira em torno de um urso polar canadense que decide largar o emprego e abrir uma cafeteria perto de um zoológico. Ele adora contar longas histórias e sempre fica contando vantagem. Segundo ele, ele foi acolhido por um casal humano que tem um restaurante enquanto ele estava à deriva em volta de um iceberg. Apesar de ter perdido contato com sua família canadense, ele descobriu uma nova casa servindo os clientes do restaurante, graças ao gentil casal. Sua cafeteria é uma materialização de sua personalidade.",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
+    "runtime": 12,
+    "rating": 7.9,
+    "popularity": 23.7,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -328824,12 +328275,24 @@
   {
     "title": "Rail Romanesque",
     "year": 2020,
+    "tmdbId": 105211,
+    "tmdbTipo": "tv",
+    "imdbId": "tt12584900",
+    "thumb": "https://image.tmdb.org/t/p/w500/gajw26hYTqToXC3qKQDXoHeoETu.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/ofOSjkiS5cIwkWhGviYNUO2WcbQ.jpg",
+    "desc": "Ambientado em Hinomoto, uma versão fictícia do Japão, onde por muito tempo as viagens ferroviárias foram o meio de transporte mais importante. Cada locomotiva foi emparelhada com um módulo de controle humanóide, chamado Raillord, que auxiliou o operador do trem. No entanto, muitas linhas ferroviárias foram descontinuadas devido à crescente popularidade dos \"aviões aéreos\", um modo de transporte aéreo seguro e conveniente. Como tal, as ferrovias que os acompanhavam também dormiram profundamente.",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
     "age": "12",
-    "popularity": 9,
+    "runtime": 4,
+    "rating": 6.1,
+    "popularity": 10.9,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -336251,21 +335714,14 @@
   {
     "title": "Rancho Dutton",
     "year": 2026,
-    "tmdbId": 299167,
-    "tmdbTipo": "tv",
-    "imdbId": "tt34991493",
     "thumb": "https://image.tmdb.org/t/p/w500/aJVroxZZKReiSlASpODQ23qrdGa.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/d4Yo3aAVDXNlDclZoXT7PyxMpCh.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/wQ7FFixqLXD2aOqtoiawyz7IbVx.png",
-    "desc": "Rip Wheeler e Beth Dutton apostam tudo em uma nova vida no sul do Texas, mas a promessa de construir um futuro longe dos fantasmas de Yellowstone rapidamente se choca com novas e brutais realidades e com um rancho rival que não medirá esforços para proteger seu império.",
     "genre": [
       "Faroeste",
       "Drama"
     ],
     "age": "16",
     "rating": 9.1,
-    "popularity": 21.1,
+    "popularity": 24,
     "audios": [
       "dublado"
     ],
@@ -338455,13 +337911,27 @@
   {
     "title": "Rascal Does Not Dream of Bunny Girl Senpai",
     "year": 2018,
+    "tmdbId": 82739,
+    "tmdbTipo": "tv",
+    "imdbId": "tt8993398",
+    "thumb": "https://image.tmdb.org/t/p/w500/cvYi7KYiCr7OCKoZlXaFShfH3vz.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/8165gnzhyRbkKfm3WFBINdkDQBR.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/5J4f4XDeRg7c7bHcXK26e1gkb0t.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/3rRZjwkK4zkAd3CAq9Xlpn7sRK2.png",
+    "desc": "Sindrome da puberdade - experiências anormais que dizem ser causadas pela sensitividade e instabilidade comuns na adolescência. Este ano, Sakuta Azusagawa, um estudante do segundo ano de um colégio perto de Enoshima, conheceu várias garotas que estão sofrendo dessa \"síndrome da puberdade.\" Como, por exemplo, uma garota-coelhinho que ele conheceu na biblioteca. Ela é Mai Sakurajima, uma atriz que deu uma pausa na carreira, e também sua veterana no colégio. Por algum motivo, ninguém mais consegue ver essa encantadora garota. Como será que ela ficou invisível?",
+    "genre": [
+      "Animação",
+      "Comédia",
+      "Drama"
+    ],
     "age": "12",
+    "runtime": 24,
     "rating": 8.5,
-    "popularity": 36,
+    "popularity": 32,
     "audios": [
       "dublado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -344086,25 +343556,18 @@
   {
     "title": "Reacher",
     "year": 2022,
-    "tmdbId": 108978,
-    "tmdbTipo": "tv",
-    "imdbId": "tt9288030",
     "thumb": "https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/JYgqp8g2kI3SEus9XBDSHukfBN.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
-    "desc": "Quando o policial militar aposentado Jack Reacher é preso por um assassinato que não cometeu, ele se vê no meio de uma trama mortal cheia de policiais corruptos, empresários obscuros e políticos conspiradores. Só com sua inteligência, ele precisa descobrir o que está havendo em Margrave, Geórgia.",
     "genre": [
-      "Action & Adventure",
+      "Ação e aventura",
       "Crime"
     ],
     "age": "16",
     "rating": 8.1,
-    "popularity": 184.6,
+    "popularity": 127,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Action & Adventure",
+    "group": "Séries | Ação e aventura",
     "seasons": [
       {
         "season": 1,
@@ -353584,11 +353047,24 @@
   {
     "title": "Recorder To Randoseru",
     "year": 2012,
-    "popularity": 9,
+    "tmdbId": 52873,
+    "tmdbTipo": "tv",
+    "imdbId": "tt6163360",
+    "thumb": "https://image.tmdb.org/t/p/w500/3HflPTt1KJE89fRdp8X4Qe7Hxl1.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/eotuvv8cs2uOHscUmGzo5MfXCit.jpg",
+    "desc": "A série vai contar a história dos irmãos Atsushi e Atsumi. Atsushi parece um adulto, com seu 1,80 cm mas ainda é aluno da quinta série, já sua irmã, com seu 1,37 parece uma criança mas já é estudante do ensino médio.",
+    "genre": [
+      "Animação",
+      "Família",
+      "Comédia"
+    ],
+    "runtime": 3,
+    "rating": 4.7,
+    "popularity": 10.7,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -356579,19 +356055,10 @@
   },
   {
     "title": "Reforma em Família com Izzy",
-    "year": 2025,
-    "tmdbId": 282722,
-    "tmdbTipo": "tv",
-    "imdbId": "tt32564143",
-    "thumb": "https://image.tmdb.org/t/p/w500/yjWjnD7b9aSWsKqyeZiy4tukvGZ.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/kTLCZgvLzaFCGXjSADMDpNcjhOU.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/pioIarAb4vCsFuyXu3vZazKRc7w.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/40RkUNXIHhy5TvnB3JaWEBIx7MK.png",
-    "desc": "Izzy Battres e sua equipe reformam casas luxuosas na Califórnia, usando técnicas inovadoras para manter os custos acessívei",
+    "thumb": "https://image.tmdb.org/t/p/w500/5mMdCiDOBjEhgAZPRHUIJuIiD0r.jpg",
     "genre": [
       "Reality"
     ],
-    "popularity": 0.4,
     "audios": [
       "dublado"
     ],
@@ -358350,7 +357817,7 @@
   },
   {
     "title": "Reféns",
-    "thumb": "https://image.tmdb.org/t/p/w500/ggmfQz1r0uVxLCqEN6TcjOVWMg9.jpg",
+    "thumb": "https://image.tmdb.org/t/p/w500/sPMSGy6OxQndxl1O0yLS4pZIQq4.jpg",
     "genre": [
       "Crime",
       "Drama",
@@ -378363,18 +377830,25 @@
   {
     "title": "Revolução",
     "year": 2012,
-    "thumb": "https://image.tmdb.org/t/p/w500/x4LKLP48r6QitsrZSED2zNqoca4.jpg",
+    "tmdbId": 1410,
+    "tmdbTipo": "tv",
+    "imdbId": "tt2070791",
+    "thumb": "https://image.tmdb.org/t/p/w500/pNyg4V6kuDstSSxk6Q9GgaBn4B8.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/2wCN49piyT6El4TQZrMy3YGkI7l.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/cQANaoaCLLwC6BVdOr02t6yO9CF.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/38lW7QGIFifqoFzYBdVpDEhQqUS.png",
+    "desc": "Um grupo de pessoas luta para sobreviver e se reunir com seus entes queridos em um mundo onde todas as formas de energia desapareceram misteriosamente.",
     "genre": [
-      "Drama",
-      "Novela",
-      "Guerra e política"
+      "Sci-Fi & Fantasy",
+      "Drama"
     ],
+    "runtime": 42,
     "rating": 6.4,
-    "popularity": 17,
+    "popularity": 17.2,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Drama",
+    "group": "Séries | Sci-Fi & Fantasy",
     "seasons": [
       {
         "season": 1,
@@ -396867,12 +396341,25 @@
   {
     "title": "Rokuhoudou Yotsuiro Biyori",
     "year": 2018,
+    "tmdbId": 77415,
+    "tmdbTipo": "tv",
+    "imdbId": "tt7725942",
+    "thumb": "https://image.tmdb.org/t/p/w500/s7UxET1bD7zEoO4TzwUUHMeH28N.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/foBn1IIOUKeXxEt25XKRQwISZdR.jpg",
+    "desc": "A história se passa na Rokuhoudou, uma casa de chá à moda japonesa, que faz bastante sucesso graças aos esforços de Sui, gerente e responsável pelo chá; Gre, responsável pelo latte art; Tsubaki, responsável pelas sobremesas; e Tokitaka, responsável pela comida. Não só eles se destacam por seu serviço hospitaleiro, como também ajudam seus clientes de tempos em tempos com seus problemas.",
+    "genre": [
+      "Comédia",
+      "Drama",
+      "Animação"
+    ],
     "age": "L",
-    "popularity": 7,
+    "runtime": 23,
+    "rating": 6.4,
+    "popularity": 6.7,
     "audios": [
       "dublado"
     ],
-    "group": "Séries",
+    "group": "Séries | Comédia",
     "seasons": [
       {
         "season": 1,
@@ -452284,27 +451771,10 @@
   },
   {
     "title": "Sammy's Children's Day",
-    "year": 2026,
-    "tmdbId": 307624,
-    "tmdbTipo": "tv",
-    "imdbId": "tt40586090",
-    "thumb": "https://image.tmdb.org/t/p/w500/yd20Qb4YL25ADBXXS8RwbKlM3nM.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/16pflahAoYrX0fEYR44qab9OX65.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/p4CYB2iD9nnGsYrQ5lkwA6z3q2K.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/8QxR4c2MUnljCAKKHmBCMUaeFtv.png",
-    "desc": "Na cidade murada de Kowloon, na década de 1980, onde a lei era implacável, um estudante ambicioso e um membro de uma tríade encontram um amor improvável e perigoso enquanto lutam por suas vidas.",
-    "genre": [
-      "Drama",
-      "Crime",
-      "Action & Adventure"
-    ],
-    "runtime": 60,
-    "rating": 7.9,
-    "popularity": 3.9,
     "audios": [
       "legendado"
     ],
-    "group": "Séries | Drama",
+    "group": "Séries",
     "seasons": [
       {
         "season": 1,
@@ -466686,15 +466156,22 @@
   {
     "title": "Sasaki and Peeps",
     "year": 2024,
+    "tmdbId": 206630,
+    "tmdbTipo": "tv",
+    "imdbId": "tt27524116",
     "thumb": "https://image.tmdb.org/t/p/w500/r9RT4YtQ6buH7anDT2ZbM6xBFUm.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/vpFdzZc2agXq93zAwFENvsM8gmj.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/wtdVpvYlnwARmdJesDEk88IQh8M.png",
+    "desc": "Sasaki é um funcionário de escritório de meia-idade que vive no Japão. Sentindo-se esgotado pelo enfadonho mundo corporativo, ele vai a um pet shop em busca de um novo companheiro. Lá, ele encontra um adorável pássaro chamado \"Peeps\" e decide levá-lo para casa. Mas Sasaki percebe rapidamente que Peeps não é um pássaro comum... ele é um mago poderoso de outro mundo! Juntos, eles embarcam em uma aventura mágica cheia de espadas e feitiçaria.",
     "genre": [
       "Animação",
       "Comédia",
-      "Ficção e fantasia"
+      "Sci-Fi & Fantasy"
     ],
     "age": "14",
-    "rating": 6.9,
-    "popularity": 11,
+    "rating": 7,
+    "popularity": 11.4,
     "audios": [
       "legendado"
     ],
@@ -479439,21 +478916,14 @@
   },
   {
     "title": "Scrubs",
-    "year": 2001,
-    "tmdbId": 4556,
-    "tmdbTipo": "tv",
-    "imdbId": "tt0285403",
-    "thumb": "https://image.tmdb.org/t/p/w500/76dabsXy5SpOXDm7a5m8zdprD8Q.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/vIqDfrp6ApLxM9yRg3xDnQqXy0T.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/2Cu1TAOJRsp8l91KNCT5KZKcUzT.png",
-    "desc": "A divertida vida profissional e pessoal de um grupo de residentes que trabalham em um hospital bizarro e convivem com pacientes, colegas e funcionários imprevisíveis.",
+    "year": 2026,
+    "thumb": "https://image.tmdb.org/t/p/w500/vYmEEiuYU3O1BmlHhJwnNEOOTxn.jpg",
     "genre": [
       "Comédia"
     ],
     "age": "14",
-    "rating": 8.2,
-    "popularity": 163.8,
+    "rating": 8.1,
+    "popularity": 76,
     "audios": [
       "dublado",
       "legendado"
@@ -480861,21 +480331,10 @@
   },
   {
     "title": "Se Vira com Pouco - A Batalha",
-    "year": 2022,
-    "tmdbId": 207862,
-    "tmdbTipo": "tv",
-    "imdbId": "tt21190394",
-    "thumb": "https://image.tmdb.org/t/p/w500/nIbhsYcQWeHASRbV4mkdrh4ZxwT.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/c9IBV4m2tNLHm67tUq7WFxD41aT.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/ra1T42mygwQv94MlZw4XaYCW1NJ.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/q2EqbeXKVkPujMnrC7gmI7J8sdN.png",
-    "desc": "Ree Drummond convida três cozinheiros domésticos preocupados com o orçamento para fazer compras no Flavortown Market antes de desafiá-los a criar refeições saborosas e econômicas. O poupador mais esperto levará para casa o troféu e um ano de mantimentos!",
+    "thumb": "https://image.tmdb.org/t/p/w500/1bEIPRxUztuEvhaGEwK32pkIza5.jpg",
     "genre": [
       "Reality"
     ],
-    "age": "L",
-    "runtime": 44,
-    "popularity": 1.7,
     "audios": [
       "dublado"
     ],
@@ -494619,22 +494078,10 @@
   },
   {
     "title": "Seleção Final",
-    "year": 2025,
-    "tmdbId": 288908,
-    "tmdbTipo": "tv",
-    "imdbId": "tt35803134",
-    "thumb": "https://image.tmdb.org/t/p/w500/aaBNsAEQ9c3rCFdVxLWhbcef7Yw.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/fTuJl55toLMr80xz22Ajk89ALOm.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/vFSb88dTgFBrMvWWv5fekLmIzj.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/8Or2b3MpaFe5gG48IUTLBvlnk7t.png",
-    "desc": "Vinte e cinco atletas, quase todos aposentados, competem por dinheiro para começar outra carreira. Será que eles conseguem superar os desafios físicos e psicológicos?",
+    "thumb": "https://image.tmdb.org/t/p/w500/h1xLT4bgkHbCGJttInps9kDyXgq.jpg",
     "genre": [
       "Reality"
     ],
-    "age": "10",
-    "runtime": 60,
-    "rating": 7.5,
-    "popularity": 0.9,
     "audios": [
       "dublado"
     ],
@@ -570285,22 +569732,10 @@
   },
   {
     "title": "Sobrevivendo às Tentações",
-    "year": 2023,
-    "tmdbId": 222876,
-    "tmdbTipo": "tv",
-    "imdbId": "tt20255056",
-    "thumb": "https://image.tmdb.org/t/p/w500/pENpuSG7hEnP6H9eUw4fPtc2AR5.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/ktgr4eSQpKCVeP2ExoiVDZsWwgV.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/pduDuJ9BAmFTcc6BbntOkmcgYjq.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/ezLqOVcQ4LMdPWiV65IZalvB9wy.png",
-    "desc": "12 estranhos são jogados no coração de um vasto e remoto deserto, com um kit básico de sobrevivência, onde os aguarda um épico prêmio em dinheiro e uma jornada sem igual. Para ficar com o dinheiro, basta chegar ao local designado, após 18 dias de desafio, sem gastar a fortuna. Mas será mais fácil dizer do que fazer.",
+    "thumb": "https://image.tmdb.org/t/p/w500/9I8Wulb2B4Oq9It4TPIU8ffqHPY.jpg",
     "genre": [
       "Reality"
     ],
-    "age": "10",
-    "runtime": 45,
-    "rating": 6.9,
-    "popularity": 1.7,
     "audios": [
       "dublado"
     ],
@@ -625028,14 +624463,21 @@
   {
     "title": "Stick",
     "year": 2025,
+    "tmdbId": 248830,
+    "tmdbTipo": "tv",
+    "imdbId": "tt31710249",
     "thumb": "https://image.tmdb.org/t/p/w500/D7cxWHBj769OYsX9jpx9eb2Y9q.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/xuCl12ui7dtUkp0hN0SSqn92kPi.png",
+    "desc": "Pryce Cahill estava rumo à elite do golfe quando uma crise em campo arruinou sua carreira. Agora, aposta tudo para treinar Santi, uma promessa adolescente com enorme potencial, e talvez se salvar.",
     "genre": [
       "Comédia",
       "Drama"
     ],
     "age": "14",
     "rating": 7.3,
-    "popularity": 42,
+    "popularity": 44.8,
     "audios": [
       "dublado"
     ],
@@ -625215,11 +624657,23 @@
   {
     "title": "Stop!! Hibari-kun!",
     "year": 1983,
-    "popularity": 14,
+    "tmdbId": 95560,
+    "tmdbTipo": "tv",
+    "imdbId": "tt10958280",
+    "thumb": "https://image.tmdb.org/t/p/w500/aJhu2cbpyH6ltmWrmCATSr5DzP6.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/xb0uOUJsDI2z7DKVQoz7YuEjvcn.jpg",
+    "desc": "Um adolescente agora se mudou para a casa da amiga de sua mãe, porque ela havia morrido há um tempo. Acontece que a família Yakuza tem quatro filhas lindas, mas uma filha, Hibari, que é mais bonita que o resto das filhas é do sexo masculino. Hibari simplesmente não consegue tirar as mãos do nosso herói e, assim, suas vidas loucas e felizes continuam.",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
+    "runtime": 24,
+    "rating": 7.6,
+    "popularity": 9.1,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -628340,12 +627794,27 @@
   {
     "title": "Strike Witches",
     "year": 2008,
+    "tmdbId": 35464,
+    "tmdbTipo": "tv",
+    "imdbId": "tt1300176",
+    "thumb": "https://image.tmdb.org/t/p/w500/zYSQM0y4equEz2C4so4ToJAopOn.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/p2roEe217G5Km5Jn8Qave731Ssd.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/vvpqc1ij2sKtrZYWC4QPXozIiHc.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/3kKLs4yeafK3PRrNBQHHBxwSsdk.png",
+    "desc": "O ano é 1939 - foi quando os Neuroi apareceram. Ninguém sabia de onde eles vieram ou o que pretendiam, mas o fato era que seus ataques expulsavam as pessoas de suas terras e cidades. Em ordem para obter armamento contra eles, a humanidade criou uma nova arma anti-Neuroi chamada unidade Striker. Usando o poder da magia para lutar contra os monstros, este novo dispositivo melhora e amplifica o poder de garotas com poderes mágicos. Para usar este dispositivo, jovens bruxas de todo o mundo são reunidas para formar uma força-tarefa de elite chamada \"501ª esquadra de caça conjunta\", popularmente conhecida como \"Strike Witches\".",
+    "genre": [
+      "Animação",
+      "Comédia",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": 24,
     "rating": 5.8,
-    "popularity": 21,
+    "popularity": 17.7,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -663207,13 +662676,26 @@
   {
     "title": "Suzumiya Haruhi-chan no Yuuutsu",
     "year": 2009,
+    "tmdbId": 95710,
+    "tmdbTipo": "tv",
+    "imdbId": "tt1386581",
+    "thumb": "https://image.tmdb.org/t/p/w500/zIJVT0k8vSLl8sRSiLEb2v0vghc.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/cK8S9hZe0B8GVrKbTmv5kjysdL7.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/vyQxqvv2fUAFtVeEX3ijkOX3qF9.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/6Vr6CajvZJZr1NthrB7AwRvH9An.png",
+    "desc": "A trama envolve todos os personagens principais em formas infantis, passando por várias paródias de tramas apresentadas anteriormente.",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
     "age": "12",
+    "runtime": 5,
     "rating": 6.4,
-    "popularity": 8,
+    "popularity": 7.9,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -676144,11 +675626,23 @@
   {
     "title": "Taishou Itsuwari Bridal/大正偽りブラヰダル～身代わり花嫁と軍服の猛愛",
     "year": 2024,
-    "popularity": 8,
+    "tmdbId": 271026,
+    "tmdbTipo": "tv",
+    "thumb": "https://image.tmdb.org/t/p/w500/adLuRUaIzy44nUExYjUix2ZKjqM.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/uuZhNaarXYhM2kyuzG61kMLpYcP.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/r3ufakA3drQPAd3sgXDVzx6GBZ6.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/hqFOsWKJIBwIMI1K0OdPBxUeqm1.png",
+    "desc": "I used to think there was no love in marriage... Until I met a fierce and passionate soldier! Despite being the daughter of a viscount, Asako is rejected by high society and treated as a nuisance by her parents. When a marriage proposal arrives suddenly for Asako's younger sister from none other than Captain Kido, a soldier known for his coldness, she doesn't hesitate for a moment. To protect her precious younger sister, Asako volunteers as... a substitute bride!",
+    "genre": [
+      "Animação"
+    ],
+    "runtime": 6,
+    "rating": 6.3,
+    "popularity": 6.4,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -680245,13 +679739,27 @@
   {
     "title": "Tales of Zestiria the X",
     "year": 2016,
+    "tmdbId": 66991,
+    "tmdbTipo": "tv",
+    "imdbId": "tt5861670",
+    "thumb": "https://image.tmdb.org/t/p/w500/8cvnUjctdbExvnRyo8AVDvo2KaT.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/1Wv3T1Tgc2AeMYv5JfdQZnVjOcg.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/7qTu5k1DmnTxlyDSmyFydJ3LYH4.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/yf44QAZWVNnvPIIganywshrr75Y.png",
+    "desc": "A história se passa em um mundo povoado por seres humanos e por seres divinos denominados seraphins. Estes últimos, que são invisíveis para a maioria dos seres humanos têm a capacidade de conceder bênçãos para as cidades e aldeias e são reverenciados como deuses. No entanto, com o passar das gerações, alguns seraphins perderam a fé na humanidade e os abandonaram, deixando que as trevas se aproximassem. Sorey, um garoto humano criado por seraphins, chega um dia no mundo humano e descobre que tudo é muito diferente de sua aldeia original.",
+    "genre": [
+      "Animação",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
     "age": "12",
-    "rating": 7,
-    "popularity": 10,
+    "runtime": 23,
+    "rating": 7.1,
+    "popularity": 10.9,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -687667,22 +687175,10 @@
   },
   {
     "title": "Te Devo Essa! Reforma das Estrelas",
-    "year": 2020,
-    "tmdbId": 100347,
-    "tmdbTipo": "tv",
-    "imdbId": "tt12138676",
-    "thumb": "https://image.tmdb.org/t/p/w500/3P5rAMk1KhwoVTKBae43AqDUwpT.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/6eFdTys8osLa5GaRU2GM6RcL6Ue.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/au91NVh6Aqr5nYod7Gc09A1L9ss.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/xCScOe9dzzptJkkuTjv5l1RAEVN.png",
-    "desc": "Ninguém começou do nada. Sempre tem alguém que te ajudou no começo da carreira. Nessa série, as celebridades vão mostrar sua gratidão reformando a casa de um amigo antigo. Quem ajuda são os Irmãos à obra!",
+    "thumb": "https://image.tmdb.org/t/p/w500/2tObMdgZvwwEvDEY4axtmucsM9P.jpg",
     "genre": [
       "Reality"
     ],
-    "age": "L",
-    "runtime": 43,
-    "rating": 6.7,
-    "popularity": 10.5,
     "audios": [
       "dublado"
     ],
@@ -691270,14 +690766,21 @@
   {
     "title": "Ted Lasso",
     "year": 2020,
+    "tmdbId": 97546,
+    "tmdbTipo": "tv",
+    "imdbId": "tt10986410",
     "thumb": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/4bG49jVR7NrCNQjahDUsDqvIwle.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/gEQkOMmnJcoh9Hh1vk7fpVYnksR.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png",
+    "desc": "Ted Lasso, um técnico de futebol americano que se muda para a Inglaterra para treinar um time de futebol, apesar da falta de experiência. Com jogadores e cidade desconfiados, será que ele vai conseguir conquistá-los?",
     "genre": [
       "Drama",
       "Comédia"
     ],
     "age": "14",
     "rating": 8.4,
-    "popularity": 74,
+    "popularity": 102.8,
     "audios": [
       "dublado"
     ],
@@ -691851,13 +691354,24 @@
   {
     "title": "Teekyuu",
     "year": 2012,
+    "tmdbId": 53020,
+    "tmdbTipo": "tv",
+    "imdbId": "tt2390066",
+    "thumb": "https://image.tmdb.org/t/p/w500/vqv9MS8LfboiUDoc00D0Qw0awCB.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/awFuZcxrAGnReHrYWOkBqFBBeJy.jpg",
+    "desc": "Quatro garotas entram no clube de tênis do colégio Kameido High School, mas nenhumas delas sabe realmente jogar. Oshimoto Yuri é a única sã do clube, em meio a tantas personalidades excêntricas. Shinjou Kanae é totalmente inepta ao tênis, Takamiya Nasuno tenta resolver todos os problemas com dinheiro e Bandou Marimo, que apesar da sua aparência elegante, é bastante pervertida.",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
     "age": "12",
+    "runtime": 2,
     "rating": 5.7,
-    "popularity": 19,
+    "popularity": 18.4,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -698950,11 +698464,25 @@
   {
     "title": "Tenchi Souzou Design-bu",
     "year": 2021,
-    "popularity": 9,
+    "tmdbId": 105044,
+    "tmdbTipo": "tv",
+    "imdbId": "tt12745218",
+    "thumb": "https://image.tmdb.org/t/p/w500/ziburb1nn1XPkoHAjJRxGgx3IGg.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9SpwXvVWyGPjUBWvfDCjhUBjGiq.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/9gjQ6szZcn7hCexNOFb6w4YwfYE.png",
+    "desc": "No Departamento de Design de Animais do Paraiso, os designers criam uma variedade de novos animais diariamente enquanto lidam com os pedidos irracionais de seu cliente: Deus. Esta série responde a perguntas como, \"Por que os unicórnios não existem?\", \"O que torna o sabor de um animal delicioso?\", \"Qual é a criatura mais poderosa do oceano?\", e \"Pássaro contra cobra: quem venceria?\".",
+    "genre": [
+      "Animação",
+      "Comédia",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": 24,
+    "rating": 6.8,
+    "popularity": 8.9,
     "audios": [
       "dublado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -716204,12 +715732,25 @@
   {
     "title": "Texhnolyze",
     "year": 2003,
+    "tmdbId": 8838,
+    "tmdbTipo": "tv",
+    "imdbId": "tt0409630",
+    "thumb": "https://image.tmdb.org/t/p/w500/kNHeuQIczfl3CIJOiF8yFu1Hz9I.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/2WF4740oFcY5O89K2ktexCfyx9G.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/sf0V0pTGG5KnXEJWX0TtILpARb1.jpg",
+    "desc": "A base da história de Texhnolyze é a cidade Lux, uma cidade criada pelo homem no subsolo da Terra com o próposito de coletar o mineral Lafia, componente importante para o processo de \"texhnolyze\", a implementação de próteses bio-mecânicas em pessoas de membros amputados. Nessa cidade três organizações lutam pelo controle geral. A Organ, empresa responsável pela exploração de Lafia e implementação das próteses; Racan, uma organização de jovens texhnolyzados com ideais anarquistas; e por ultimo a Union, grupo fanático-religioso que é contra os implantes. Há também a Class, grupo de anciões que foram os primeiros a tentarem viver por si mesmos longe da area civilizada de Lux, e se mantêm afastados da cidade e de seus conflitos, mas Organ recebe ordens diretas deles.",
+    "genre": [
+      "Animação",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": 23,
     "rating": 7,
-    "popularity": 11,
+    "popularity": 19.9,
     "audios": [
       "dublado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -727554,14 +727095,27 @@
   {
     "title": "The Café Terraceand Its Goddesses",
     "year": 2023,
+    "tmdbId": 209707,
+    "tmdbTipo": "tv",
+    "imdbId": "tt22087138",
+    "thumb": "https://image.tmdb.org/t/p/w500/oI7OrbdEcrTCz9BUOMT75lJRPmt.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/2EHQwcx2tfoherw54h0lhx2K7b.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/n01pg5coiHIVt9zdlPK6trBfBHv.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/z1lF9ZFeJ4Pu6KlGqvSWv7j9d4j.png",
+    "desc": "Hayato retornou à sua terra natal pela primeira vez em três anos, para herdar a cafeteria Familia de sua falecida avó, com quem se desentendeu em vida. O estabelecimento está tão afundado em dívidas que ele pretende transformar o local num estacionamento, mas é impedido por cinco lindas garotas que moram no local, e que eram tratadas pela avó de Hayato como parte da família. Juntos, eles decidem honrar a memória da cozinheira e tentam colocar o local em ordem, em uma comédia romântica sobre amor e família... e cinco pretendentes!",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
     "age": "16",
+    "runtime": 24,
     "rating": 7.3,
-    "popularity": 14,
+    "popularity": 18.2,
     "audios": [
       "legendado",
       "dublado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -855801,12 +855355,21 @@
   {
     "title": "Traicao O Marido Perfeito",
     "year": 2023,
+    "tmdbId": 228791,
+    "tmdbTipo": "tv",
+    "imdbId": "tt28083272",
+    "thumb": "https://image.tmdb.org/t/p/w500/u0lKzeEFZgePWK3KVpNhOF8q3zp.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/8Z944MC7da5rJP7zSUhHlrjy4lv.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/l3ClIWutK7Hv4rx8XfU0RMRDWLD.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/yc1Pc7XTymnMUE335NMYBqKtPax.png",
+    "desc": "Uma mulher descobre a vida dupla de seu marido quando ele é preso por agredir sexualmente uma de suas alunas adolescentes.",
     "genre": [
       "Documentário",
       "Crime"
     ],
     "age": "16",
-    "popularity": 3,
+    "rating": 5.7,
+    "popularity": 2.6,
     "audios": [
       "legendado"
     ],
@@ -887881,12 +887444,26 @@
   {
     "title": "Tsubasa Chronicle",
     "year": 2005,
+    "tmdbId": 37565,
+    "tmdbTipo": "tv",
+    "imdbId": "tt0477543",
+    "thumb": "https://image.tmdb.org/t/p/w500/zVyrHP3xgNqvMXfxZhPepCjog7c.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/6yEPWAfQQmkZTht21z9OYZP9f8E.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/qwOTd7GvFYWeVl7vgb7Rx5x0fqT.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/hJJrDltSIDfZhQDF2GFKacGXPY.png",
+    "desc": "Syaoran, um garoto que quer se tornar um arqueólogo, e Sakura, uma princesa do Reino Clow, são amigos de infância que possuem uma relação estreita. Em uma noite fatal, Sakura perdeu todas as suas lembranças como resultado de uma conspiração para obter seus misteriosos poderes. A fim de recuperar a memória da sua amada, Syaoran procura ajuda da Feiticeira das Dimensões Yuuko. Yuuko diz a Syaoran que ele tem de viajar para outros mundos para recolher fragmentos da memória da Sakura. No entanto, mesmo se Sakura recupere sua memória, ela não terá os mesmos sentimentos por Syaoran. Viajando em conjunto com eles temos Kurogane, um guerreiro que foi exilado do seu país, e Fay, um mago que quer escapar do seu rei. Com a ajuda de uma criatura mágica, Mokona, eles farão parte de uma emocionante viagem por mundos e tempos jamais imaginados.",
+    "genre": [
+      "Animação",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": 25,
     "rating": 7.1,
-    "popularity": 21,
+    "popularity": 21.1,
     "audios": [
       "dublado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -936262,14 +935839,21 @@
   {
     "title": "Uma Família da Pesada",
     "year": 1999,
+    "tmdbId": 1434,
+    "tmdbTipo": "tv",
+    "imdbId": "tt0182576",
     "thumb": "https://image.tmdb.org/t/p/w500/j28XGzAhvJNGWEHbYrzvREw7kKd.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/l7wShoIdIUwaDIbsHno9pO5MZXT.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/4gl00NPDu3y01X9w5AaMOa5cJ4M.png",
+    "desc": "A série animada apresenta as aventuras da família Griffin. O ignorante Peter e sua esposa Lois residem em Quahog, em Rhode Island e têm três filhos. Meg, a filha mais velha, é uma pária social, e o adolescente Chris é estranho e sem noção quando se trata do sexo oposto. O mais novo, Stewie, é um bebê gênio decidido a matar sua mãe e destruir o mundo. O cachorro falante, Brian, mantém Stewie sob controle enquanto toma martinis e resolve seus próprios problemas de vida.",
     "genre": [
       "Animação",
       "Comédia"
     ],
     "age": "16",
     "rating": 7.4,
-    "popularity": 329,
+    "popularity": 1800.5,
     "audios": [
       "dublado"
     ],
@@ -959984,12 +959568,24 @@
   {
     "title": "Uta No Prince-Sama",
     "year": 2011,
+    "tmdbId": 46095,
+    "tmdbTipo": "tv",
+    "imdbId": "tt2362887",
+    "thumb": "https://image.tmdb.org/t/p/w500/5hU5KQXXQyH97uZvnYfNrgBS8zX.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/hNM8BrWhWh44fDhJQuBsjLoK6ck.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/5otsLiswRgktkKIhdv7AnXjLgH0.jpg",
+    "desc": "Adaptação do jogo de PSP para o público feminino. Nanami Haruka quer ser uma compositora, então ela entra numa escola de treinamento de ídolos cheia de belos garotos. A escola faz pares entre aspirantes a ídolos e compositores, mas Haruka se vê pareada com 3 ídolos! Para deixar as coisas ainda mais difíceis Nanami não pode sair como nenhum dos seus belos parceiros!",
+    "genre": [
+      "Animação",
+      "Comédia"
+    ],
+    "runtime": 25,
     "rating": 7.2,
-    "popularity": 16,
+    "popularity": 11.9,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -1003300,21 +1002896,11 @@
   },
   {
     "title": "Vida Remota: O Refúgio de Marty",
-    "year": 2020,
-    "tmdbId": 111195,
-    "tmdbTipo": "tv",
-    "imdbId": "tt13182714",
-    "thumb": "https://image.tmdb.org/t/p/w500/8HtBWssgKYypyaSU87Y52huQsrh.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/gkq50e3aNodHJdi8XNmtzA61y8O.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/rjcmZREptGyMB0EmRHIsOK66o7e.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/jLItdc4z2eh2bTcx36mLzUPmqwG.png",
-    "desc": "Marty, Matt e Misty Rainey usam sua experiência em construção, criação de animais e caça para ajudar pessoas a prosperarem em locais remotos, sem as facilidades do dia a dia.",
+    "thumb": "https://image.tmdb.org/t/p/w500/qZ8srf4VumtErePtfC386R9wCm.jpg",
     "genre": [
       "Documentário",
       "Reality"
     ],
-    "rating": 8,
-    "popularity": 0.4,
     "audios": [
       "dublado"
     ],
@@ -1033181,23 +1032767,11 @@
   },
   {
     "title": "Você Radical",
-    "year": 2019,
-    "tmdbId": 87712,
-    "tmdbTipo": "tv",
-    "imdbId": "tt10044952",
-    "thumb": "https://image.tmdb.org/t/p/w500/lj3YkcaAOhKPyGQRFSL0Pp6oQYB.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9t1mNUmpDEXt8pZ92UmU1OsJnP9.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/646rngOkGSVELTfxkY0RndsxQOI.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/wulaQJiZoBwBSf39UzDgfXN9CXv.png",
-    "desc": "Nessa série interativa, Bear Grylls precisa sobreviver e completar missões complicadas nos lugares mais hostis do planeta",
+    "thumb": "https://image.tmdb.org/t/p/w500/1d4BuYmTYGuCVdJA0TacAEsyKSN.jpg",
     "genre": [
       "Reality",
-      "Action & Adventure"
+      "Ação e aventura"
     ],
-    "age": "10",
-    "runtime": 20,
-    "rating": 6.1,
-    "popularity": 1.3,
     "audios": [
       "dublado"
     ],
@@ -1061213,13 +1060787,27 @@
   {
     "title": "World Trigger",
     "year": 2014,
+    "tmdbId": 61628,
+    "tmdbTipo": "tv",
+    "imdbId": "tt3950102",
+    "thumb": "https://image.tmdb.org/t/p/w500/nLqkR8Pe0IVRCgSK0dYUkqvXr0r.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/q4zS5BRgypeMcF6ui3pxWgn0ABn.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/6eriPLiAXhW8BOrwosYaKrYSvTW.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/2Xxq7y9DlQ49OwHCluGlZo6X3Y8.png",
+    "desc": "Um portal de outra dimensão apareceu e tem saído gigantescas criaturas invencíveis de lá, as quais ameaçam toda a humanidade. A única defesa que a Terra tem é um grupo de guerreiros que vai utilizar a mesma tecnologia alienígena para revidar!",
+    "genre": [
+      "Animação",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
     "age": "12",
+    "runtime": 23,
     "rating": 7.2,
-    "popularity": 29,
+    "popularity": 30.3,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -1083655,12 +1083243,27 @@
   {
     "title": "Yojouhan Shinwa Taikei",
     "year": 2010,
+    "tmdbId": 36243,
+    "tmdbTipo": "tv",
+    "imdbId": "tt1847445",
+    "thumb": "https://image.tmdb.org/t/p/w500/3Ngmk2kNh6JTdqPwMdiZvDSdlGH.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/xF2v9Piv8HidnAH6uXwehz0efvp.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/2di4qjgonKR1hzSJc9dS5fF4MSm.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/wgJhWCArBmAA93ymRah4UmjXuHW.png",
+    "desc": "A história segue o protagonista sem nome que é um estudante do terceiro ano da faculdade. O protagonista olha para os primeiros anos de sua vida universitária e suas aventuras com um clube particular. Um anime meio insano e completamente imprevisivel.",
+    "genre": [
+      "Animação",
+      "Comédia",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "runtime": 25,
     "rating": 8.3,
-    "popularity": 12,
+    "popularity": 11.5,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Animação",
     "seasons": [
       {
         "season": 1,
@@ -1089700,13 +1089303,27 @@
   {
     "title": "Yowamushi Pedal",
     "year": 2013,
+    "tmdbId": 61441,
+    "tmdbTipo": "tv",
+    "imdbId": "tt2942228",
+    "thumb": "https://image.tmdb.org/t/p/w500/iV1EtFWsdS8a1fSiF5ashiCISPg.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/9ecb5HvHZU8IBL2IEIElRiadEaN.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/bXDNHfnmMh4S1EWtApA2y59luf4.png",
+    "desc": "Sakamichi Onoda é um estudante do primeiro ano da Escola de Ensino Médio Sohoku, é muito tímido e fã de animes. Ele bem que tentou entrar para o clube de pesquisa de anime da sua escola, mas quando conhece Shunsuke Imaizumi, um ciclista que ficou conhecido ainda no ginasial, e Shoukichi Naruko, que venceu o Campeonato de Cliclismo de Kansai, Sakamichi decide se juntar ao clube de ciclismo competitivo. O que não falta são desafios, um treinamento muito rigoroso, mas com o apoio de seus amigos todo o talento de Sakamichi para o ciclismo começa a despertar...",
+    "genre": [
+      "Comédia",
+      "Animação",
+      "Drama"
+    ],
     "age": "12",
+    "runtime": 24,
     "rating": 7.2,
-    "popularity": 38,
+    "popularity": 41.6,
     "audios": [
       "legendado"
     ],
-    "group": "Séries",
+    "group": "Séries | Comédia",
     "seasons": [
       {
         "season": 1,
