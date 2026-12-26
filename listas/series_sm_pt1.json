@@ -51469,20 +51469,27 @@
   {
     "title": "A Casa do Dragão",
     "year": 2022,
+    "tmdbId": 94997,
+    "tmdbTipo": "tv",
+    "imdbId": "tt11198330",
     "thumb": "https://image.tmdb.org/t/p/w500/oKJDm4QCKbp6mR4FnxXrFlPJP8Y.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/vIprMXDcEruwpW4aL5PMTQrkljb.png",
+    "desc": "200 anos antes dos eventos de \"Game of Thrones\", os Targaryen estavam no ápice de seu poder, tendo inúmeros dragões sob seu comando, mas nem tudo dura para sempre. O início do fim da dinastia Targaryen.",
     "genre": [
-      "Ficção e fantasia",
+      "Sci-Fi & Fantasy",
       "Drama",
-      "Ação e aventura"
+      "Action & Adventure"
     ],
     "age": "16",
     "rating": 8.4,
-    "popularity": 72,
+    "popularity": 81.7,
     "audios": [
       "dublado",
       "legendado"
     ],
-    "group": "Séries | Ficção e fantasia",
+    "group": "Séries | Sci-Fi & Fantasy",
     "seasons": [
       {
         "season": 1,
@@ -134089,14 +134096,21 @@
   {
     "title": "As Bruxas Mayfair de Anne Rice",
     "year": 2023,
+    "tmdbId": 207863,
+    "tmdbTipo": "tv",
+    "imdbId": "tt15428778",
     "thumb": "https://image.tmdb.org/t/p/w500/hcGhWkbY2885PFAGSiWgsnEFBTY.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/dST2cvC7nBMMmLSONfmSo3drIJI.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/gfVkN4xrrtq1r1IS9G4qw23JsAm.png",
+    "desc": "Rowan Fielding, uma jovem neurocirurgiã intuitiva, descobre que ela é a improvável herdeira de uma família de bruxas. Enquanto ela lida com seus novos poderes, ela deve lidar com uma presença sinistra que assombra sua família há gerações.",
     "genre": [
       "Drama",
-      "Ficção e fantasia"
+      "Sci-Fi & Fantasy"
     ],
     "age": "16",
     "rating": 7.3,
-    "popularity": 18,
+    "popularity": 19.1,
     "audios": [
       "dublado",
       "legendado"
@@ -173634,16 +173648,23 @@
   {
     "title": "Avatar: Os Sete Refúgios",
     "year": 2026,
+    "tmdbId": 284833,
+    "tmdbTipo": "tv",
+    "imdbId": "tt35854736",
     "thumb": "https://image.tmdb.org/t/p/w500/l8qbsNAr1CZK2tZ60l5lrJdT5mW.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/z0Y4vjd0WhMdWYEySd6wooVQQaH.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/r5tJBEUIPvQTl8nwYcN4Tokx8UR.png",
+    "desc": "Após um cataclismo global, uma jovem descobre ser o novo Avatar - agora rotulada como a Destruidora, não uma salvadora. Caçada por humanos e espíritos, ela e sua gêmea há muito perdida precisam descobrir suas origens e salvar a humanidade do colapso.",
     "genre": [
       "Animação",
-      "Ação e aventura",
-      "Ficção e fantasia",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
       "Família"
     ],
     "age": "12",
-    "rating": 8.8,
-    "popularity": 19,
+    "rating": 8.9,
+    "popularity": 33.3,
     "audios": [
       "dublado"
     ],
@@ -334670,18 +334691,27 @@
   {
     "title": "Ahsoka",
     "year": 2023,
+    "tmdbId": 114461,
+    "tmdbTipo": "tv",
+    "imdbId": "tt13622776",
     "thumb": "https://image.tmdb.org/t/p/w500/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/mvoW41kdSxiobGZ9ONL1Tqrpt3h.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/9bZWUWW5wvGkbAbjDqga1r7j6ol.png",
+    "desc": "Situada após a queda do Império, a série segue a ex-cavaleira Jedi Ahsoka Tano enquanto ela investiga uma ameaça emergente a uma galáxia vulnerável.",
     "genre": [
-      "Ficção e fantasia",
-      "Ação e aventura"
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Drama",
+      "War & Politics"
     ],
     "age": "14",
     "rating": 7.4,
-    "popularity": 17,
+    "popularity": 16.7,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Ficção e fantasia",
+    "group": "Séries | Sci-Fi & Fantasy",
     "seasons": [
       {
         "season": 1,
@@ -476510,21 +476540,14 @@
   {
     "title": "Bad Monkey",
     "year": 2024,
-    "tmdbId": 130853,
-    "tmdbTipo": "tv",
-    "imdbId": "tt15203646",
-    "thumb": "https://image.tmdb.org/t/p/w500/gZBkZMV4covtVRV5k06gZGrmIfW.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/eCNkqS4OWVKmPTjFmL2CWYhlVOL.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/nlC7NBnGUldLF1JFvkuwZsrOj6t.png",
-    "desc": "Um investigador que se tornou vigilante sanitário no sul da Flórida é arrastado para um mundo de ganância e corrupção após um turista encontrar um braço decepado durante uma pescaria. E sim, há um macaco.",
+    "thumb": "https://image.tmdb.org/t/p/w500/aUayfOi4dlABgsmBfND0oi2IIDc.jpg",
     "genre": [
       "Comédia",
       "Crime"
     ],
     "age": "16",
     "rating": 7.2,
-    "popularity": 15.8,
+    "popularity": 80,
     "audios": [
       "dublado"
     ],
@@ -510721,13 +510744,20 @@
   {
     "title": "Beast Games",
     "year": 2024,
-    "thumb": "https://image.tmdb.org/t/p/w500/uONNLS4aNm13jKGwhpCBub7PLoy.jpg",
+    "tmdbId": 249522,
+    "tmdbTipo": "tv",
+    "imdbId": "tt31812476",
+    "thumb": "https://image.tmdb.org/t/p/w500/cS9OE5qZDpZkUhrOBX6hnGZp1z1.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/mWuaeoZRAWTYf8mZYDZFcu0OQwn.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/8792dLaoE0r74vcq8xWW4L4qcSy.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/7aJ1Vtg52cInnSIpBnzose6YFvE.png",
+    "desc": "Da mente inovadora de MrBeast, vem aí uma nova série de competição cheia de recordes chamada Beast Games. Incríveis 1.000 participantes competirão em desafios físicos e mentais eletrizantes pela chance de ganhar o grande prêmio de 5 milhões de dólares. Semana a semana, os competidores usarão sua força e inteligência para continuar no jogo, na esperança de se tornarem o vencedor multimilionário!",
     "genre": [
       "Reality"
     ],
     "age": "L",
     "rating": 7.3,
-    "popularity": 15,
+    "popularity": 13.2,
     "audios": [
       "dublado"
     ],
@@ -557649,15 +557679,23 @@
   {
     "title": "Black Clover",
     "year": 2017,
+    "tmdbId": 73223,
+    "tmdbTipo": "tv",
+    "imdbId": "tt7441658",
     "thumb": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/AgdCexenwV8pVNkw9zuDffgJKFp.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
+    "desc": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
     "genre": [
       "Animação",
-      "Ação e aventura",
-      "Ficção e fantasia"
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
     ],
     "age": "14",
+    "runtime": 24,
     "rating": 8.5,
-    "popularity": 41,
+    "popularity": 52.1,
     "audios": [
       "dublado",
       "legendado"
@@ -670757,14 +670795,24 @@
   {
     "title": "Campus Drivers",
     "year": 2026,
+    "tmdbId": 303044,
+    "tmdbTipo": "tv",
+    "imdbId": "tt39943756",
     "thumb": "https://image.tmdb.org/t/p/w500/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/oaWJm4brEMSWBmQIB73DFxsU683.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/yQHskBQhYsnxcoRsYHESSOUaRja.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/yIZq5hr4ztF5ntlGv1QsgwgvBfT.png",
+    "desc": "Loïs chega a Belrose com Max, o amor de sua vida. Lane, criador do Campus Drivers, o aplicativo mais badalado do campus, é conhecido por nunca se apegar a ninguém. O caminho dos dois jamais deveria se cruzar, mas alguns encontros mudam tudo e reabrem feridas do passado. Quando o amor surge onde menos se espera, nada mais é certo.",
+    "genre": [
+      "Drama"
+    ],
     "age": "16",
-    "rating": 7.6,
-    "popularity": 31,
+    "rating": 7.7,
+    "popularity": 51.3,
     "audios": [
       "dublado"
     ],
-    "group": "Séries",
+    "group": "Séries | Drama",
     "seasons": [
       {
         "season": 1,
@@ -697124,22 +697172,15 @@
   {
     "title": "Carrie, a Estranha",
     "year": 2026,
-    "tmdbId": 288673,
-    "tmdbTipo": "tv",
-    "imdbId": "tt11540908",
     "thumb": "https://image.tmdb.org/t/p/w500/pgi67D7ERtedbywBHXY9Tj2vk2L.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/jCo3lBGQVUVlUtC4tWc5CAoPtZT.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/hnRM4WBUqSCNRKVIIgBTjGRAj63.png",
-    "desc": "Após a morte abrupta e inesperada de seu pai arremessá-la no ecossistema implacável de um colégio público, Carrie é forçada a lidar com um escândalo de cyberbullying que destrói sua comunidade, a pressão implacável e a crueldade casual da era das redes sociais, e o despertar de misteriosos poderes telecinéticos que surgem com a chegada de sua adolescência.",
     "genre": [
       "Mistério",
       "Drama",
-      "Sci-Fi & Fantasy"
+      "Ficção e fantasia"
     ],
     "age": "18",
     "rating": 8.2,
-    "popularity": 22.9,
+    "popularity": 19,
     "audios": [
       "dublado"
     ],

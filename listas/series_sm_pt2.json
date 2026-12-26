@@ -6680,20 +6680,13 @@
   {
     "title": "Euphoria",
     "year": 2019,
-    "tmdbId": 85552,
-    "tmdbTipo": "tv",
-    "imdbId": "tt8772296",
     "thumb": "https://image.tmdb.org/t/p/w500/cQMOyNLS1RsQIMlmVR6MEk2fvii.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/aJN0VtMbtYndK0M0XoaoKBoAzPu.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/mez2Z3WqlPKNXpi7mWoiiE5guE9.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/ZMbhqWtgCCil2ZDqkZRbGj62yn.png",
-    "desc": "Um grupo de estudantes do ensino médio lida com diferentes situações típicas da idade como drogas, sexo, busca pela identidade, traumas, comportamento nas redes sociais e amizade.",
     "genre": [
       "Drama"
     ],
     "age": "18",
     "rating": 8.3,
-    "popularity": 54.7,
+    "popularity": 55,
     "audios": [
       "dublado"
     ],
@@ -711878,14 +711871,20 @@
   {
     "title": "Monstro: A História de Lizzie Borden",
     "year": 2026,
+    "tmdbId": 299939,
+    "tmdbTipo": "tv",
     "thumb": "https://image.tmdb.org/t/p/w500/cLP2z0O78DLiMqH8pvtB8EYq8KY.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/m97hzwX4ZmkMVB6Drky8fwg635n.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/lKmJ6iQUckMTciL7Dz9kr1XMxDH.png",
+    "desc": "Presa em um lar cruel da era vitoriana, Lizzie Borden mata os pais em um crime sangrento que abala o país.",
     "genre": [
       "Drama",
       "Crime"
     ],
     "age": "18",
-    "rating": 7.1,
-    "popularity": 22,
+    "rating": 7,
+    "popularity": 27.5,
     "audios": [
       "dublado"
     ],
@@ -831025,24 +831024,12 @@
   {
     "title": "Nove às Seis",
     "year": 2026,
-    "tmdbId": 310209,
-    "tmdbTipo": "tv",
-    "imdbId": "tt41743360",
     "thumb": "https://image.tmdb.org/t/p/w500/wRKzSp3u0SWqs4dihRttb8rJ1FW.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/y6vS0tG9uQPOU9y2YhuZ0Uga99c.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/tigIkwkOyi9LJAYqxjg3DgV2PZT.png",
-    "desc": "Acusada de incendiar um carro, Kang Yi-ji, gerente da Chronic Motors, pode perder seu cargo. Será possível encontrar amor e felicidade no trabalho?",
-    "genre": [
-      "Drama",
-      "Comédia"
-    ],
-    "rating": 4.5,
-    "popularity": 22.4,
+    "popularity": 16,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Drama",
+    "group": "Séries",
     "seasons": [
       {
         "season": 1,
@@ -977184,26 +977171,20 @@
   {
     "title": "O Senhor dos Anéis: Os Anéis de Poder",
     "year": 2022,
-    "tmdbId": 84773,
-    "tmdbTipo": "tv",
-    "imdbId": "tt7631058",
     "thumb": "https://image.tmdb.org/t/p/w500/8FPCnfOftiLTHg5wnJxVdtlF8EN.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/olVTtm7R65mlQKK7HMXFvYApBOP.png",
-    "desc": "Tendo início em uma época de relativa paz, a série acompanha um grupo de personagens que enfrenta o ressurgimento do mal na Terra-média. Das profundezas escuras das Montanhas de Névoa, das majestosas florestas de Lindon, do belíssimo reino da ilha de Númenor, até os confins do mapa, esses reinos e personagens criarão legados que permanecerão vivos muito além de suas partidas.",
     "genre": [
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
+      "Ação e aventura",
+      "Drama",
+      "Ficção e fantasia"
     ],
     "age": "14",
     "rating": 7.2,
-    "popularity": 144.5,
+    "popularity": 109,
     "audios": [
       "dublado",
       "legendado"
     ],
-    "group": "Séries | Action & Adventure",
+    "group": "Séries | Ação e aventura",
     "seasons": [
       {
         "season": 1,

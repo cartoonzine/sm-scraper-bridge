@@ -31720,14 +31720,7 @@
   {
     "title": "Only Murders in the Building",
     "year": 2021,
-    "tmdbId": 107113,
-    "tmdbTipo": "tv",
-    "imdbId": "tt11691774",
     "thumb": "https://image.tmdb.org/t/p/w500/cpwpCgSadr6BFSyY7PGs74PbiV9.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/sMPGLb2cjsE7K4T0h4Vsiv93V5J.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/13bQLSTb8R7aQPav9dnTUxg8fv9.png",
-    "desc": "Três desconhecidos que compartilham uma obsessão por crimes e de repente, se veem envolvidos em um quando investigam a misteriosa morte de um vizinho no prédio em que moram em Nova York.",
     "genre": [
       "Comédia",
       "Mistério",
@@ -31735,7 +31728,7 @@
     ],
     "age": "16",
     "rating": 8.4,
-    "popularity": 52.1,
+    "popularity": 174,
     "audios": [
       "dublado"
     ],
@@ -123328,15 +123321,22 @@
   {
     "title": "Overgeared",
     "year": 2026,
+    "tmdbId": 324502,
+    "tmdbTipo": "tv",
+    "imdbId": "tt43691353",
     "thumb": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/y599yjmKJoPEVGgUTyuHgixRbmV.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
+    "desc": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
     "genre": [
       "Animação",
-      "Ficção e fantasia",
-      "Ação e aventura"
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
     ],
     "age": "14",
-    "rating": 7.6,
-    "popularity": 37,
+    "rating": 7.7,
+    "popularity": 22.4,
     "audios": [
       "dublado",
       "legendado"
@@ -349889,24 +349889,13 @@
   {
     "title": "Rebelião",
     "year": 2026,
-    "tmdbId": 338215,
-    "tmdbTipo": "tv",
-    "imdbId": "tt38681839",
     "thumb": "https://image.tmdb.org/t/p/w500/9QbOaqffaOBJ56oa3oBaVQPQbU3.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/g1Jcct4mkdxsTqmV93JcPeQGMJB.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/wwdvtvoeDZhscSIqklE9EJufSKZ.png",
-    "desc": "Na Polônia recém-democrática de 1989, um presidiário e um político em ascensão precisam evitar um banho de sangue em uma prisão de Mroki, onde velhos hábitos se recusam a morrer.",
-    "genre": [
-      "Drama"
-    ],
     "age": "16",
-    "rating": 6,
-    "popularity": 20.3,
+    "popularity": 11,
     "audios": [
       "dublado"
     ],
-    "group": "Séries | Drama",
+    "group": "Séries",
     "seasons": [
       {
         "season": 1,
@@ -558610,14 +558599,7 @@
   {
     "title": "Slow Horses",
     "year": 2022,
-    "tmdbId": 95480,
-    "tmdbTipo": "tv",
-    "imdbId": "tt5875444",
     "thumb": "https://image.tmdb.org/t/p/w500/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/bDfboQUb45Cv9MYyVBDZw8M8xSM.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/peE0Gab2MWjXPlAYhakxjHciNPr.png",
-    "desc": "Este drama perspicaz acompanha uma equipe disfuncional de agentes da MI5 – e seu chefe arrogante, o notório Jackson Lamb – enquanto navegam os mistérios e ilusões do mundo da espionagem para proteger a Inglaterra de forças sinistras.",
     "genre": [
       "Crime",
       "Drama",
@@ -558625,7 +558607,7 @@
     ],
     "age": "16",
     "rating": 8.1,
-    "popularity": 2053,
+    "popularity": 84,
     "audios": [
       "dublado"
     ],
@@ -601118,22 +601100,15 @@
   {
     "title": "Spider-Noir",
     "year": 2026,
-    "tmdbId": 220102,
-    "tmdbTipo": "tv",
-    "imdbId": "tt30460310",
     "thumb": "https://image.tmdb.org/t/p/w500/rfrzXSaiuvRMLo8PRQds0TfFrZC.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/reAZlLG6YMkBuxPT1XKuCH97TM1.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/zCzbj1q9etCRgedYakUcP01ZrtG.png",
-    "desc": "O detetive particular Ben Reilly é contratado para casos simples... até que gângsteres, monstros e uma misteriosa femme fatale tecem uma teia que o obriga a confrontar seu passado como o único super-herói de Nova York: O Spider.",
     "genre": [
       "Drama",
       "Mistério",
       "Crime"
     ],
     "age": "16",
-    "rating": 8.3,
-    "popularity": 23.1,
+    "rating": 8.2,
+    "popularity": 19,
     "audios": [
       "dublado"
     ],
@@ -624463,21 +624438,14 @@
   {
     "title": "Stick",
     "year": 2025,
-    "tmdbId": 248830,
-    "tmdbTipo": "tv",
-    "imdbId": "tt31710249",
     "thumb": "https://image.tmdb.org/t/p/w500/D7cxWHBj769OYsX9jpx9eb2Y9q.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/xuCl12ui7dtUkp0hN0SSqn92kPi.png",
-    "desc": "Pryce Cahill estava rumo à elite do golfe quando uma crise em campo arruinou sua carreira. Agora, aposta tudo para treinar Santi, uma promessa adolescente com enorme potencial, e talvez se salvar.",
     "genre": [
       "Comédia",
       "Drama"
     ],
     "age": "14",
     "rating": 7.3,
-    "popularity": 44.8,
+    "popularity": 42,
     "audios": [
       "dublado"
     ],
@@ -740823,22 +740791,15 @@
   {
     "title": "The Exiled Heavy Knight Knows How to Game the System",
     "year": 2026,
-    "tmdbId": 270603,
-    "tmdbTipo": "tv",
-    "imdbId": "tt33334216",
     "thumb": "https://image.tmdb.org/t/p/w500/flcyEjfwHECnqgXMGNZsajLg1rv.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/rQmzx7qyoK5YiXJHnv0jdgVlKyl.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/sNfKWE1bXZE6wUh0xXpWxMr9DNy.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/cViYa926pHMY1d1u5jkJkgmMugH.png",
-    "desc": "Elma Edvaughn nasceu em uma família prestigiosa de mestres espadachins, mas seu futuro se despedaça quando ele desperta a chamada classe \"falha\" de Cavaleiro Pesado. Deserdado e banido, ele recupera as memórias de outra vida. Munido de um conhecimento que ninguém mais possui, ele parte para reescrever seu destino e provar a força da classe \"mais fraca\".",
     "genre": [
       "Animação",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
+      "Ação e aventura",
+      "Ficção e fantasia"
     ],
     "age": "16",
-    "rating": 8.2,
-    "popularity": 24.6,
+    "rating": 7.8,
+    "popularity": 19,
     "audios": [
       "dublado",
       "legendado"
@@ -788097,13 +788058,21 @@
   {
     "title": "The Rainmaker",
     "year": 2025,
-    "thumb": "https://image.tmdb.org/t/p/w500/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+    "tmdbId": 256711,
+    "tmdbTipo": "tv",
+    "imdbId": "tt6151526",
+    "thumb": "https://image.tmdb.org/t/p/w500/q8l0lj20amBFi0SBs8NI9yJpaHq.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/rA3FoC8E5qinlxSlrwqVuXQW22V.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
+    "desc": "O jovem advogado Rudy Baylor está enfrentando um dos escritórios de advocacia mais poderosos do país.",
     "genre": [
       "Drama",
       "Mistério"
     ],
-    "rating": 7.8,
-    "popularity": 38,
+    "runtime": 43,
+    "rating": 7.7,
+    "popularity": 30.4,
     "audios": [
       "dublado"
     ],
@@ -836237,24 +836206,16 @@
   {
     "title": "Tokyo Revengers",
     "year": 2021,
-    "tmdbId": 105009,
-    "tmdbTipo": "tv",
-    "imdbId": "tt13196080",
     "thumb": "https://image.tmdb.org/t/p/w500/XbjlgUJknGCv7cNuinxdaFUFNt.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/a4MW4DzvP2eRizrx4OzOoIHu7Eg.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/g64O5YjZSeR6FAjPEeRzFvon50B.png",
-    "desc": "Num momento difícil da sua vida, Takemichi fica ainda pior ao saber que a menina que ele amava desde a época da escola foi morta pela gangue Tokyo Manji. No dia seguinte, ao esperar o trem na estação, Takemichi é empurrado nos trilhos. Mas, em vez de morrer, ele percebe que viajou no tempo, voltando para seus anos de escola. É a chance para Takemichi reescrever sua história e tentar evitar a morte da amada.",
     "genre": [
       "Animação",
-      "Action & Adventure",
+      "Ação e aventura",
       "Crime",
       "Drama"
     ],
     "age": "14",
-    "runtime": 24,
     "rating": 8.4,
-    "popularity": 50.7,
+    "popularity": 46,
     "audios": [
       "dublado",
       "legendado"
@@ -935839,21 +935800,14 @@
   {
     "title": "Uma Família da Pesada",
     "year": 1999,
-    "tmdbId": 1434,
-    "tmdbTipo": "tv",
-    "imdbId": "tt0182576",
     "thumb": "https://image.tmdb.org/t/p/w500/j28XGzAhvJNGWEHbYrzvREw7kKd.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/l7wShoIdIUwaDIbsHno9pO5MZXT.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/4gl00NPDu3y01X9w5AaMOa5cJ4M.png",
-    "desc": "A série animada apresenta as aventuras da família Griffin. O ignorante Peter e sua esposa Lois residem em Quahog, em Rhode Island e têm três filhos. Meg, a filha mais velha, é uma pária social, e o adolescente Chris é estranho e sem noção quando se trata do sexo oposto. O mais novo, Stewie, é um bebê gênio decidido a matar sua mãe e destruir o mundo. O cachorro falante, Brian, mantém Stewie sob controle enquanto toma martinis e resolve seus próprios problemas de vida.",
     "genre": [
       "Animação",
       "Comédia"
     ],
     "age": "16",
     "rating": 7.4,
-    "popularity": 1800.5,
+    "popularity": 329,
     "audios": [
       "dublado"
     ],
@@ -1085167,22 +1085121,14 @@
   {
     "title": "You and I Are Polar Opposites",
     "year": 2026,
-    "tmdbId": 278043,
-    "tmdbTipo": "tv",
-    "imdbId": "tt36034547",
     "thumb": "https://image.tmdb.org/t/p/w500/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/5p423VlhPXf7681XyZCL4khIJLl.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/9AZq9CARteSIRa5tOCy1yjeVhm5.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/pQNq6toEn7jSriHKZgnikofLNYJ.png",
-    "desc": "Suzuki é uma garota animada e sociável, apaixonada pelo colega Yusuke Tani. O problema é que ele é o oposto completo: quieto, reservado e indiferente ao que os outros pensam. Será que Suzuki conseguirá vencer sua timidez e se declarar, ou descobrirá que os opostos realmente não se atraem?",
     "genre": [
       "Animação",
       "Comédia"
     ],
     "age": "12",
-    "runtime": 24,
     "rating": 8.6,
-    "popularity": 20.1,
+    "popularity": 18,
     "audios": [
       "dublado",
       "legendado"

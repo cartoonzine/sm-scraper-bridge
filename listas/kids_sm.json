@@ -153809,16 +153809,23 @@
   {
     "title": "Avatar: Os Sete Refúgios",
     "year": 2026,
+    "tmdbId": 284833,
+    "tmdbTipo": "tv",
+    "imdbId": "tt35854736",
     "thumb": "https://image.tmdb.org/t/p/w500/l8qbsNAr1CZK2tZ60l5lrJdT5mW.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/z0Y4vjd0WhMdWYEySd6wooVQQaH.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/r5tJBEUIPvQTl8nwYcN4Tokx8UR.png",
+    "desc": "Após um cataclismo global, uma jovem descobre ser o novo Avatar - agora rotulada como a Destruidora, não uma salvadora. Caçada por humanos e espíritos, ela e sua gêmea há muito perdida precisam descobrir suas origens e salvar a humanidade do colapso.",
     "genre": [
       "Animação",
-      "Ação e aventura",
-      "Ficção e fantasia",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
       "Família"
     ],
     "age": "12",
-    "rating": 8.8,
-    "popularity": 19,
+    "rating": 8.9,
+    "popularity": 33.3,
     "audios": [
       "dublado"
     ],
@@ -259421,15 +259428,23 @@
   {
     "title": "Black Clover",
     "year": 2017,
+    "tmdbId": 73223,
+    "tmdbTipo": "tv",
+    "imdbId": "tt7441658",
     "thumb": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/AgdCexenwV8pVNkw9zuDffgJKFp.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
+    "desc": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
     "genre": [
       "Animação",
-      "Ação e aventura",
-      "Ficção e fantasia"
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
     ],
     "age": "14",
+    "runtime": 24,
     "rating": 8.5,
-    "popularity": 41,
+    "popularity": 52.1,
     "audios": [
       "dublado",
       "legendado"
@@ -787654,15 +787669,22 @@
   {
     "title": "Overgeared",
     "year": 2026,
+    "tmdbId": 324502,
+    "tmdbTipo": "tv",
+    "imdbId": "tt43691353",
     "thumb": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
+    "bannerThumb": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+    "previewThumb": "https://image.tmdb.org/t/p/w1280/y599yjmKJoPEVGgUTyuHgixRbmV.jpg",
+    "logo": "https://image.tmdb.org/t/p/w500/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
+    "desc": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
     "genre": [
       "Animação",
-      "Ficção e fantasia",
-      "Ação e aventura"
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
     ],
     "age": "14",
-    "rating": 7.6,
-    "popularity": 37,
+    "rating": 7.7,
+    "popularity": 22.4,
     "audios": [
       "dublado",
       "legendado"
@@ -1012675,24 +1012697,16 @@
   {
     "title": "Tokyo Revengers",
     "year": 2021,
-    "tmdbId": 105009,
-    "tmdbTipo": "tv",
-    "imdbId": "tt13196080",
     "thumb": "https://image.tmdb.org/t/p/w500/XbjlgUJknGCv7cNuinxdaFUFNt.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/a4MW4DzvP2eRizrx4OzOoIHu7Eg.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/g64O5YjZSeR6FAjPEeRzFvon50B.png",
-    "desc": "Num momento difícil da sua vida, Takemichi fica ainda pior ao saber que a menina que ele amava desde a época da escola foi morta pela gangue Tokyo Manji. No dia seguinte, ao esperar o trem na estação, Takemichi é empurrado nos trilhos. Mas, em vez de morrer, ele percebe que viajou no tempo, voltando para seus anos de escola. É a chance para Takemichi reescrever sua história e tentar evitar a morte da amada.",
     "genre": [
       "Animação",
-      "Action & Adventure",
+      "Ação e aventura",
       "Crime",
       "Drama"
     ],
     "age": "14",
-    "runtime": 24,
     "rating": 8.4,
-    "popularity": 50.7,
+    "popularity": 46,
     "audios": [
       "dublado",
       "legendado"
@@ -1075054,22 +1075068,14 @@
   {
     "title": "You and I Are Polar Opposites",
     "year": 2026,
-    "tmdbId": 278043,
-    "tmdbTipo": "tv",
-    "imdbId": "tt36034547",
     "thumb": "https://image.tmdb.org/t/p/w500/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg",
-    "bannerThumb": "https://image.tmdb.org/t/p/w1280/5p423VlhPXf7681XyZCL4khIJLl.jpg",
-    "previewThumb": "https://image.tmdb.org/t/p/w1280/9AZq9CARteSIRa5tOCy1yjeVhm5.jpg",
-    "logo": "https://image.tmdb.org/t/p/w500/pQNq6toEn7jSriHKZgnikofLNYJ.png",
-    "desc": "Suzuki é uma garota animada e sociável, apaixonada pelo colega Yusuke Tani. O problema é que ele é o oposto completo: quieto, reservado e indiferente ao que os outros pensam. Será que Suzuki conseguirá vencer sua timidez e se declarar, ou descobrirá que os opostos realmente não se atraem?",
     "genre": [
       "Animação",
       "Comédia"
     ],
     "age": "12",
-    "runtime": 24,
     "rating": 8.6,
-    "popularity": 20.1,
+    "popularity": 18,
     "audios": [
       "dublado",
       "legendado"
