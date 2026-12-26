@@ -246,7 +246,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/f35955c5e69c803fa814e6697b3fb7c9/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/AMC%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g4/AMC%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FheJjFC3RXqo70ON0kfGU0g%2Famc%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798261576%2FdTT2nOXt5kgufkHw8RAPQQ%2Famc%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -257,7 +257,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/Animal%20Planet%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/481a07d2467e36111fa17b86de450929/error.txt?format=m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FiOfKl0MXig0cPftFmoXq3w%2Fanimal-planet%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798261576%2FhRuecr9xL6syGjUikIDLKg%2Fanimal-planet%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -352,7 +352,7 @@
       "https://live.lixe.net/hls/g4/BAND%20NEWS%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20NEWS%2B%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FEzpFqJWQKI9mD49SSGVYxA%2Fband-news%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265173%2FBXR5Ytfj2hx-8kHAO5ZIXA%2Fband-news%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -373,7 +373,8 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/3b3968492ba267dc89593c78be99ff98/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g1/BAND%20RJ%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20RJ%20TV/index.m3u8",
-      "https://grupoa.satlabscloud.com.br/BAND_RIO/tracks-v1a1/mono.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx"
+      "https://grupoa.satlabscloud.com.br/BAND_RIO/tracks-v1a1/mono.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798257976%2FHHzEZ0EP34N8FBUdj7wW3Q%2Fband-rj%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -406,7 +407,7 @@
       "https://live.lixe.net/hls/g3/BAND%20HDTV%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FUE4L3Lt3K-QO0hVoNcZExQ%2Fband-sp%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265174%2F8MtfgOKKKXXz4WDjkWb_1Q%2Fband-sp%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -421,7 +422,7 @@
       "https://video41.mais.uol.com.br/live/290.mpd",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/d98df4182742a758749d07aa950b0139/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FEFBjhULR2TxDlrjOueD3iQ%2Fband-sports%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265173%2F5owOOO_oCLfmPLCdO2ZyoA%2Fband-sports%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -509,7 +510,7 @@
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162811.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83533.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162810.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FJ-TKfCsPuc5NOH5VUJhz8w%2Fcanal-do-boi%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265173%2F1X6NAhCD2T47HtyHVKpN2Q%2Fcanal-do-boi%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -584,7 +585,7 @@
     "logo": "https://img.faz-o-eli.online/cancaonova.png",
     "urls": [
       "https://live.lixe.net/hls/g3/Cancao%20Nova%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FVFW_Eg5dQWsv0-kuFmz8tQ%2Fcancao-nova%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265174%2FVrGSV7FNhNRF4QKIbZzTSw%2Fcancao-nova%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -597,7 +598,7 @@
       "https://live.lixe.net/hls/g3/CN%20Cartoon%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/f2f17c940d48ea1ee79f303e5e7e40a1/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/CN%20Cartoon%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FvTENzzLUWjJ9ujMK7L7Mig%2Fcartoon-network%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798261576%2FcOLpJBS9N3BuMVVGRLaITA%2Fcartoon-network%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -608,7 +609,7 @@
     "urls": [
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/9beacdd114477d7e7c92fc6ebac51865/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Cartoonito%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063537%2FGaVtPiMgFT8Kc7mtCl1RuA%2Fcartoonito%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798261576%2F3SSiZ2lVKYbvn1pzWO0Czw%2Fcartoonito%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -618,8 +619,7 @@
     "logo": "https://img.faz-o-eli.online/cazetv.png",
     "urls": [
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/fd8a3894c47c13f0bcc21e4d324b227c/error.txt?format=m3u8",
-      "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/240p-cc/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2F5kzrqXe8amL2jKN8fWAvLg%2Fcaze-tv%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/240p-cc/index.m3u8"
     ]
   },
   {
@@ -658,8 +658,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/CineMax%20UHD%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/7d3b926496f8e64a56440c20e6a07ba7/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g5/CineMax%20UHD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063536%2FDvM4ZJBJv9akKVMYIkgkdw%2Fcinemax%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://live.lixe.net/hls/g5/CineMax%20UHD%20TV/index.m3u8"
     ]
   },
   {
@@ -682,7 +681,7 @@
       "https://live.lixe.net/hls/g3/CNN%20BRASIL%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/9619646050da93e9ce36963ddcf75442/error.txt?format=m3u8",
       "https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063538%2FhPyreA_r0GjjyglGMPy_Ww%2Fcnn-brasil%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265175%2FQCZSVZ0XKLjW05aA3hgeng%2Fcnn-brasil%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -742,7 +741,7 @@
     "urls": [
       "https://live.lixe.net/hls/g3/DISCOVERY%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/2fcae5a1949e0a386dd163b0a9d436a2/error.txt?format=m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063538%2FOKoGX0cEdApW7XCnUeUCrQ%2Fdiscovery-channel%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265175%2FCCXPqYc36d_uJbkNZqPkfA%2Fdiscovery-channel%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -778,7 +777,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/9a5f35330550da4f01b470b16a087d26/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g6/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063538%2FYYCeKSQvpkBKnmIk25U6yw%2Fdiscovery-kids%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265175%2FbWP_seULQZCp_qDTNuWC3Q%2Fdiscovery-kids%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -790,7 +789,7 @@
       "https://eitvplay.appmembers.com.br/event37/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/fd0f0249b564008077b3d3fa05af306b/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20SCIENCE%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063537%2Ft5SL4Me4orSVSr68TPxWHw%2Fdiscovery-science%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265175%2F1pfVbXuiwNI1korgeUNEMA%2Fdiscovery-science%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -805,7 +804,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/a0ab204a2e229bcdd8f87d92780e3057/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g5/DISCOVERY%20THEATER%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063537%2FCADebnDrxr_zXGYF8zopSw%2Fdiscovery-theater%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265175%2FzEkc3LlFxsR0GCcOhdGqOw%2Fdiscovery-theater%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -818,7 +817,7 @@
       "https://eitvplay.appmembers.com.br/event36/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/867f90a0670d9c8e5de5b627f39e4027/error.txt?format=m3u8",
       "https://grupoa.satlabscloud.com.br/DISCOVERY_TURBO_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063538%2Fiz7PJSGA7mJgJw1cfI43hQ%2Fdiscovery-turbo%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265175%2FIAW2dqsjsaadKrEweFNQ_A%2Fdiscovery-turbo%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1306,7 +1305,7 @@
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83568.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83502.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2FxCJAPAxMHQG6WSWc25HubQ%2Fglobo-rj%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265177%2Ft1KwLCXh_lkuUu8ee4L-vA%2Fglobo-rj%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1375,7 +1374,7 @@
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83510.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/151058.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2FSQE0d0Iub6RLYPuc5Ierdw%2Fglobo-sp%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265177%2FxvsTQ8M7LYCZ5JTgI7X7_A%2Fglobo-sp%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1608,7 +1607,7 @@
       "https://live.lixe.net/hls/g3/HBO%20DUB.%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%2B%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2FQQNQ24n3Gq0SD7lyC3mv6A%2Fhbo%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FCsgGgYO5lTnO5KaLftOexg%2Fhbo%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1623,7 +1622,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/8e0f327e315d5c286eea5009e7334f07/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2FwqYSOc9E-BUkZIiSeNc77Q%2Fhbo-family%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FZaT7qkuT2QIZ2Ux9REXMBQ%2Fhbo-family%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1637,7 +1636,7 @@
       "https://cdn-rs1.satlabscloud.com.br/HBO_MUNDI_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/c0c7c2a444c6fed2832bc63addc4f73f/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063540%2FMgUnXNA-GrGP2oib9W6kuw%2Fhbo-mundi%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FIAqQ5PkatDuswmv4NTRE_A%2Fhbo-mundi%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1651,7 +1650,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/89c23bc2ad1d6759f7f3979c451d3b72/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2Fo8H1QWUqwgEG_D1u8RXLSQ%2Fhbo-100062%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FO9HCUGkEMyLHYOddllMREg%2Fhbo-100062%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1665,7 +1664,7 @@
       "https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/50af95832f426b4d3199190f1492fc56/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2F8xI3O-2VI7VkJi2ld6rO5A%2Fhbo-pop%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FVBkFow3HXhvggmMZCVMFWQ%2Fhbo-pop%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1680,7 +1679,7 @@
       "https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
       "https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/HBO_SIGNATURE/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2FaRmoPefLv2u-SCwVUrw2Tw%2Fhbo-signature%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FBcQxI6WRb_4dOJM5YYNEVQ%2Fhbo-signature%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1707,7 +1706,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/4f56dc7573deb6c10574fb61949d3c21/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g2/HBO%202%20UHD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2FU6e1gbPUhSbcCFuxBFMEcg%2Fhbo-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FzxthOOtK-U6aeNSFVpumgg%2Fhbo-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1720,7 +1719,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/c197655f8083e24041f3111a5316b8d8/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/HGTV%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/HGTV_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063539%2F_tgawb3f6QM3X7xHtxRwyQ%2Fhgtv%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FnPxexWRl4pkXoppY4KDaXg%2Fhgtv%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1746,7 +1745,7 @@
       "https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/f0737747770638f112041ce785f537ce/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/H2%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063540%2FCkhY_kozCyQWdc0F1ect9Q%2Fhistory-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265178%2FkWRx-UrJkjo7xV4QEmztyg%2Fhistory-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -1814,7 +1813,7 @@
     "urls": [
       "https://live.lixe.net/hls/g1/LIFE%20TIME%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/LIFE%20TIME%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063540%2FIyP4CBQRkxp6dsf9rH34qw%2Flifetime%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265179%2F-n0dPEcsnu71jPLHUHrJ5A%2Flifetime%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2049,7 +2048,7 @@
       "https://live.lixe.net/hls/g3/PREMIERE%202%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/f3d9505689dc936230b17108aba39295/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%202%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FU5Dq4P3uIMW6t3DtZ8a4wQ%2Fpremiere-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265180%2FWBen1R2y9Cr3esciSQMERQ%2Fpremiere-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2062,8 +2061,7 @@
       "https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/58d1597fa85dac81d666ad720b91b5e4/error.txt?format=m3u8",
-      "https://live.lixe.net/hls/g3/PREMIERE%203%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FrUDxShMvBc7gk-A0YR2Zww%2Fpremiere-3%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://live.lixe.net/hls/g3/PREMIERE%203%20HD%20TV/index.m3u8"
     ]
   },
   {
@@ -2077,7 +2075,7 @@
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/7f37385ae3fe7c7d96d0406de830256d/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%204%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FnqWXTPR8woX9fWKGl2YtkQ%2Fpremiere-4%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798261583%2FS2EYm4ekU6JsN8xRGMEUMg%2Fpremiere-4%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2091,7 +2089,7 @@
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/eb18ea4a043d73a6bc88cd44d1540246/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/PREMIERE%205%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FKny3l44wttzkFPyiQhXBTg%2Fpremiere-5%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265180%2F1dO1R4Yf6VbeQHVMqsyJSQ%2Fpremiere-5%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2104,7 +2102,7 @@
       "https://live.lixe.net/hls/g3/PREMIERE%206%20HD%2B%20TV/index.m3u8",
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/0bmtb2fxcj/out/v1/b5f50c3632264d32bf857652f631b0fb/cenc.mpd",
       "https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FtUY2vBMWFUZ0_1qwV0S7Kw%2Fpremiere-6%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265180%2F7FZrcBMc2NcoTX_1X8jPnA%2Fpremiere-6%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2115,7 +2113,7 @@
     "urls": [
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/joij38hkop/out/v1/c920c9b42af24588a253530ed2cbd6eb/cenc.mpd",
       "https://live.lixe.net/hls/g3/PREMIERE%207%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FQPZSJPT1hh6_loDEl7N79Q%2Fpremiere-7%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265180%2FPWUxjX-c473m7sGY6xiSKg%2Fpremiere-7%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2225,7 +2223,6 @@
     "logo": "https://1.embedcanaisdetv.com/images/record.png",
     "urls": [
       "https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "http://offthesun.net:80/live/Q95xJg/7gkKXe/165428.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162765.m3u8"
     ]
@@ -2278,7 +2275,7 @@
       "https://live.lixe.net/hls/g3/Record%20News%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g1/Record%20News%20HD%20TV/index.m3u8",
       "https://offthesun.net/live/Q95xJg/7gkKXe/83309.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FRn4DHd0KRhdB2AOflcX56Q%2Frecord-news%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265181%2Fh9BoggpHgvL2C3e2cNnWfA%2Frecord-news%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2338,7 +2335,7 @@
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/162663.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/151036.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2F21xAxhdsevknTk4N9biezg%2Frecord-sp%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265181%2FU_Rb0Ewhwu_SMcIyXs3M3w%2Frecord-sp%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2399,7 +2396,7 @@
     "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rede-gospel-br.png",
     "urls": [
       "https://live.lixe.net/hls/g3/TV%20Rede%20Gospel%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2F-3eXDO17NSMjLTvzOb7dVg%2Frede-gospel%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265181%2FeXtdaDc23dFh87wN5mBKHA%2Frede-gospel%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2418,7 +2415,7 @@
     "logo": "https://pixcdn.cfd/stella/img/aUK9JR/logo.png",
     "urls": [
       "https://live.lixe.net/hls/g3/Rede%20Super%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2FWtmvKn0dDB9ml8sdIhKSww%2Frede-super%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265181%2F3TGSbFT62i29omUpG7SUqA%2Frede-super%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2444,7 +2441,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/d0c4732d89e2966d81f7b36a395997a1/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8",
       "https://offthesun.net/live/Q95xJg/7gkKXe/83253.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2F0DksLBqUCdg2hUKDj-sgoQ%2Fredetv-plus%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798261584%2FKczNwikErI8LSvnfaPPprA%2Fredetv-plus%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2534,7 +2531,7 @@
       "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
       "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
       "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063542%2FfYQ-FGoeEBqQohXsR7HmxQ%2Fsbt-news%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265182%2F_PDErGuIbhw_JaDaaafVvg%2Fsbt-news%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2577,7 +2574,7 @@
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/83517.m3u8",
       "http://offthesun.net:80/live/Q95xJg/7gkKXe/165438.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063541%2F6DxR0BPlhW5FeJx3gKZ1Cw%2Fsbt-rj%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265181%2Ftyv5LTDqamYZUSwOIWEMcw%2Fsbt-rj%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2719,7 +2716,7 @@
       "https://live.lixe.net/hls/g3/SPACE%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/60fe102ceee71c9959d9e49a6c92b553/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063542%2F4hbfKtSwN-N4Yp8jb4SwEQ%2Fspace%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2FkRnmVWVT8Wo5VghctHe23Q%2Fspace%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2809,7 +2806,7 @@
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/7cea6786091938c54f9264a5debc1dd3/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/SporTV2%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063542%2FDh6D9FbVEfCZXzy1U131yQ%2Fsportv-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2FtmbDy_UDX-vD2tEvlnXtjw%2Fsportv-2%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2823,7 +2820,7 @@
       "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/14e0b643dbb3416adec5f96373c3312e/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/SporTV3%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063542%2FD40Ss7Zp1jyl00RtjMlqmg%2Fsportv-3%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2F4EX3A5NOfwpoyvO5nXYsgQ%2Fsportv-3%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2857,7 +2854,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/11aff5f5efd1d769301c0cc370abc3bd/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g1/TCM%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/TCM%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2F_q0I1JkidosX-7knwN4t4Q%2Ftcm%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2FvOAfkR-f8K_VeyW48tJCqA%2Ftcm%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2970,7 +2967,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/1fb05e0404e34ca996342e3cc28d948e/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8",
       "https://grupoa.satlabscloud.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2FyrQn2UdzYyoHzb0QNkRd_Q%2Ftnt%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2F9-Orofw31A3l75NCSNMUOQ%2Ftnt%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -2983,7 +2980,7 @@
       "https://eitvplay.appmembers.com.br/event157/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/5393660e69a90704edd6f51add7aabd9/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2FK8oHxpX5w8mJy3LEctWVXg%2Ftnt-novelas%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2F5X9OfKgaX4CPKNjvMXXrCQ%2Ftnt-novelas%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -3023,7 +3020,7 @@
       "https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%2B%20TV/index.m3u8",
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/7f989706d40f286f17208a8b9797a7c6/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2FfivxbnUSHNAmxvZ-8wjDEw%2Ftnt-series%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2F4jmw6yI3FaGbWBMIgl5vbg%2Ftnt-series%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -3034,7 +3031,7 @@
     "urls": [
       "https://eitvplay.appmembers.com.br/event49/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
       "https://live.lixe.net/hls/g3/Tooncast%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2FjgNUs6JaKMPTreNVI1zt1w%2Ftooncast%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2Fk3vwV0C19-MD4kCcGApGqA%2Ftooncast%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -3055,7 +3052,7 @@
     "urls": [
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/33836106c22faa241af65d510d7b91d3/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TV%20Aparecida%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2F6WcotHdkuScqCuPXA15T4Q%2Ftv-aparecida%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2FSmSUWXVQ1QJLsdPN1hN8ew%2Ftv-aparecida%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -3065,7 +3062,7 @@
     "logo": "https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp",
     "urls": [
       "https://tvbrasil-stream.ebc.com.br/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2Fv1noCzoFEICFCSvk2vd39g%2Ftv-brasil%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265183%2FzaaLoT37vgEtshdYPc4F9Q%2Ftv-brasil%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -3193,7 +3190,7 @@
       "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8",
       "https://live.lixe.net/hls/g6/Gazeta%20HD%20TV/index.m3u8",
       "https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2FE87ccTQoaYnCgvGPAOXlJw%2Ftv-gazeta%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265184%2F05P2GRHPfzOjU5m5xChovw%2Ftv-gazeta%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -3228,7 +3225,7 @@
       "https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/0c24ef7168b94b11fbafa46c523dd76f/error.txt?format=m3u8",
       "https://live.lixe.net/hls/g3/TV%20Pai%20Eterno%20TV/index.m3u8",
       "https://live.lixe.net/hls/g5/TV%20Pai%20Eterno%20TV/index.m3u8",
-      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798063543%2FCGcDKWXwRDHIeKMfaQr0Wg%2Ftv-pai-eterno%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
+      "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1798265184%2FxnYxu_jB2JYN0B76jKKkhg%2Ftv-pai-eterno%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
   {
@@ -4563,6 +4560,7 @@
     "categoria": "Adulto",
     "logo": "https://redeflixapi.click/assets/channel-logos/c7e6275b6ebf8cb79835a6c4.webp",
     "urls": [
+      "https://redeflixapi.autos/canal-live/adult-swin/pl/x.m3u8?u=aHR0cHM6Ly8tX2tlcmJlcm9zLV9fdGNwLV80NDMtX2h0dHBzXy1fLV8tX18tLV9fLS1fLV8tXy1fX19fX19fX19fX19fX18ubnVsbC1udWxsLnNob3AvdG9zLWFsaXNnLWF2dC0wMDY4L3Byb3h5P2NvbnRhaW5lcj1pbWFnZXMmcmVmcmVzaD0xMCZ1cmw9aHR0cHM6Ly9uZW9zb3JvLmdxL2RvY3MvYWR1bHRzd2ltL19faW5kZXgubTN1OD9zdj0xNjQmY2M9eSZpcD00NS4xMS41Ny4xMDAmaXB2Nj0maXBfYmluZD0wMDZiMjJhOWZhYzBlZGNhM2VmZGVmMjU0ZGYxYjRjMiZudTN6QVFjOUhDM0did0pxPTE3OTgyNTA3NjYtamxQNGElMkJnUVAlMkJGVlR2S3I5ZGhIUlVOdkw1UkZCQlp4eWlGYW51M1lORWclM0Q&e=1798265173&s=203544ebfca5e7b83d64e90edb502bb38b37464d4895039b1d847810ed85bfdb",
       "https://play.saimotv.com/api/proxy?url=https%3A%2F%2Fhls.redecanaisby.cv%3A8443%2Flive%2F1797306320%2F7Ler5XV_n8DdsvI0jeZwdg%2Fadult-swin%2Flive.m3u8&referer=https%3A%2F%2Fredeflixapi.my%2F&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F126.0%20Safari%2F537.36&format=m3u8"
     ]
   },
